@@ -1,108 +1,636 @@
 {
-  "generatedAt": "2026-11-29T02:15:51+08:00",
-  "updatedAt": "2026-11-29T02:15:51+08:00",
-  "previousGeneratedAt": "2026-11-28T12:45:38+08:00",
+  "generatedAt": "2026-11-29T11:45:55+08:00",
+  "updatedAt": "2026-11-29T11:45:55+08:00",
+  "previousGeneratedAt": "2026-11-29T02:15:51+08:00",
   "todayBrief": [
-    "2026九合一選舉結果揭曉，藍營拿下11個縣市，綠營獲得10個縣市。",
-    "阿富汗東部庫納爾省學校附近發生爆炸，造成7人死亡、近百人受傷。",
-    "日本歌手LiSA與聲優鈴木達央宣布離婚，結束將近7年的婚姻。"
+    "台灣九合一選舉落幕，藍綠席次相當且雲林將進行驗票。",
+    "洛杉磯外海發生規模5.0地震，震碎機場玻璃並迫使客機中止降落。",
+    "緬甸軍方發動多起空襲造成至少30死，婚禮場地與學校遭轟炸。"
   ],
   "items": [
     {
-      "id": "evt-19qempm",
+      "id": "evt-llcdpb",
       "category": "politics",
-      "publishedAt": "2026-11-29T01:36:53+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 5,
-      "title": "九合一選舉及廢除非核家園公投落幕，中選會公布投票率，經濟部回應公投結果",
+      "publishedAt": "2026-11-29T10:17:31+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 4,
+      "title": "台灣九合一選舉落幕，藍守雙北與日媒分析對台戰略影響",
       "highlights": [
-        "九合一大選於29日0時10分完成開票，直轄市長選舉投票率為65.04%。",
-        "廢除非核家園公投案獲得通過，同意票數多於不同意票且達法定門檻。",
-        "經濟部表示尊重公投結果，未來將持續推動能源轉型並堅守核安等3原則。"
+        "台灣九合一地方選舉落幕，國民黨成功捍衛雙北票倉，民進黨則在其他地區取得突破。",
+        "日本媒體分析指出，此次選舉結果為2028年總統大選的前哨戰，可能牽動中國對台戰略及未來兩岸關係。",
+        "學者分析國民黨在台北市勝選，關鍵在於支持者的沉默螺旋現象及藍白合作發揮效果。"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037026.jpg",
+        "url": "https://cdn2.ettoday.net/images/9037/c9037816.jpg",
         "sourceName": "ETtoday"
       },
       "commonFacts": [
-        "九合一大選於29日0時10分完成開票",
-        "直轄市長選舉投票率為65.04%",
-        "廢除非核家園公投案通過"
+        "九合一地方選舉已落幕",
+        "國民黨在台北市與新北市市長選舉中獲勝"
+      ],
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-29T10:17:31+08:00",
+          "angle": "報導執政黨民進黨在部分地區獲勝，但北京視其為分離主義政黨。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "國民黨拿下台北市「仍有隱憂」 日媒：中國可能重新評估對台立場",
+          "url": "https://www.ettoday.net/news/20261129/3280357.htm",
+          "publishedAt": "2026-11-29T10:06:00+08:00",
+          "angle": "引述《朝日新聞》分析，國民黨雖在雙北獲勝，但整體表現未顯著成長，北京可能重新評估對台立場。",
+          "image": "https://cdn2.ettoday.net/images/9037/c9037816.jpg"
+        },
+        {
+          "name": "中央社",
+          "title": "日媒：藍守雙北、綠擴版圖 牽動北京對台戰略",
+          "url": "https://www.cna.com.tw/news/aopl/202611290037.aspx",
+          "publishedAt": "2026-11-29T10:00:18+08:00",
+          "angle": "報導日媒聚焦民進黨版圖擴張與國民黨守住雙北，視其為2028年總統大選前哨戰。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "「洋流」為何攻不下台北？小笠原欣幸點出2大關鍵",
+          "url": "https://news.nextapple.com/international/20261129/758DC1017E611EE31229BE39207605D1",
+          "publishedAt": "2026-11-29T09:45:00+08:00",
+          "angle": "引述學者小笠原欣幸分析台北市選舉結果，點出沉默螺旋與藍白合作兩大關鍵。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/758DC1017E611EE31229BE39207605D1/b054dc0956daf24d84fdf3c3269d3c25_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-n3it24",
+      "category": "international",
+      "publishedAt": "2026-11-29T09:10:00+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 4,
+      "title": "洛杉磯外海發生規模5.0地震，震碎機場玻璃並迫使客機中止降落",
+      "highlights": [
+        "美國南加州外海發生規模5.0地震，洛杉磯地區劇烈搖晃並有感。",
+        "地震影響空中交通，一架達美航空客機在準備降落時被迫中止。",
+        "洛杉磯機場航廈傳出玻璃震碎、天花板掉落災情，消防局啟動地震應變模式。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9038/c9038109.png",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "美國南加州外海發生規模5.0地震",
+        "地震導致客機被迫中止降落"
+      ],
+      "sources": [
+        {
+          "name": "ETtoday",
+          "title": "洛杉磯規模5.0地震！機場天花板砸落 客機被迫中止降落畫面曝",
+          "url": "https://www.ettoday.net/news/20261129/3280351.htm",
+          "publishedAt": "2026-11-29T09:10:00+08:00",
+          "angle": "報導地震造成洛杉磯地區劇烈搖晃，客機中止降落及航廈天花板掉落與玻璃震碎災情。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038109.png"
+        },
+        {
+          "name": "BBC News",
+          "title": "Watch: Flight aborts landing at LAX due to earthquake",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-29T08:15:37+08:00",
+          "angle": "發布影片捕捉達美航空客機因地震被迫中止降落的畫面。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "洛杉磯地區規模5.0地震 震碎機場玻璃、客機被迫中止降落",
+          "url": "https://www.cna.com.tw/news/aopl/202611290022.aspx",
+          "publishedAt": "2026-11-29T08:00:44+08:00",
+          "angle": "簡述南加州外海地震震動洛杉磯窗戶並迫使客機中止降落。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "洛杉磯全城驚醒！睽違12年再現規模5地震 短短4分鐘內「連3震」",
+          "url": "https://news.nextapple.com/international/20261129/6AEB7AED7E1C8A7C0F8FD0D775A06C13",
+          "publishedAt": "2026-11-29T06:55:00+08:00",
+          "angle": "指出這是2014年以來最大規模地震，主震後短時間內連續發生餘震。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/6AEB7AED7E1C8A7C0F8FD0D775A06C13/06f6bee997ea066fe6a0586f7c8529e7_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-1m7egl",
+      "category": "politics",
+      "publishedAt": "2026-11-29T11:40:02+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "雲林縣長選舉僅差173票，張嘉郡聲請驗票並查封票匭",
+      "highlights": [
+        "國民黨雲林縣長候選人張嘉郡以173票之差落敗，於29日凌晨聲請驗票。",
+        "雲林地方法院已派員前往雲林縣選委會執行票匭查封，預計下週開封查驗。",
+        "縣選委會解釋開票過程曾發生投開票所統計報告表錯誤，經排除後確認結果。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9038/c9038219.png",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "雲林縣長選舉雙方差距173票",
+        "張嘉郡已聲請驗票並由法院查封票匭"
+      ],
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "張嘉郡聲請驗票！雲林地院查封638票匭、逾35萬張選票 最快下週開驗",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657318",
+          "publishedAt": "2026-11-29T11:40:02+08:00",
+          "angle": "報導張嘉郡聲請驗票，法院已查封638票匭與逾35萬張選票。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "張嘉郡差173票落敗聲請驗票！近700票匭查封 預計下周開封查驗",
+          "url": "https://www.ettoday.net/news/20261129/3280418.htm",
+          "publishedAt": "2026-11-29T11:07:00+08:00",
+          "angle": "列出具體得票數與得票率，指出張嘉郡已繳交100萬元保證金聲請驗票。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038219.png"
+        },
+        {
+          "name": "中央社",
+          "title": "雲林開票近8小時 縣選委會：投開票所統計出錯",
+          "url": "https://www.cna.com.tw/news/aipl/202611290025.aspx",
+          "publishedAt": "2026-11-29T08:19:51+08:00",
+          "angle": "說明雲林縣選委會開票耗時的原因為投開票報告表統計出錯。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-rbpiv",
+      "category": "politics",
+      "publishedAt": "2026-11-29T11:36:15+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "藍營地方選舉受挫，蔣萬安與盧秀燕分別回應檢討與下一步動向",
+      "highlights": [
+        "國民黨在九合一選舉中丟失多個執政縣市，蔣萬安表示沒有樂觀本錢與悲觀權利。",
+        "針對台中市長選舉失利，蔣萬安強調未來會與盧秀燕並肩前行互相支援。",
+        "盧秀燕陪同江啟臣謝票，被問及下一步動向則表示回歸市政。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9038/c9038167.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "國民黨在本次選舉中失守部分執政縣市",
+        "蔣萬安與盧秀燕一同被外界關注2028年總統大選動向"
       ],
       "topicId": "topic-xmw35f",
       "topicName": "九合一選舉",
       "sources": [
         {
           "name": "聯合報",
-          "title": "直轄市長投票率65.04% 廢除非核家園公投通過",
-          "url": "https://udn.com/news/story/125076/9908562",
-          "publishedAt": "2026-11-29T01:36:53+08:00",
-          "angle": "報導直轄市長投票率及廢除非核家園公投案獲得通過的票數細節。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "直轄市長投票率65.04% 廢除非核家園公投通過",
-          "url": "https://www.cna.com.tw/news/aipl/202611290013.aspx",
-          "publishedAt": "2026-11-29T01:18:15+08:00",
-          "angle": "報導中選會公布直轄市長投票率與廢除非核家園公投通過的詳細票數。",
-          "image": null
-        },
-        {
-          "name": "自由時報",
-          "title": "九合一開票凌晨完成 中選會：六都市長投票率破65％",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657063",
-          "publishedAt": "2026-11-29T01:08:42+08:00",
-          "angle": "報導中選會主委游盈隆於清晨召開記者會公布六都市長投票率破65%與公投結果。",
+          "title": "鄭麗文該下台負責？蔣萬安：重返執政我們沒樂觀本錢 也沒悲觀權利",
+          "url": "https://udn.com/news/story/6656/9908901",
+          "publishedAt": "2026-11-29T11:36:15+08:00",
+          "angle": "報導蔣萬安對於黨主席是否該下台負責的看法，強調面對選舉結果需謙卑。",
           "image": null
         },
         {
           "name": "ETtoday",
-          "title": "核能公投同意票衝破734萬！ 經濟部回應堅守3原則",
-          "url": "https://finance.ettoday.net/news/3280238",
-          "publishedAt": "2026-11-28T21:46:00+08:00",
-          "angle": "報導經濟部針對核能公投通過的回應，重申核安無虞等3原則。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037026.jpg"
+          "title": "台中失守盧秀燕2028總統夢碎？ 蔣萬安：一定並肩前行互相支援",
+          "url": "https://www.ettoday.net/news/20261129/3280416.htm",
+          "publishedAt": "2026-11-29T11:05:00+08:00",
+          "angle": "關注台中市長選舉失利對盧秀燕聲望的影響，並記錄蔣萬安表態支持盧秀燕。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038167.jpg"
         },
         {
-          "name": "Yahoo奇摩新聞",
-          "title": "快評》核電公投逾700萬同意票 賴政府再無藉口拖延重啟核能",
-          "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A9%95-%E6%A0%B8%E9%9B%BB%E5%85%AC%E6%8A%95%E9%80%BE700%E8%90%AC%E5%90%8C%E6%84%8F%E7%A5%A8-%E8%B3%B4%E6%94%BF%E5%BA%9C%E5%86%8D%E7%84%A1%E8%97%89%E5%8F%A3%E6%8B%96%E5%BB%B6%E9%87%8D%E5%95%9F%E6%A0%B8%E8%83%BD-145346273.html",
-          "publishedAt": "2026-11-28T14:53:46+08:00",
-          "angle": "評論核電公投獲得超過700萬同意票，認為執政黨再無藉口拖延重啟核能。",
+          "name": "壹蘋新聞網",
+          "title": "陪江啟臣謝票被問下一步 盧秀燕：結束選舉、回歸市政",
+          "url": "https://news.nextapple.com/politics/20261129/514F6A29632657E534F02AA088C1D284",
+          "publishedAt": "2026-11-29T10:47:00+08:00",
+          "angle": "報導盧秀燕陪同江啟臣謝票，並回應下一步就是回歸市政。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/514F6A29632657E534F02AA088C1D284/fd6bb12e464699bfebaa175638b111ad_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-1oegvj6",
+      "category": "life",
+      "publishedAt": "2026-11-29T11:33:25+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "選後情緒失落焦慮求助增，醫師提醒避免陷入情緒循環",
+      "highlights": [
+        "九合一大選結束後，部分民眾因支持候選人落敗而出現失落、憤怒、焦慮及失眠等情緒。",
+        "身心科醫師指出選舉期間情緒易受社群媒體影響，選後可能出現空虛或替代性創傷。",
+        "專家建議若情緒嚴重影響生活應及早求助心理諮商，一般民眾則可觀察3至6個月。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/85A79DF9D91F54CC00CE8A01A2017095/0ab99baf869551941b2c357dd3a4cbc5_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [
+        "九合一大選結束後部分民眾出現選後情緒反應",
+        "專家提醒應注意情緒警訊並適時尋求專業協助"
+      ],
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "選後心情差、睡不著？網路還在吵 醫提醒別陷情緒循環",
+          "url": "https://udn.com/news/story/7266/9908895",
+          "publishedAt": "2026-11-29T11:33:25+08:00",
+          "angle": "提醒民眾選後若因選舉結果心情差、睡不着，應避免持續陷入情緒循環。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "選後失落、焦慮怎麼辦？醫揭4大情緒警訊、5招找回平靜",
+          "url": "https://news.nextapple.com/life/20261129/85A79DF9D91F54CC00CE8A01A2017095",
+          "publishedAt": "2026-11-29T10:20:00+08:00",
+          "angle": "指出選後可能出現空虛與焦慮，並由醫師揭示情緒警訊與調適方法。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/85A79DF9D91F54CC00CE8A01A2017095/0ab99baf869551941b2c357dd3a4cbc5_1280.webp"
+        },
+        {
+          "name": "ETtoday",
+          "title": "選後心理諮商增3成！專家：這次選民更投入「落選失落更深」",
+          "url": "https://health.ettoday.net/news/3280169",
+          "publishedAt": "2026-11-29T09:00:00+08:00",
+          "angle": "指出選後心理諮商需求增加2至3成，說明選民高度投入導致落選失落更深。",
+          "image": "https://cdn2.ettoday.net/images/9037/c9037730.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-tlh1lm",
+      "category": "sports",
+      "publishedAt": "2026-11-29T11:29:04+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "籃網上半場領先27分遭黃蜂急追，最終險勝送黃蜂苦吞連敗",
+      "highlights": [
+        "籃網與黃蜂之戰中，籃網上半場一度取得27分大幅領先。",
+        "黃蜂在下半場急起直追，第四節一度將分差縮小至2分，但逆轉未果。",
+        "終場籃網以116比118險勝黃蜂，黃蜂吞下近期連敗。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9038/c9038177.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "布魯克林籃網與夏洛特黃蜂進行比賽",
+        "籃網最終以116比118擊敗黃蜂"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "NBA／關鍵一擊無哨音！籃網驚險賞黃蜂7連敗",
+          "url": "https://udn.com/news/story/7002/9908888",
+          "publishedAt": "2026-11-29T11:29:04+08:00",
+          "angle": "報導籃網上半場領先27分，第四節遭遇得分荒差點被黃蜂逆轉。",
+          "image": null
+        },
+        {
+          "name": "自由時報",
+          "title": "NBA》落後27分差點翻盤成功 黃蜂反攻未果不敵籃網、近14場僅1勝超慘",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657205",
+          "publishedAt": "2026-11-29T10:51:30+08:00",
+          "angle": "指出黃蜂克服27分落後卻未能在最後關頭逆轉，吞下近期失利。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "新一哥慘成打鐵王！米勒14投僅1中 黃蜂逆轉未果苦吞7連敗",
+          "url": "https://sports.ettoday.net/news/3280392",
+          "publishedAt": "2026-11-29T10:44:00+08:00",
+          "angle": "報導黃蜂球員表現，提及懷特轟下全場最高分但米勒手感冰冷，黃蜂吞下7連敗。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038177.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-1y62v7j",
+      "category": "sports",
+      "publishedAt": "2026-11-29T11:17:58+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 3,
+      "title": "NBA湖人球星唐西奇賽後與球迷爆衝突，聯盟將介入調查",
+      "highlights": [
+        "湖人隊在比賽中遭馬刺逆轉落敗，無緣晉級。",
+        "球星唐西奇賽後疑似不滿表現，將護肘丟向觀眾席。",
+        "唐西奇離場時遭到場邊球迷推擠，引發肢體衝突。",
+        "NBA官方已宣布將針對此起球員與球迷衝突事件展開調查。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9038/c9038101.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "唐西奇賽後與球迷發生衝突",
+        "NBA聯盟將介入調查此事件"
+      ],
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "NBA》東契奇與球迷爆衝突 聯盟要介入調查",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657291",
+          "publishedAt": "2026-11-29T11:17:58+08:00",
+          "angle": "報導湖人遭馬刺逆轉後，唐西奇與球迷爆發衝突且聯盟將介入調查。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "輸球還被推！唐西奇賽後與球迷爆衝突 NBA介入調查",
+          "url": "https://sports.ettoday.net/news/3280352",
+          "publishedAt": "2026-11-29T08:54:00+08:00",
+          "angle": "指出唐西奇在離場時遭男性球迷推肩膀，NBA官方已正式展開審查。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038101.jpg"
+        },
+        {
+          "name": "聯合報",
+          "title": "NBA／唐西奇輸球丟護肘惹怒球迷！遭推擠爆衝突、保全緊急介入",
+          "url": "https://udn.com/news/story/7002/9907618",
+          "publishedAt": "2026-11-28T14:54:31+08:00",
+          "angle": "提及唐西奇因不滿表現將護肘丟向觀眾席，進而引發推擠衝突與保全介入。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-igsed6",
-      "category": "politics",
-      "publishedAt": "2026-11-29T00:58:33+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 5,
-      "title": "台北市長選戰落幕，蔣萬安連任成功，沈伯洋自行宣布敗選",
+      "id": "evt-15wsxg2",
+      "category": "international",
+      "publishedAt": "2026-11-29T11:07:25+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "台灣九合一選舉落幕，民進黨地方版圖擴大引發外媒關注",
       "highlights": [
-        "台北市長選舉結果由現任市長蔣萬安勝出，成功贏得連任。",
-        "民進黨候選人沈伯洋晚間自行宣布敗選，並已致電恭喜蔣萬安。",
-        "總統賴清德肯定沈伯洋的選戰表現，蔣萬安則感謝民眾黨人士協助。"
+        "台灣九合一地方選舉落幕，民進黨地方席次與版圖有所擴張。",
+        "日媒指出執政黨支持度擴大，但也擔憂兩岸關係可能隨之緊張。",
+        "外媒與分析指出，選舉結果對中國對台布局與北京盤算帶來考驗。",
+        "國際媒體同時關注中國相關網絡散布AI假影片等資訊戰動向。"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037724.jpg",
+        "url": "https://cdn2.ettoday.net/images/9037/c9037727.jpg",
         "sourceName": "ETtoday"
       },
       "commonFacts": [
-        "蔣萬安成功連任台北市長",
-        "沈伯洋自行宣布敗選並致電祝賀"
+        "台灣舉行九合一地方選舉",
+        "民進黨在地方選舉中版圖擴大"
       ],
       "topicId": "topic-xmw35f",
       "topicName": "九合一選舉",
       "sources": [
         {
           "name": "自由時報",
-          "title": "沈伯洋前線失利！他籲綠營正視「這件事」：2028必須認真面對",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657022",
-          "publishedAt": "2026-11-29T00:58:33+08:00",
-          "angle": "報導沈伯洋落敗後，矢板明夫呼籲綠營正視並檢討。",
+          "title": "民進黨地方版圖擴大仍失守台北 外媒揭中國關聯網絡散布AI假影片",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657222",
+          "publishedAt": "2026-11-29T11:07:25+08:00",
+          "angle": "提到民進黨地方版圖擴大但未攻下雙北，並提及外媒關注中國散布AI假影片。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "民進黨奪10縣市支持度擴大 日媒憂兩岸關係緊張",
+          "url": "https://www.ettoday.net/news/20261129/3280376.htm",
+          "publishedAt": "2026-11-29T10:48:00+08:00",
+          "angle": "引述日媒分析民進黨席次翻倍反映支持度擴大，外界擔憂兩岸緊張升溫。",
+          "image": "https://cdn2.ettoday.net/images/9037/c9037727.jpg"
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "藍綠選後版圖消長！日媒：北京「拉藍制綠」盤算恐破局",
+          "url": "https://news.nextapple.com/international/20261129/0A8720774DFB37D9ADCE5A1EEDFA2AA1",
+          "publishedAt": "2026-11-29T10:40:00+08:00",
+          "angle": "報導日本媒體分析北京透過國民黨擴大影響力的盤算因民進黨擴張而面臨考驗。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/0A8720774DFB37D9ADCE5A1EEDFA2AA1/2ef63c9f233c2530b359e4c247f80a51_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-1pedohh",
+      "category": "finance",
+      "publishedAt": "2026-11-29T10:24:56+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "台股選後動向聚焦黃仁勳聽證會與美利率決策，投顧看好資金回流",
+      "highlights": [
+        "台股在選前觀望氣氛下強勢反彈，市場期待不確定因素消除帶動資金回流。",
+        "投顧分析指出，12月將密切觀察黃仁勳聽證會對AI產業的影響。",
+        "美國利率決策也是市場焦點，待利空出盡後行情有望迎來反彈。",
+        "黃仁勳近期辭職與迅速復職的消息也持續牽動全球資本市場與監管話題。"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/business/page/800/2026/11/28/phpsMLh65.jpg",
+        "sourceName": "自由時報",
+        "width": 1218,
+        "height": 1007
+      },
+      "commonFacts": [
+        "投顧分析12月將聚焦黃仁勳聽證會與美國利率決策"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+          "url": "https://udn.com/news/story/7251/9908733",
+          "publishedAt": "2026-11-29T10:24:56+08:00",
+          "angle": "指出台股強勢反彈，投顧建議關注黃仁勳聽證會與美利率決策以利資金回流。",
+          "image": null
+        },
+        {
+          "name": "自由時報",
+          "title": "美政治版圖變天、監管升級 黃仁勳2.0難再大刀闊斧？",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656954",
+          "publishedAt": "2026-11-29T10:00:00+08:00",
+          "angle": "關注黃仁勳近期辭職與復職的去留風波及美國政治版圖變天對其影響。",
+          "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/11/28/phpsMLh65.jpg"
+        },
+        {
+          "name": "中央社",
+          "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+          "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+          "publishedAt": "2026-11-29T09:49:14+08:00",
+          "angle": "報導台股反彈表現，分析12月聚焦AI產業相關聽證會與美利率決策以待利空出盡。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-1t1j93q",
+      "category": "international",
+      "publishedAt": "2026-11-29T10:23:21+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "華郵報導伊朗在攻擊美軍時利用SpaceX星鏈衛星網路服務",
+      "highlights": [
+        "華盛頓郵報引述知情人士報導伊朗曾利用星鏈服務攻擊美軍。",
+        "相關軍事行動發生在美國與以色列對伊朗發動攻擊之後。",
+        "報導指出SpaceX執行長馬斯克得知此事後顯得不高興。"
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+        "sourceName": "TechCrunch",
+        "width": 1200,
+        "height": 800
+      },
+      "commonFacts": [
+        "華盛頓郵報報導伊朗利用SpaceX的星鏈衛星網路服務攻擊美軍"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "華郵：伊朗藉星鏈衛星網路服務攻擊美軍",
+          "url": "https://udn.com/news/story/124061/9908734",
+          "publishedAt": "2026-11-29T10:23:21+08:00",
+          "angle": "引述兩名知情人士與華郵報導，指伊朗在美以攻擊後利用星鏈攻擊美軍。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "華郵：伊朗藉星鏈衛星網路服務攻擊美軍",
+          "url": "https://www.cna.com.tw/news/aopl/202611290036.aspx",
+          "publishedAt": "2026-11-29T09:51:16+08:00",
+          "angle": "綜合外電報導華郵關於伊朗利用星鏈衛星網路服務攻擊美軍的消息。",
+          "image": null
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+          "publishedAt": "2026-11-29T06:28:01+08:00",
+          "angle": "報導伊朗在對美軍事行動中使用星鏈，且馬斯克得知後感到不滿。",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "evt-1wofzbd",
+      "category": "life",
+      "publishedAt": "2026-11-29T08:24:53+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 3,
+      "title": "清晨受輻射冷卻影響新竹低溫探8度，未來一週晴朗溫差大",
+      "highlights": [
+        "受東北季風與輻射冷卻影響，清晨各地天氣偏涼。",
+        "平地最低溫出現在新竹縣關西鎮，測得攝氏8度左右低溫。",
+        "未來一週台灣各地天氣預計維持晴朗穩定，日夜溫差大。",
+        "白天氣溫回升，部分地區高溫上看30度。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/6E5FE0A1862B506C03363E2B47EC5573/f42c5a840f5b23cd798ad87c2fff4061_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [
+        "清晨受輻射冷卻影響氣溫偏低",
+        "新竹縣關西鎮出現全台平地最低溫"
+      ],
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "新竹關西清晨探8.1度 吳德榮：未來一週晴朗溫差大",
+          "url": "https://www.cna.com.tw/news/ahel/202611290026.aspx",
+          "publishedAt": "2026-11-29T08:24:53+08:00",
+          "angle": "氣象署指出關西鎮清晨低溫8.1度，未來一週晴朗溫差大且高溫上看30度。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "東北季風+輻射冷卻！今晨低溫僅8.4℃ 本周連4天飆30℃",
+          "url": "https://news.nextapple.com/life/20261129/6E5FE0A1862B506C03363E2B47EC5573",
+          "publishedAt": "2026-11-29T06:35:00+08:00",
+          "angle": "報導東北季風與輻射冷卻使竹縣關西僅8.4度，本週將連續4天飆高溫。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/6E5FE0A1862B506C03363E2B47EC5573/f42c5a840f5b23cd798ad87c2fff4061_1280.webp"
+        },
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "冷空氣請假了！日夜溫差大 今晨竹苗急凍探10度以下",
+          "url": "https://tw.news.yahoo.com/%E5%86%B7%E7%A9%BA%E6%B0%A3%E8%AB%8B%E5%81%87%E4%BA%86-%E6%97%A5%E5%A4%9C%E6%BA%AB%E5%B7%AE%E5%A4%A7-%E4%BB%8A%E6%99%A8%E7%AB%B9%E8%8B%97%E6%80%A5%E5%87%8D%E6%8E%A210%E5%BA%A6%E4%BB%A5%E4%B8%8B-032200805.html",
+          "publishedAt": "2026-11-29T03:22:00+08:00",
+          "angle": "指出受東北季風及輻射冷卻影響，竹苗清晨急凍探10度以下，早晚天氣涼。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-15wyago",
+      "category": "international",
+      "publishedAt": "2026-11-29T08:20:00+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 3,
+      "title": "緬甸軍方發動多起空襲造成至少30死，婚禮場地與學校遭轟炸",
+      "highlights": [
+        "緬甸軍方近日發動3起空襲，造成全境至少30名平民喪生。",
+        "東北部一處婚禮場地遭到轟炸，造成包含多名兒童在內共21人死亡。",
+        "西部若開邦也發生空襲造成多人傷亡，學校與市場等設施亦遭受波及。",
+        "這波攻擊發生在國際法院裁定緬甸犯下種族滅絕罪之後。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/8888/c8888038.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "緬甸軍方發動空襲造成至少30人死亡",
+        "國際法院先前對緬甸做出相關裁定"
+      ],
+      "sources": [
+        {
+          "name": "ETtoday",
+          "title": "緬甸軍方連續3起空襲至少30死 婚禮遭炸釀21死、5童喪命",
+          "url": "https://www.ettoday.net/news/20261129/3280326.htm",
+          "publishedAt": "2026-11-29T08:20:00+08:00",
+          "angle": "詳細報導緬甸軍方3起空襲造成30死，其中婚禮遭炸死21人並波及兒童。",
+          "image": "https://cdn2.ettoday.net/images/8888/c8888038.jpg"
+        },
+        {
+          "name": "中央社",
+          "title": "緬甸軍方3起空襲至少30死 婚禮場地、市場遇襲",
+          "url": "https://www.cna.com.tw/news/aopl/202611290018.aspx",
+          "publishedAt": "2026-11-29T06:41:32+08:00",
+          "angle": "引述目擊者說法報導軍方空襲婚禮場地與市場，並提及國際法院先前裁定。",
+          "image": null
+        },
+        {
+          "name": "BBC News",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-29T00:53:20+08:00",
+          "angle": "報導緬甸軍政府近期發動的空襲已在全國各地造成數十名平民死亡。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-e1xie7",
+      "category": "politics",
+      "publishedAt": "2026-11-29T02:55:00+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 3,
+      "title": "2026九合一大選落幕，蔣萬安與何欣純各自勝選",
+      "highlights": [
+        "台北市長選舉由國民黨現任市長蔣萬安以近54%得票率連任，擊敗民進黨候選人沈伯洋。",
+        "台中市選舉由民進黨何欣純以50.7%得票率擊敗國民黨江啟臣，完成台中升格16年來第三度政黨輪替。",
+        "南韓薩滿尹大滿選前預言蔣萬安勝算較高，其通靈預測片段在選舉揭曉後引發網友熱議。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/3D621D83BC0D54A507A02863A1B9066B/5e6603e6cebd6522c44c8d14fbd58396_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [],
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "沈伯洋選前就被看衰？南韓通靈大師選前早預言蔣萬安勝選 親吐：他退一步",
+          "url": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%81%B8%E5%89%8D%E5%B0%B1%E8%A2%AB%E7%9C%8B%E8%A1%B0-%E5%8D%97%E9%9F%93%E9%80%9A%E9%9D%88%E5%A4%A7%E5%B8%AB%E9%81%B8%E5%89%8D%E6%97%A9%E9%A0%90%E8%A8%80%E8%94%A3%E8%90%AC%E5%AE%89%E5%8B%9D%E9%81%B8-%E8%A6%AA%E5%90%90-%E4%BB%96%E9%80%80-%E6%AD%A5-025500301.html",
+          "publishedAt": "2026-11-29T02:55:00+08:00",
+          "angle": "報導南韓實境節目巫師尹大滿選前預測蔣萬安勝選的過程。",
           "image": null
         },
         {
@@ -110,686 +638,65 @@
           "title": "蔣萬安贏沈伯洋約8個百分點 《紐時》點出國民黨守住台北關鍵",
           "url": "https://news.nextapple.com/international/20261129/3D621D83BC0D54A507A02863A1B9066B",
           "publishedAt": "2026-11-29T00:16:00+08:00",
-          "angle": "報導蔣萬安以近54%得票率擊敗沈伯洋順利連任。",
+          "angle": "指出蔣萬安以近54%得票率連任，擊敗民進黨的沈伯洋。",
           "image": "https://static-cdn.nextapple.tw/prod/2026-11/3D621D83BC0D54A507A02863A1B9066B/5e6603e6cebd6522c44c8d14fbd58396_1280.webp"
         },
-        {
-          "name": "公視",
-          "title": "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
-          "url": "https://news.pts.org.tw/article/837806",
-          "publishedAt": "2026-11-28T23:01:20+08:00",
-          "angle": "報導沈伯洋自行宣布敗選並致電蔣萬安，賴清德與蔣萬安各自發表談話。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "沈伯洋敗選！邱毅斷言「政治生命走到盡頭」：鬥爭要開始了",
-          "url": "https://www.ettoday.net/news/20261128/3280220.htm",
-          "publishedAt": "2026-11-28T21:28:00+08:00",
-          "angle": "報導邱毅評論沈伯洋敗選及預言黨內鬥爭將開始。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037724.jpg"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "安慰小水滴不以成敗論英雄 賴清德：沈伯洋會繼續深耕不會離開",
-          "url": "https://tw.stock.yahoo.com/news/%E5%AE%89%E6%85%B0%E5%B0%8F%E6%B0%B4%E6%BB%B4%E4%B8%8D%E4%BB%A5%E6%88%90%E6%95%97%E8%AB%96%E8%8B%B1%E9%9B%84-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%9C%83%E7%B9%BC%E7%BA%8C%E6%B7%B1%E8%80%95%E4%B8%8D%E6%9C%83%E9%9B%A2%E9%96%8B-142141852.html",
-          "publishedAt": "2026-11-28T14:21:41+08:00",
-          "angle": "報導賴清德向支持者喊話，肯定沈伯洋並表示其會繼續深耕。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-e0c9sl",
-      "category": "international",
-      "publishedAt": "2026-11-29T00:53:20+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 5,
-      "title": "阿富汗東部庫納爾省學校附近驚傳爆炸，造成7死近百傷",
-      "highlights": [
-        "阿富汗東部庫納爾省首府阿薩達巴德一所學校附近發生爆炸。",
-        "爆炸事件造成至少7人死亡、近百人受傷。",
-        "死傷者包含登校上學的孩童與學生。"
-      ],
-      "image": {
-        "url": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/php88yuvq.jpg",
-        "sourceName": "自由時報",
-        "width": 800,
-        "height": 533
-      },
-      "commonFacts": [
-        "阿富汗庫納爾省一所學校附近發生爆炸",
-        "造成至少7人死亡、近百人受傷"
-      ],
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-29T00:53:20+08:00",
-          "angle": "提及緬甸軍方空襲婚禮場地與學校造成平民死傷。",
-          "image": null
-        },
-        {
-          "name": "自由時報",
-          "title": "阿富汗炸藥倉庫爆炸 鄰近學校7死近百人受傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656835",
-          "publishedAt": "2026-11-28T22:26:42+08:00",
-          "angle": "報導神學士政權稱庫納爾省學校附近爆炸造成7死近百傷。",
-          "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/php88yuvq.jpg"
-        },
-        {
-          "name": "NHK",
-          "title": "アフガン東部の鉱山開発会社で爆発 子ども7人死亡 90人超けが",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261128de83075",
-          "publishedAt": "2026-11-28T22:09:47+08:00",
-          "angle": "報導阿富汗東部開發設施附近發生爆炸，造成多名兒童死傷。",
-          "image": null
-        },
-        {
-          "name": "聯合報",
-          "title": "阿富汗學校附近驚傳爆炸 至少7死近百傷",
-          "url": "https://udn.com/news/story/124061/9908004",
-          "publishedAt": "2026-11-28T20:21:11+08:00",
-          "angle": "報導阿薩達巴德學校附近爆炸及當地官員說法。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "阿富汗學校附近驚傳爆炸 至少7死近百傷",
-          "url": "https://www.cna.com.tw/news/aopl/202611280137.aspx",
-          "publishedAt": "2026-11-28T20:02:47+08:00",
-          "angle": "綜合外電報導阿薩達巴德爆炸案造成7死近百傷。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1pemuvo",
-      "category": "politics",
-      "publishedAt": "2026-11-28T23:06:44+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 5,
-      "title": "九合一選舉落幕，何欣純贏得台中市長，各界聚焦政黨版圖與國際媒體反應",
-      "highlights": [
-        "台中市長選舉由民進黨候選人何欣純勝出，實現16年來第三度政黨輪替。",
-        "國民黨在雙北選舉中守住陣地，民進黨則奪回台中市執政權。",
-        "外媒與港媒針對台灣選舉結果及假訊息議題進行分析與報導。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/CFEB7351A9FF089A50C2ECA9D61A286C/49ab66199967985747e971905cbf7592_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "commonFacts": [],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
         {
           "name": "公視",
           "title": "台中升格16年第三度政黨輪替 何欣純承諾打造首都格局城市",
           "url": "https://news.pts.org.tw/article/837808",
           "publishedAt": "2026-11-28T23:06:44+08:00",
-          "angle": "報導何欣純擊敗江啟臣，成為台中市升格後16年來第三度政黨輪替。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "國民黨守住雙北 《金融時報》引分析：北京為何只能鬆半口氣？",
-          "url": "https://news.nextapple.com/international/20261128/CFEB7351A9FF089A50C2ECA9D61A286C",
-          "publishedAt": "2026-11-28T23:04:00+08:00",
-          "angle": "引述外媒分析國民黨守住雙北與民進黨奪回台中的政治意義。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/CFEB7351A9FF089A50C2ECA9D61A286C/49ab66199967985747e971905cbf7592_1280.webp"
-        },
-        {
-          "name": "聯合報",
-          "title": "九合一選舉 港媒提四點觀察：「洋流」有泡沫但仍具外溢效應",
-          "url": "https://udn.com/news/story/7331/9908262",
-          "publishedAt": "2026-11-28T22:22:31+08:00",
-          "angle": "引用港媒評論分析此次選舉結果與洋流的外溢效應。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "日媒聚焦台灣地方選舉！關注民進黨能否力挽狂瀾 AI假訊息暴增8成",
-          "url": "https://www.ettoday.net/news/20261128/3280124.htm",
-          "publishedAt": "2026-11-28T19:37:00+08:00",
-          "angle": "報導日本媒體關注台灣地方選舉與假訊息暴增情況。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037642.jpg"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "翻轉台中！何欣純勝選喊話：用人唯才、不分黨派 打造國際大城市",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BF%BB%E8%BD%89%E5%8F%B0%E4%B8%AD-%E4%BD%95%E6%AC%A3%E7%B4%94%E5%8B%9D%E9%81%B8%E5%96%8A%E8%A9%B1-%E7%94%A8%E4%BA%BA%E5%94%AF%E6%89%8D-%E4%B8%8D%E5%88%86%E9%BB%A8%E6%B4%BE-%E6%89%93%E9%80%A0%E5%9C%8B%E9%9A%9B%E5%A4%A7%E5%9F%8E%E5%B8%82-141141045.html",
-          "publishedAt": "2026-11-28T14:11:41+08:00",
-          "angle": "報導何欣純勝選感言，強調不分黨派打造國際大城市。",
+          "angle": "報導何欣純擊敗江啟臣，使台中市迎來16年來第三度政黨輪替。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-1g2ln17",
-      "category": "life",
-      "publishedAt": "2026-11-28T17:09:55+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 5,
-      "title": "九合一投票日各地傳出違規事件，警政署統計全國共177件違規",
-      "highlights": [
-        "警政署統計全國在投票日共受理涉嫌違反選罷法案件計177件、177人。",
-        "違規態樣中以攜帶手機等攝影器材進入投票所的數量最多。",
-        "各地另有零星撕毀選票或宣傳車違規停放等狀況。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037269.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "九合一選舉投票日傳出多起違規事件",
-        "警政署統計全國共177人涉嫌違反選罷法"
-      ],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "九合一投票日新北計25件違規 手機違規10件居冠、竟有2人拍選票",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656463",
-          "publishedAt": "2026-11-28T17:09:55+08:00",
-          "angle": "統計新北市投票日共發生25件違規，以違法使用手機最多。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "九合一選舉投票 警政署：全國共計177件違規",
-          "url": "https://www.cna.com.tw/news/asoc/202611280087.aspx",
-          "publishedAt": "2026-11-28T17:01:56+08:00",
-          "angle": "報導警政署統計全國共177件違規，其中以攜帶手機進入投票所最多。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "投票結束！全國177人違反選罷法 13人投票日還進行競選活動",
-          "url": "https://www.ettoday.net/news/20261128/3280060.htm",
-          "publishedAt": "2026-11-28T16:40:00+08:00",
-          "angle": "報導全國177人違反選罷法，包含攜帶手機與撕毀選票等情形。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037269.jpg"
-        },
-        {
-          "name": "公視",
-          "title": "投票日多起撕毀、少領選票 花蓮疑有競選車停在投票所附近",
-          "url": "https://news.pts.org.tw/article/837799",
-          "publishedAt": "2026-11-28T16:01:17+08:00",
-          "angle": "報導全台各地零星選務狀況，包括撕毀選票及競選車輛檢舉。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "北市議員候選人出包！宣傳車沒拆文宣 停投票所對面遭舉發",
-          "url": "https://news.nextapple.com/local/20261128/2F2AB42E69966375F47AA2B135C7AE68",
-          "publishedAt": "2026-11-28T15:18:00+08:00",
-          "angle": "報導北市議員候選人宣傳車停放投票所附近遭警方製單舉發。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/2F2AB42E69966375F47AA2B135C7AE68/6a72cfe22babfd2d5175aab729e873a4_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-vjentm",
+      "id": "evt-c72wds",
       "category": "politics",
-      "publishedAt": "2026-11-29T01:51:00+08:00",
+      "publishedAt": "2026-11-29T02:49:00+08:00",
       "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 4,
-      "title": "新北市議員選舉結果揭曉，民眾黨陳世軒奪下高票並助黨團成立",
+      "sourceCount": 3,
+      "title": "九合一選戰落幕：藍綠席次旗鼓相當，雲林與花蓮將進行驗票",
       "highlights": [
-        "民眾黨新北市議員候選人陳世軒獲得高票成功連任。",
-        "新北市議員席次藍綠均未過半，民眾黨搶進3席可組黨團。",
-        "民眾黨與無黨籍將成為決定議長人選的關鍵角色。"
+        "2026年九合一選舉開票結果顯示，藍綠兩黨分別拿下11席與10席縣市。",
+        "雲林縣長選舉由劉建國以173票險勝張嘉郡，張嘉郡將提出驗票。",
+        "花蓮縣長選舉游淑貞僅以357票微幅差距領先張峻，雙方選戰陷入驗票風暴。"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/9038/c9038056.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "新北市議員選舉藍綠未過半",
-        "民眾黨取得3席可組黨團"
-      ],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "「唯一載入史冊」 陳世軒拿5.9萬票破新高：證明新莊人不受黨支配",
-          "url": "https://www.ettoday.net/news/20261129/3280294.htm",
-          "publishedAt": "2026-11-29T01:51:00+08:00",
-          "angle": "報導陳世軒以5萬9540票高票當選並感謝新莊選民。",
-          "image": "https://cdn2.ettoday.net/images/9038/c9038056.jpg"
-        },
-        {
-          "name": "自由時報",
-          "title": "新北議員藍綠未過半、民眾黨將組黨團 陳世軒全市最高票",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657047",
-          "publishedAt": "2026-11-29T00:15:06+08:00",
-          "angle": "報導新北市議員藍綠席次及民眾黨將組黨團，陳世軒拿下新北最高票。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "新北議員藍綠未過半、民眾黨將組黨團 陳世軒全市最高票",
-          "url": "https://www.cna.com.tw/news/aipl/202611290004.aspx",
-          "publishedAt": "2026-11-29T00:10:55+08:00",
-          "angle": "報導新北市議員席次分佈與民眾黨組黨團將影響議長人選。",
-          "image": null
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "暫居全國第一高票議員！陳世軒破5萬6千票",
-          "url": "https://tw.news.yahoo.com/%E6%9A%AB%E5%B1%85%E5%85%A8%E5%9C%8B%E7%AC%AC-%E9%AB%98%E7%A5%A8%E8%AD%B0%E5%93%A1-%E9%99%B3%E4%B8%96%E8%BB%92%E7%A0%B45%E8%90%AC6%E5%8D%83%E7%A5%A8-114508956.html",
-          "publishedAt": "2026-11-28T13:19:57+08:00",
-          "angle": "報導陳世軒在新莊區得票率超過26.95%並暫居高票。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1ezaf0g",
-      "category": "finance",
-      "publishedAt": "2026-11-29T01:46:47+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
-      "sourceCount": 4,
-      "title": "OpenAI反訴蘋果竊取商業機密並施壓供應商",
-      "highlights": [
-        "OpenAI在加州對蘋果提出反訴，指控蘋果透過前員工竊取商業機密。",
-        "OpenAI控訴蘋果勸阻硬體供應商參與其新裝置的開發。",
-        "蘋果否認相關指控，並認為反訴意在轉移原案焦點。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261128/600x315_399410008048.jpg",
+        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261129/1998x1049_54626970544.jpg",
         "sourceName": "中央社",
         "width": 1024,
         "height": 1024
       },
       "commonFacts": [
-        "OpenAI對蘋果提出反訴",
-        "指控內容包含竊取商業機密與影響供應商"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-          "publishedAt": "2026-11-29T01:46:47+08:00",
-          "angle": "報導OpenAI提出反訴並指控蘋果非法施壓供應商。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "OpenAI反告蘋果竊取營業秘密 控前員工帶走數十份文件",
-          "url": "https://news.nextapple.com/international/20261128/126E0405AB4446EA36610400ABC94593",
-          "publishedAt": "2026-11-28T23:21:00+08:00",
-          "angle": "詳細說明OpenAI指控前員工帶走文件與蘋果否認的態度。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/126E0405AB4446EA36610400ABC94593/4614e9778b5bcb2ade5ae3e5f2e697e3_1280.webp"
-        },
-        {
-          "name": "BBC News",
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-28T19:35:34+08:00",
-          "angle": "指出ChatGPT開發商指控蘋果透過前員工竊取機密。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "OpenAI反告蘋果 控竊商業機密",
-          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx",
-          "publishedAt": "2026-11-28T09:31:08+08:00",
-          "angle": "報導OpenAI在紐約時間提及的反訴細節與先前蘋果的提告背景。",
-          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261128/600x315_399410008048.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-yjd5ma",
-      "category": "sports",
-      "publishedAt": "2026-11-28T22:24:00+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 4,
-      "title": "洋基工程方舟延長賽險勝領航猿奪首勝，林秉聖砍22分7抄截",
-      "highlights": [
-        "洋基工程方舟在延長賽以109比106擊敗桃園璞園領航猿，拿下本季首勝。",
-        "主控林秉聖全場貢獻22分、7助攻與7抄截，成為贏球關鍵。",
-        "領航猿吞下開季5連敗，林秉聖賽後幽默回應對位話題。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037999.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "洋基工程方舟以109比106擊敗桃園璞園領航猿",
-        "雙方進入延長賽",
-        "洋基工程方舟拿下本季首勝、領航猿吞下開季5連敗",
-        "林秉聖單場繳出7次抄截"
-      ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "球迷期待他當「拖吊車」看管車侑城！林秉聖幽默拖張傑瑋下水",
-          "url": "https://sports.ettoday.net/news/3280253",
-          "publishedAt": "2026-11-28T22:24:00+08:00",
-          "angle": "聚焦林秉聖的數據與賽後幽默回應防守車侑城的看法。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037999.jpg"
-        },
-        {
-          "name": "自由時報",
-          "title": "PLG》NBA等級都守過了！談對位車侑城 林秉聖：平常心",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5656865",
-          "publishedAt": "2026-11-28T22:10:40+08:00",
-          "angle": "提及葉惟捷關鍵時刻進球及領航猿苦吞開季5連敗。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "林秉聖7抄截助洋基工程方舟本季首勝 不怕防守車侑城",
-          "url": "https://news.nextapple.com/sports/20261128/D11CB88A8EDC317519F2551E7177D19F",
-          "publishedAt": "2026-11-28T21:17:00+08:00",
-          "angle": "強調林秉聖扮演神偷並在延長賽最後5秒貢獻致勝抄截。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/D11CB88A8EDC317519F2551E7177D19F/077a4b7a6a7290dc8737fec8acb14a3a_1280.webp"
-        },
-        {
-          "name": "聯合報",
-          "title": "PLG／林秉聖精彩攻守加葉惟捷關鍵跳投 方舟率先開胡賞領航猿5連敗",
-          "url": "https://udn.com/news/story/7003/9908020",
-          "publishedAt": "2026-11-28T20:21:07+08:00",
-          "angle": "報導兩隊力拚賽季首勝並一路拉鋸至延長賽的過程。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-13hsnyr",
-      "category": "politics",
-      "publishedAt": "2026-11-29T02:02:34+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "九合一開票深夜延誤原因曝光，中選會說明立委補選進度",
-      "highlights": [
-        "中選會主委游盈隆說明九合一開票作業延誤主因在於投票所登錄數據有出入。",
-        "雲林傳出因原住民議員得票數被重複計入總票數，導致選務勾稽出現問題。",
-        "全台8縣市將於明年初舉行區域立委補選。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037579.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "中選會說明開票耽擱原因與投票所登錄有關",
-        "全台將進行8區域立委補選"
+        "雲林縣與花蓮縣的選情皆極度膠著，面臨驗票或逼近驗票門檻。"
       ],
       "topicId": "topic-xmw35f",
       "topicName": "九合一選舉",
       "sources": [
-        {
-          "name": "聯合報",
-          "title": "立委補選時間未定 游盈隆揭今年開票耽擱原因：投票所登錄有出入",
-          "url": "https://udn.com/news/story/124652/9908573",
-          "publishedAt": "2026-11-29T02:02:34+08:00",
-          "angle": "說明中選會主委游盈隆深夜召開記者會解釋開票耽擱原因。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "雲林開票一路到深夜！全國民眾苦等…原因找到了",
-          "url": "https://www.ettoday.net/news/20261129/3280291.htm",
-          "publishedAt": "2026-11-29T01:22:00+08:00",
-          "angle": "指出雲林國小投開票所因議員選票統計重複計入導致數據勾稽不符。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037579.jpg"
-        },
-        {
-          "name": "自由時報",
-          "title": "8區域立委補選明年初登場！游盈隆曝進度",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657061",
-          "publishedAt": "2026-11-29T00:42:58+08:00",
-          "angle": "聚焦全台8縣市將在明年初進行立委補選。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1gtzpdw",
-      "category": "politics",
-      "publishedAt": "2026-11-29T02:00:53+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "2026九合一選舉結果揭曉，藍拿11縣市、綠10縣市",
-      "highlights": [
-        "2026九合一地方選舉於凌晨完成全數開票作業。",
-        "縣市長席次中，國民黨拿下11席、民進黨10席、無黨籍1席。",
-        "議員席次部分，國民黨獲344席維持最多，民進黨取得309席，民眾黨增至34席。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/EBF887A4DAB40BA840578D4B26272C69/d19c1a46f9e265675f6b27fe869187d8_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "commonFacts": [
-        "國民黨拿下11縣市首長",
-        "民進黨拿下10縣市首長",
-        "民眾黨拿下34席議員"
-      ],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "九合一選舉凌晨0時10分完成開票 藍拿11縣市、綠10縣市 白奪34席議員",
-          "url": "https://udn.com/news/story/124652/9908571",
-          "publishedAt": "2026-11-29T02:00:53+08:00",
-          "angle": "列出各政黨在縣市長與民眾黨議員的獲勝席次及投票率數據。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "九合一版圖洗牌！藍守11縣市、綠擴至10 民眾黨議員增至34席",
-          "url": "https://news.nextapple.com/politics/20261129/EBF887A4DAB40BA840578D4B26272C69",
-          "publishedAt": "2026-11-29T02:00:00+08:00",
-          "angle": "詳細列出全台22縣市長及各黨派議員席次細節。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/EBF887A4DAB40BA840578D4B26272C69/d19c1a46f9e265675f6b27fe869187d8_1280.webp"
-        },
-        {
-          "name": "自由時報",
-          "title": "九種公職黨籍比例全曝光！全台議員藍344席、綠309席、白34席",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657069",
-          "publishedAt": "2026-11-29T01:30:47+08:00",
-          "angle": "引用中選會公布的九種公職黨籍比例與各黨當選席次。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1kni6vd",
-      "category": "politics",
-      "publishedAt": "2026-11-29T00:56:11+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "九合一藍綠版圖旗鼓相當，花蓮雲林將驗票且彰化議員爆冷落選",
-      "highlights": [
-        "九合一大選完成開票，藍綠各拿下11席與10席縣市首長。",
-        "彰化縣議員選舉第四選區發生尋求連任的議員以微小差距落選的冷門結果。",
-        "綠營席次成長與政治效應預期將對後續大選產生影響。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9038/c9038039.png",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "藍綠分別拿下11席與10席縣市長",
-        "彰化縣議員選舉出現落選頭"
-      ],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "九合一新版圖 藍11綠10無黨1、花蓮雲林將驗票",
-          "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
-          "publishedAt": "2026-11-29T00:56:11+08:00",
-          "angle": "梳理藍綠各縣市勝負版圖與花蓮、雲林將驗票的動向。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "5連霸夢碎！藍營彰化議員黃正盛「落選頭」 副議長布局生變",
-          "url": "https://www.ettoday.net/news/20261129/3280276.htm",
-          "publishedAt": "2026-11-29T00:15:00+08:00",
-          "angle": "報導彰化縣議員黃正盛以105票之差飲恨落選的狀況。",
-          "image": "https://cdn2.ettoday.net/images/9038/c9038039.png"
-        },
         {
           "name": "Yahoo奇摩新聞",
-          "title": "藍消綠漲！民進黨贏10縣市長雖惜敗雙北 「裙擺效應」可望助攻2028大選",
-          "url": "https://tw.news.yahoo.com/%E8%97%8D%E6%B6%88%E7%B6%A0%E6%BC%B2-%E6%B0%91%E9%80%B2%E9%BB%A8%E8%B4%8F10%E7%B8%A3%E5%B8%82%E9%95%B7%E9%9B%96%E6%83%9C%E6%95%97%E9%9B%99%E5%8C%97-%E8%A3%99%E6%93%BA%E6%95%88%E6%87%89-%E5%8F%AF%E6%9C%9B%E5%8A%A9%E6%94%BB2028%E5%A4%A7%E9%81%B8-155100114.html",
-          "publishedAt": "2026-11-28T15:51:00+08:00",
-          "angle": "分析綠營席次倍增的原因與對2028大選的裙擺效應影響。",
+          "title": "開票到深夜！雲林差173票、花蓮僅贏357票 兩地同陷驗票風暴",
+          "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%A5%A8%E5%88%B0%E6%B7%B1%E5%A4%9C-%E9%9B%B2%E6%9E%97%E5%B7%AE173%E7%A5%A8-%E8%8A%B1%E8%93%AE%E5%83%85%E8%B4%8F357%E7%A5%A8-%E5%85%A9%E5%9C%B0%E5%90%8C%E9%99%B7%E9%A9%97%E7%A5%A8%E9%A2%A8%E6%9A%B4-024900757.html",
+          "publishedAt": "2026-11-29T02:49:00+08:00",
+          "angle": "報導雲林與花蓮縣長選情膠著，票數差距極小並引發驗票關注。",
           "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-10gw050",
-      "category": "politics",
-      "publishedAt": "2026-11-29T00:48:04+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "雲林縣長選戰劉建國險勝張嘉郡，對手將提驗票",
-      "highlights": [
-        "民進黨雲林縣長候選人劉建國最終拿下17萬8357票。",
-        "劉建國以173票之差擊敗國民黨候選人張嘉郡。",
-        "張嘉郡質疑票數有出入，表示將依選罷法提出驗票。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9038/c9038042.png",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "劉建國以173票之差險勝張嘉郡",
-        "落後方將提出驗票"
-      ],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
+        },
+        {
+          "name": "中央社",
+          "title": "九合一選舉後新版圖 藍11綠10無黨1、花蓮雲林將驗票",
+          "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx",
+          "publishedAt": "2026-11-29T00:56:11+08:00",
+          "angle": "統計九合一選舉後藍綠分別拿下11席與10席，並提及花蓮雲林將驗票。",
+          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261129/1998x1049_54626970544.jpg"
+        },
         {
           "name": "自由時報",
           "title": "雲林縣長選戰 劉建國險勝173票、張嘉郡喊驗票",
           "url": "https://news.ltn.com.tw/news/society/breakingnews/5657062",
           "publishedAt": "2026-11-29T00:48:04+08:00",
-          "angle": "提及張嘉郡曾一度自行宣布當選，但最終以173票落敗並喊出驗票。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "173票讓藍天變綠地 劉建國鏡頭前二度鞠躬「我們把雲林贏回來了」",
-          "url": "https://www.ettoday.net/news/20261129/3280281.htm",
-          "publishedAt": "2026-11-29T00:35:00+08:00",
-          "angle": "報導劉建國深夜二度鞠躬謝票並宣布投入縣政準備。",
-          "image": "https://cdn2.ettoday.net/images/9038/c9038042.png"
-        },
-        {
-          "name": "中央社",
-          "title": "雲林縣長選戰 劉建國險勝173票、張嘉郡喊驗票",
-          "url": "https://www.cna.com.tw/news/aipl/202611290010.aspx",
-          "publishedAt": "2026-11-29T00:32:08+08:00",
-          "angle": "引述中央選舉委員會官網最終數據確認票數差距與驗票決定。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1gzv3mn",
-      "category": "sports",
-      "publishedAt": "2026-11-29T00:10:00+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "2026臺北城市盃跆拳道邀請賽明登場，邀請多國好手與知名選手代言",
-      "highlights": [
-        "2026臺北城市盃跆拳道邀請賽將於11月29日至12月1日在臺北體育館舉行。",
-        "本屆賽事吸引國內各縣市及南韓、日本、泰國、美國、墨西哥與俄羅斯等6國隊伍參賽。",
-        "賽前記者會邀請林唯均與周柔均擔任賽事代言人，期盼助國內選手與國際接軌。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037973.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "2026台北城市盃跆拳道邀請賽於11月29日至12月1日在台北體育館舉行",
-        "本屆邀請國內各縣市及南韓、日本、墨西哥、俄羅斯、泰國、美國等地隊伍參賽"
-      ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "2026臺北城市盃明點燃戰火！林唯均、周柔均跆拳道雙美當代言人",
-          "url": "https://sports.ettoday.net/news/3280240",
-          "publishedAt": "2026-11-29T00:10:00+08:00",
-          "angle": "報導賽事將於明起一連三天在臺北體育館登場，並介紹代言人林唯均與周柔均。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037973.jpg"
-        },
-        {
-          "name": "自由時報",
-          "title": "跆拳道》台北城市盃開踢 世錦賽U17銀牌周柔均代言拚連霸",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5656418",
-          "publishedAt": "2026-11-28T16:17:33+08:00",
-          "angle": "指出賽事明起展開，並提及周柔均將力拚連霸。",
-          "image": null
-        },
-        {
-          "name": "聯合報",
-          "title": "跆拳道／台北城市盃邀請賽邁入第16屆 美墨俄好手也來台參賽",
-          "url": "https://udn.com/news/story/7005/9907662",
-          "publishedAt": "2026-11-28T15:51:56+08:00",
-          "angle": "提到台北城市盃邀請賽已邁入第16屆。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-3a4439",
-      "category": "international",
-      "publishedAt": "2026-11-28T23:51:42+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "新北市長選舉結果出爐與澳洲維多利亞州選舉動態",
-      "highlights": [
-        "新北市長選舉中，國民黨候選人李四川以逾110萬票勝出，延續國民黨在新北市的執政紀錄。",
-        "民進黨候選人蘇巧慧雖落敗，但仍拿下105萬票，超越當年蔡英文參選新北市長的得票數。",
-        "澳洲保守派陣營可望在維多利亞州選舉中勝出，終結工黨逾10年的執政。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261129/999x524_023957851961.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "李四川雙和票倉大勝 蘇巧慧超越當年蔡英文新北市長得票數",
-          "url": "https://www.cna.com.tw/news/aipl/202611280244.aspx",
-          "publishedAt": "2026-11-28T23:51:42+08:00",
-          "angle": "報導李四川在中永和票倉拉開差距勝選，蘇巧慧獲105萬票突破歷史紀錄。",
-          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261129/999x524_023957851961.jpg"
-        },
-        {
-          "name": "公視",
-          "title": "李四川獲勝謝新北市民肯定 蘇巧慧敗選歎「可能需150分努力」",
-          "url": "https://news.pts.org.tw/article/837807",
-          "publishedAt": "2026-11-28T23:05:36+08:00",
-          "angle": "報導李四川感謝市民肯定，並提及新北市升格後由國民黨持續執政，蘇巧慧則坦言需更多努力。",
-          "image": null
-        },
-        {
-          "name": "聯合報",
-          "title": "澳洲維多利亞州選舉保守派可望勝出 終結工黨執政",
-          "url": "https://udn.com/news/story/6809/9908199",
-          "publishedAt": "2026-11-28T21:51:09+08:00",
-          "angle": "報導澳洲維多利亞州保守派可望勝出並終結工黨執政。",
+          "angle": "聚焦雲林縣長選戰由劉建國險勝173票，張嘉郡將提起驗票。",
           "image": null
         }
       ]
@@ -844,629 +751,594 @@
       ]
     },
     {
-      "id": "evt-4s278j",
+      "id": "evt-mmw2wo",
       "category": "sports",
-      "publishedAt": "2026-11-28T18:18:07+08:00",
+      "publishedAt": "2026-11-28T16:52:42+08:00",
       "firstSeenAt": "2026-11-29T02:15:51+08:00",
       "sourceCount": 3,
-      "title": "NBA盃最新戰況：獨行俠逆轉晉級、詹姆斯率76人闖8強",
+      "title": "芝加哥小熊接連網羅佐藤輝明與伊藤大海等日本球星",
       "highlights": [
-        "獨行俠少主佛雷格砍下34分並繳出全能數據，助球隊逆轉並全勝晉級NBA盃淘汰賽。",
-        "詹姆斯攻下21分，率領費城76人擊敗溜馬，隊史首度闖進NBA盃8強。",
-        "衛冕軍紐約尼克不敵邁阿密熱火，無緣晉級下一階段。"
+        "日職火腿隊投手伊藤大海已與芝加哥小熊達成加盟共識。",
+        "小熊隊近期一口氣補強佐藤輝明與伊藤大海一投一打兩名日籍球星。",
+        "小熊隊除了伊藤大海，也宣佈簽下洋基牛棚大將亞布洛來增加牛棚深度。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/46B0E28595B1071C06BBAA1C91AD2DDC/c8b0e692804024996724651d1a8aa0aa_1280.webp",
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/F71167E6088EC92D39E95A12831F7B1C/1e6dca2b3b2af84a1c441c79c39bc242_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [
+        "芝加哥小熊隊網羅了日籍球員伊藤大海與佐藤輝明。"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "MLB／簽了日本名將還不夠！ 小熊隊再簽洋基牛棚大將",
+          "url": "https://udn.com/news/story/6999/9907656",
+          "publishedAt": "2026-11-28T16:52:42+08:00",
+          "angle": "報導小熊隊在簽下伊藤大海後，再網羅洋基牛棚大將亞布洛。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "伊藤大海與MLB小熊達成加盟共識 與佐藤輝明當隊友",
+          "url": "https://www.cna.com.tw/news/aspt/202611280070.aspx",
+          "publishedAt": "2026-11-28T14:41:15+08:00",
+          "angle": "報導伊藤大海與小熊達成加盟共識，與佐藤輝明當隊友。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "情有獨鐘！少了兩名日本球星的小熊 接連網羅日本球員佐藤輝明與伊藤大海",
+          "url": "https://news.nextapple.com/sports/20261128/F71167E6088EC92D39E95A12831F7B1C",
+          "publishedAt": "2026-11-28T14:08:00+08:00",
+          "angle": "強調小熊在少了兩名日本球星後，接連網羅佐藤輝明與伊藤大海。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/F71167E6088EC92D39E95A12831F7B1C/1e6dca2b3b2af84a1c441c79c39bc242_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-fxqwfi",
+      "category": "sports",
+      "publishedAt": "2026-11-28T15:06:00+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 3,
+      "title": "馬刺逆轉湖人晉級NBA盃8強，76人首度闖入",
+      "highlights": [
+        "聖安東尼奧馬刺在最多落後20分的情況下逆轉湖人，以99比96晉級NBA盃8強。",
+        "馬刺卡斯特得到26分含關鍵3分球，溫班亞馬則貢獻25分與16籃板。",
+        "費城76人擊敗溜馬，隊史首度闖進NBA盃8強，衛冕軍尼克則遭淘汰。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/E69AD0FF2C10DB817C73F89C6F85108D/336a4c52736786808ac6c280d592b4c1_1280.webp",
         "sourceName": "壹蘋新聞網"
       },
       "commonFacts": [],
       "sources": [
         {
-          "name": "聯合報",
-          "title": "NBA／佛雷格全能數據創史上最年輕紀錄 獨行俠全勝晉級NBA盃淘汰賽",
-          "url": "https://udn.com/news/story/7002/9907851",
-          "publishedAt": "2026-11-28T18:18:07+08:00",
-          "angle": "報導19歲少主佛雷格拿下全能數據帶領獨行俠逆轉勝。",
-          "image": null
+          "name": "壹蘋新聞網",
+          "title": "城堡哥26分包括關鍵3分球 馬刺淘汰湖人晉級NBA盃8強賽",
+          "url": "https://news.nextapple.com/sports/20261128/E69AD0FF2C10DB817C73F89C6F85108D",
+          "publishedAt": "2026-11-28T15:06:00+08:00",
+          "angle": "報導馬刺靠著卡斯特與溫班亞馬的發揮擊敗湖人晉級8強。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/E69AD0FF2C10DB817C73F89C6F85108D/336a4c52736786808ac6c280d592b4c1_1280.webp"
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "這像快42歲的嗎？詹姆士狀態依舊火熱砍下21分 幫助76人輕鬆晉級NBA盃8強賽",
-          "url": "https://news.nextapple.com/sports/20261128/46B0E28595B1071C06BBAA1C91AD2DDC",
-          "publishedAt": "2026-11-28T14:47:00+08:00",
-          "angle": "報導即將42歲的詹姆士狀態火熱攻下21分助76人晉級。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/46B0E28595B1071C06BBAA1C91AD2DDC/c8b0e692804024996724651d1a8aa0aa_1280.webp"
+          "name": "聯合報",
+          "title": "NBA／率馬刺晉級NBA盃淘汰賽 溫班亞瑪直言充分感受湖人很強",
+          "url": "https://udn.com/news/story/7002/9907616",
+          "publishedAt": "2026-11-28T14:44:12+08:00",
+          "angle": "報導溫班亞瑪賽後直言感受到湖人很強，馬刺逆轉晉級淘汰賽。",
+          "image": null
         },
         {
           "name": "中央社",
           "title": "詹姆斯率76人首闖NBA盃8強 衛冕軍尼克慘遭淘汰",
           "url": "https://www.cna.com.tw/news/aspt/202611280069.aspx",
           "publishedAt": "2026-11-28T14:24:12+08:00",
-          "angle": "報導76人首闖8強，衛冕軍尼克慘遭淘汰。",
+          "angle": "報導76人首闖NBA盃8強，衛冕軍尼克遭到淘汰。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-qoy8qm",
-      "category": "tech",
-      "publishedAt": "2026-11-28T18:13:00+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
-      "sourceCount": 3,
-      "title": "蘋果傳推4款公益配色新品，紅色HomePod mini 2實照曝光",
+      "id": "evt-7idj1n",
+      "category": "politics",
+      "publishedAt": "2026-11-29T11:41:33+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "九合一選舉藍綠席次消長，新竹縣終結25年執政變天",
       "highlights": [
-        "蘋果傳出將重新推出4款採用(PRODUCT)RED特別版配色的新品。",
-        "紅色款HomePod mini 2的盒裝與實機照片已在社群流傳。",
-        "蘋果將於12月1日在紐約舉辦(PRODUCT)RED成立20週年特別活動。"
+        "22縣市地方選舉落幕，國民黨席次從15席降至11席，民進黨則從5席增加至10席。",
+        "學者指出此次選舉結果顯示台灣政壇出現「搖擺縣市」。",
+        "民進黨鄭朝方以17萬4384票打破紀錄，成功翻轉新竹縣，終結國民黨25年執政。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/8414ACBD34D8B99E3D3E96719E66F504/f2a2ca1982593c1fba5f66452dab308c_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://cdn2.ettoday.net/images/9038/c9038048.jpg",
+        "sourceName": "ETtoday"
       },
       "commonFacts": [],
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
       "sources": [
         {
-          "name": "壹蘋新聞網",
-          "title": "紅色HomePod mini 2疑提前現身 蘋果傳推4款公益配色",
-          "url": "https://news.nextapple.com/aitech/20261128/8414ACBD34D8B99E3D3E96719E66F504",
-          "publishedAt": "2026-11-28T18:13:00+08:00",
-          "angle": "報導HomePod mini 2紅色款盒裝照片在社群流傳，具備紅色網布與白色觸控面板。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/8414ACBD34D8B99E3D3E96719E66F504/f2a2ca1982593c1fba5f66452dab308c_1280.webp"
+          "name": "自由時報",
+          "title": "6縣市藍天變綠地 學者分析：台灣出現「搖擺縣市」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657314",
+          "publishedAt": "2026-11-29T11:41:33+08:00",
+          "angle": "分析藍綠席次變化，並指出台灣出現搖擺縣市現象。",
+          "image": null
         },
         {
           "name": "ETtoday",
-          "title": "超鮮豔！蘋果「經典紅」新品實照曝光 傳下週 4 大產品齊發",
-          "url": "https://www.ettoday.net/news/20261128/3279223.htm",
-          "publishedAt": "2026-11-28T12:48:00+08:00",
-          "angle": "報導蘋果傳下週將有4款經典紅新品齊發，搶先曝光HomePod mini 2外型。",
-          "image": "https://cdn2.ettoday.net/images/3219/c3219136.jpg"
+          "title": "25年藍天變綠地「鄭朝方破17萬票」創紀錄！翻轉新竹縣",
+          "url": "https://www.ettoday.net/news/20261129/3280366.htm",
+          "publishedAt": "2026-11-29T11:18:00+08:00",
+          "angle": "報導鄭朝方打破紀錄並終結新竹縣25年藍天執政。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038048.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-uss5qb",
+      "category": "politics",
+      "publishedAt": "2026-11-29T11:37:00+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "金門地方選舉結果，涉賄收押中2議員候選人高票當選",
+      "highlights": [
+        "金門地方選舉19席議員結果出爐",
+        "因涉賄而被收押的候選人董家瑋與莊勝騏雙雙當選",
+        "選舉結果引發外界關注與討論"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/04590E280070684E7EF9EF021A5773F2/f306aa504c3529dc53589695d8aaa0a1_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "金門涉賄收押中2議員候選人 高票當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657007",
+          "publishedAt": "2026-11-29T11:37:00+08:00",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "投票日查賄不鬆懈！嘉檢聲押民雄議員鄉代候選人樁腳獲准",
+          "url": "https://news.nextapple.com/local/20261129/04590E280070684E7EF9EF021A5773F2",
+          "publishedAt": "2026-11-29T10:18:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/04590E280070684E7EF9EF021A5773F2/f306aa504c3529dc53589695d8aaa0a1_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-2e6dzl",
+      "category": "politics",
+      "publishedAt": "2026-11-29T11:33:55+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "蔣萬安兌現承諾頂銀白髮謝票，現場支持者反應曝光",
+      "highlights": [
+        "台北市長蔣萬安展開謝票大車掃行程",
+        "兌現承諾以一頭銀白色新髮型現身",
+        "新造型一亮相即引起現場支持者轟動"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/2102E9093FC06CE5B282D38C4E0DF0D2/d0330b2d4d3883adeb41983438ff88a6_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "topicId": "topic-xmw35f",
+      "topicName": "九合一選舉",
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "AI銀白髮成真！蔣萬安帥造型謝票 市民反應曝光",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657297",
+          "publishedAt": "2026-11-29T11:33:55+08:00",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "2028選總統？蔣萬安：未來四年我是台北市長",
+          "url": "https://news.nextapple.com/politics/20261129/2102E9093FC06CE5B282D38C4E0DF0D2",
+          "publishedAt": "2026-11-29T11:26:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/2102E9093FC06CE5B282D38C4E0DF0D2/d0330b2d4d3883adeb41983438ff88a6_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-ffuqc",
+      "category": "life",
+      "publishedAt": "2026-11-29T11:28:36+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "投票返鄉疏運持續，航港局呼籲利用離島海運剩餘艙位",
+      "highlights": [
+        "因應九合一選舉民眾返鄉投票需求踴躍",
+        "航港局協調航商整備相關海運疏運作業",
+        "馬祖、澎湖及綠島返台航線仍有艙位供民眾利用"
+      ],
+      "image": null,
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "離島返台海運仍有艙位 航港局籲多加利用",
+          "url": "https://udn.com/news/story/7266/9908793",
+          "publishedAt": "2026-11-29T11:28:36+08:00",
+          "image": null
         },
         {
           "name": "Yahoo奇摩新聞",
-          "title": "買了可以做公益的蘋果 Product(RED) 新品12月回歸搶先看...同場加映聖誕季推薦清單",
-          "url": "https://tw.news.yahoo.com/apples-productred-expected-to-return-on-december-1-005452098.html",
-          "publishedAt": "2026-11-28T00:54:52+08:00",
-          "angle": "結合蘋果將舉辦20週年活動的消息，預告可能推出AirPods Max 2與周邊配件。",
+          "title": "選後返程別只搶機票！3離島海運航線還有空位 航港局曝船班時間",
+          "url": "https://tw.news.yahoo.com/%E9%81%B8%E5%BE%8C%E8%BF%94%E7%A8%8B%E5%88%A5%E5%8F%AA%E6%90%B6%E6%A9%9F%E7%A5%A8-3%E9%9B%A2%E5%B3%B6%E6%B5%B7%E9%81%8B%E8%88%AA%E7%B7%9A%E9%82%84%E6%9C%89%E7%A9%BA%E4%BD%8D-%E8%88%AA%E6%B8%AF%E5%B1%80%E6%9B%9D%E8%88%B9%E7%8F%AD%E6%99%82%E9%96%93-030700106.html",
+          "publishedAt": "2026-11-29T03:07:00+08:00",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-1wckhij",
-      "category": "life",
-      "publishedAt": "2026-11-28T17:30:28+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 3,
-      "title": "地方選舉前夕檢警積極查賄，多起現金買票與涉案人員遭收押",
-      "highlights": [
-        "南投有樁腳涉嫌為議員及鄉代候選人以每票3000元或1000元現金買票，遭羈押禁見。",
-        "彰化地檢署持續查賄，包含運鈔車司機與多起里長候選人涉賄案遭到收押或交保。",
-        "彰化地檢署統計地方選舉收押禁見人數已達15人，其中包括議長涉嫌詐領公費案。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037363.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "涉幫縣議員、鄉代候選人現金買票 南投2樁腳羈押禁見",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656487",
-          "publishedAt": "2026-11-28T17:30:28+08:00",
-          "angle": "報導南投檢警查獲樁腳分別以每票3000元與1000元為候選人買票並收押。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "彰化議員候選人涉買票 運鈔車司機遭收押禁見",
-          "url": "https://www.cna.com.tw/news/asoc/202611280079.aspx",
-          "publishedAt": "2026-11-28T16:01:36+08:00",
-          "angle": "報導彰化地檢署偵辦現金買票案，運鈔車司機與相關涉賄人員遭收押或交保。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "本週進入買票高峰期！彰檢查賄大掃蕩 謝典霖等15人收押禁見",
-          "url": "https://www.ettoday.net/news/20261128/3280016.htm",
-          "publishedAt": "2026-11-28T15:38:00+08:00",
-          "angle": "報導彰化進入查賄高峰期，聲請羈押獲准達15人，包含議長謝典霖仍在看守所中。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037363.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-qi44vo",
-      "category": "finance",
-      "publishedAt": "2026-11-28T11:55:00+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
-      "sourceCount": 3,
-      "title": "2026九合一選後台股表現與萬家福網購遭攻擊事件",
-      "highlights": [
-        "2026九合一選前台股與匯市歷經壓力測試，選後將回歸基本面。",
-        "外資今年截至11月27日累計賣超台股近3.5兆元。",
-        "萬家福網購系統遭攻擊，部分會員與訂單資料可能遭不當擷取。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/3689/c3689011.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [],
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "股滙雙殺！ 謝金河：選前台灣金融市場歷經嚴厲壓力測試",
-          "url": "https://finance.ettoday.net/news/3279865",
-          "publishedAt": "2026-11-28T11:55:00+08:00",
-          "angle": "謝金河指出選前台灣金融市場歷經嚴厲壓力測試，選後將回歸基本面。",
-          "image": "https://cdn2.ettoday.net/images/3689/c3689011.jpg"
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "外資今年狂賣台股近3.5兆！法人喊AI產業止穩 有望上看5萬點",
-          "url": "https://news.nextapple.com/finance/20261128/B08419B0D9608EC28CF7DFB6DD9841CB",
-          "publishedAt": "2026-11-28T10:39:00+08:00",
-          "angle": "報導台股27日收盤表現與外資今年累計賣超金額。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/B08419B0D9608EC28CF7DFB6DD9841CB/9055449633c29525d7faccb727b237dc_1280.webp"
-        },
-        {
-          "name": "中央社",
-          "title": "萬家福網購系統遭攻擊 未發現信用卡等金融資料外洩",
-          "url": "https://www.cna.com.tw/news/ahel/202611280009.aspx",
-          "publishedAt": "2026-11-28T07:57:56+08:00",
-          "angle": "報導萬家福網購系統遭攻擊，確認無金融帳戶與信用卡資料外洩。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1fefssq",
-      "category": "finance",
-      "publishedAt": "2026-11-29T01:12:03+08:00",
+      "id": "evt-1i9497k",
+      "category": "international",
+      "publishedAt": "2026-11-29T11:22:33+08:00",
       "firstSeenAt": "2026-11-29T02:15:51+08:00",
       "sourceCount": 2,
-      "title": "美國黑色星期五網購支出成長11%",
+      "title": "面對中國車企強力競爭，南韓現代汽車力爭3年縮小成本差距",
       "highlights": [
-        "奧多比分析公司數據顯示，美國黑色星期五網購支出達131億美元。",
-        "網購金額較去年成長11%，超越原先預測。",
-        "實體店來客數減少2.2%，消費者主要搶購玩具與AI科技產品。"
+        "中國電動車在全球銷量成為強勁對手，促使德系與韓系車廠積極尋求應對方案。",
+        "南韓現代汽車高層表態，力拚在3年內縮小與中國車企的成本差距。",
+        "德國經濟學家甚至曾建議將福斯汽車賣給中國以應對市場變局。"
       ],
       "image": {
-        "url": "https://ec.ltn.com.tw/assets/images/1200_ec.png",
-        "sourceName": "自由時報"
-      },
-      "commonFacts": [
-        "美國黑色星期五網購支出年增11%，達到131億美元。",
-        "實體店來客數減少2.2%。"
-      ],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "美國黑色星期五網購年增11% 實體店來客數減2.2%",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5657068",
-          "publishedAt": "2026-11-29T01:12:03+08:00",
-          "angle": "報導消費者在通膨下仍搶購熱門玩具與AI科技產品及生活必需品。",
-          "image": "https://ec.ltn.com.tw/assets/images/1200_ec.png"
-        },
-        {
-          "name": "中央社",
-          "title": "美國黑色星期五網購年增11% 實體店來客數減2.2%",
-          "url": "https://www.cna.com.tw/news/aopl/202611290012.aspx",
-          "publishedAt": "2026-11-29T01:04:13+08:00",
-          "angle": "引述奧多比分析公司數據說明網購與實體店的銷售狀況。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1mudb90",
-      "category": "finance",
-      "publishedAt": "2026-11-29T01:00:00+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 2,
-      "title": "台股震盪加劇，永豐投顧預估下週指數在36000點至40000點區間",
-      "highlights": [
-        "台股本週在黃仁勳回歸帶動下跌深反彈，但在年線附近劇烈震盪。",
-        "2026九合一選舉結果底定，市場焦點轉向外資現貨賣超與匯率走勢。",
-        "永豐投顧指出中期趨勢尚未確認，若跌破36811點缺口須提防再度探低。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/C5599A2596615E496F047383BF7CEE19/f786f672e212598e8473c6f0fed50b31_1280.webp",
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/CD289B6682BA3405B5DD6D681511060E/7a383267f61f7990d9adf143e6b8864e_1280.webp",
         "sourceName": "壹蘋新聞網"
       },
-      "commonFacts": [
-        "永豐投顧預估下週指數區間落在36000點至40000點。",
-        "若跌破36811點缺口須提防再度探低。"
-      ],
       "sources": [
         {
-          "name": "壹蘋新聞網",
-          "title": "台股反彈曇花一現？投顧估下週震盪加劇 跌破警戒線恐再探低",
-          "url": "https://news.nextapple.com/finance/20261129/C5599A2596615E496F047383BF7CEE19",
-          "publishedAt": "2026-11-29T01:00:00+08:00",
-          "angle": "指出台股反彈目前仍屬超跌後的技術性反彈，中期趨勢尚未確認。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/C5599A2596615E496F047383BF7CEE19/f786f672e212598e8473c6f0fed50b31_1280.webp"
+          "name": "聯合報",
+          "title": "與陸企競爭！韓現代汽車爭3年縮成本差距",
+          "url": "https://udn.com/news/story/7333/9908882",
+          "publishedAt": "2026-11-29T11:22:33+08:00",
+          "image": null
         },
         {
-          "name": "ETtoday",
-          "title": "選舉不確定因素消失 台股臉色受2大資金流向影響",
-          "url": "https://finance.ettoday.net/news/3279789",
-          "publishedAt": "2026-11-28T20:00:00+08:00",
-          "angle": "提到選舉不確定因素消失，盤勢走向受外資賣超與新台幣匯率兩大資金流向影響。",
-          "image": "https://cdn2.ettoday.net/images/7799/c7799762.jpg"
+          "name": "壹蘋新聞網",
+          "title": "Hyundai純電休旅Mercury亮相 百秒換電技術明年導入量產",
+          "url": "https://news.nextapple.com/gadget/20261128/CD289B6682BA3405B5DD6D681511060E",
+          "publishedAt": "2026-11-28T00:03:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/CD289B6682BA3405B5DD6D681511060E/7a383267f61f7990d9adf143e6b8864e_1280.webp"
         }
       ]
     },
     {
-      "id": "evt-n58r6y",
+      "id": "evt-393ru7",
       "category": "international",
-      "publishedAt": "2026-11-28T22:56:06+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "publishedAt": "2026-11-29T11:15:19+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "澤倫斯基坦承烏克蘭攻擊利比亞俄艦未事先與歐洲盟友協調",
+      "title": "傳烏克蘭多線反攻收復失土，澤倫斯基下達密令準備摧毀克里米亞大橋",
       "highlights": [
-        "烏克蘭攻擊停泊在利比亞港口的俄羅斯軍艦，引發戰事升級疑慮。",
-        "烏克蘭總統澤倫斯基坦承，此項軍事行動並未事先與歐洲盟友協調。",
-        "先前澤倫斯基曾稱這類攻擊皆會與盟友協調，遭到義大利外交部長公開駁斥。"
+        "烏克蘭傳出在多條戰線進行反攻並成功收復失土。",
+        "烏克蘭總統澤倫斯基傳出下達密令，計畫發動最後一擊。",
+        "行動目標直指摧毀具有戰略意義的克里米亞大橋。"
       ],
       "image": {
-        "url": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/5656939_1_1.jpg",
+        "url": "https://img.ltn.com.tw/Upload/news/600/2026/11/29/phpf6R4iu.jpg",
         "sourceName": "自由時報",
         "width": 800,
-        "height": 493
+        "height": 450
       },
-      "commonFacts": [
-        "烏克蘭總統澤倫斯基表示擊沉利比亞俄艦未事先與歐盟友協調。"
-      ],
       "sources": [
         {
           "name": "自由時報",
-          "title": "遭義大利打臉 澤倫斯基認了：利比亞襲俄艦未先與歐洲協調",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656939",
-          "publishedAt": "2026-11-28T22:56:06+08:00",
-          "angle": "報導澤倫斯基先前稱會與盟友協調，遭義大利外長駁斥後才坦承未事先協調。",
-          "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/5656939_1_1.jpg"
+          "title": "自由說新聞》傳烏多線反攻收復失土！ 澤倫斯基密令「最後一擊」摧毀克里米亞大橋",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657300",
+          "publishedAt": "2026-11-29T11:15:19+08:00",
+          "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/29/phpf6R4iu.jpg"
         },
         {
           "name": "中央社",
-          "title": "澤倫斯基：烏克蘭擊沉利比亞俄艦 未事先與歐盟友協調",
-          "url": "https://www.cna.com.tw/news/aopl/202611280115.aspx",
-          "publishedAt": "2026-11-28T19:01:59+08:00",
-          "angle": "簡短報導澤倫斯基在基輔表示該次行動未與歐洲盟友協調。",
+          "title": "九合一選舉落幕 台北市長選情獲中國網友關注",
+          "url": "https://www.cna.com.tw/news/acn/202611290051.aspx",
+          "publishedAt": "2026-11-29T11:10:49+08:00",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-1d7xqrw",
-      "category": "finance",
-      "publishedAt": "2026-11-28T22:07:05+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "id": "evt-s3fous",
+      "category": "sports",
+      "publishedAt": "2026-11-29T11:02:51+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "今彩539第115288期開獎，頭獎槓龜",
+      "title": "日本棒球隊啟動世界12強賽情蒐，監督井口資仁布局備戰",
       "highlights": [
-        "今彩539第115288期於28日開獎。",
-        "本期中獎號碼為17、28、34、04、12。",
-        "派彩結果顯示頭獎槓龜。"
+        "2027年世界12強棒球賽16支參賽球隊底定，日本隊著手布局情蒐作業。",
+        "新任監督井口資仁表示將對所有對手做好情蒐準備，目標奪回冠軍並取得洛杉磯奧運門票。",
+        "井口資仁預告明年3月將帶超過28人來台打交流賽與中華隊交手。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/4A0E1BB59054B5845CED40885C588689/e1bfd978473d0faf016ba5015b1bd4ea_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/29/35564607.jpg&M=1&s=Y&x=256&y=0&sw=779&sh=519&exp=3600",
+        "sourceName": "聯合報",
+        "width": 779,
+        "height": 519
       },
       "commonFacts": [
-        "今彩539第115288期頭獎槓龜。"
-      ],
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "今彩539第115288期 頭獎槓龜",
-          "url": "https://www.cna.com.tw/news/ahel/202611280200.aspx",
-          "publishedAt": "2026-11-28T22:07:05+08:00",
-          "angle": "公布今彩539第115288之中獎號碼與頭獎槓龜結果。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "樂透開獎！20261128今彩539、39樂合彩、三星彩、四星彩獎號出爐",
-          "url": "https://news.nextapple.com/life/20261128/4A0E1BB59054B5845CED40885C588689",
-          "publishedAt": "2026-11-28T21:04:00+08:00",
-          "angle": "同時列出今彩539、39樂合彩、三星彩與四星彩的開獎資訊。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/4A0E1BB59054B5845CED40885C588689/e1bfd978473d0faf016ba5015b1bd4ea_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-y1ee4m",
-      "category": "international",
-      "publishedAt": "2026-11-28T21:50:56+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 2,
-      "title": "馬來西亞公民團體冒雨遊行，呼籲暫緩納吉居家服刑",
-      "highlights": [
-        "馬來西亞前首相納吉獲准居家服刑引發社會關注。",
-        "反貪腐與制度改革公民團體在吉隆坡發起冒雨遊行集會。",
-        "訴求包含暫緩執行納吉居家服刑令、落實檢察官職權分立及重啟涉貪調查。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261128/1024x768_wmky_0_C20261128000235.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [
-        "馬來西亞公民團體在吉隆坡遊行，要求暫緩前首相納吉居家服刑。"
+        "日本隊新任監督井口資仁正著手布局世界12強棒球賽的情蒐作業。"
       ],
       "sources": [
         {
           "name": "聯合報",
-          "title": "馬來西亞反貪腐團體冒雨遊行 籲暫緩前首相納吉居家服刑",
-          "url": "https://udn.com/news/story/6809/9908195",
-          "publishedAt": "2026-11-28T21:50:56+08:00",
-          "angle": "報導反貪腐團體冒雨遊行，要求暫緩居家服刑並敦促政府落實制度改革。",
-          "image": null
+          "title": "12強賽／日本備戰啟動全球情蒐 井口資仁預告帶超過28人來台打交流賽",
+          "url": "https://udn.com/news/story/7001/9908846",
+          "publishedAt": "2026-11-29T11:02:51+08:00",
+          "angle": "報導日本隊啟動全球情蒐，並提及井口資仁預告明年3月將帶超過28人來台與中華隊打交流賽。",
+          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/29/35564607.jpg&M=1&s=Y&x=256&y=0&sw=779&sh=519&exp=3600"
         },
         {
-          "name": "中央社",
-          "title": "大馬反貪腐團體冒雨遊行 籲暫緩納吉居家服刑",
-          "url": "https://www.cna.com.tw/news/aopl/202611280178.aspx",
-          "publishedAt": "2026-11-28T21:35:17+08:00",
-          "angle": "指出遊行訴求除了暫緩納吉居家服刑，還包括總檢察長與檢察官職權分立及重啟涉貪調查。",
-          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261128/1024x768_wmky_0_C20261128000235.jpg"
+          "name": "自由時報",
+          "title": "棒球》奪還12強冠軍！日本隊備戰啟動情報戰 井口監督：不只台韓...",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657265",
+          "publishedAt": "2026-11-29T11:00:36+08:00",
+          "angle": "報導井口資仁首度執教國家隊的目標是奪回12強冠軍並取得奧運門票，近期已展開情報戰計畫。",
+          "image": null
         }
       ]
     },
     {
-      "id": "evt-1fz7d2l",
-      "category": "sports",
-      "publishedAt": "2026-11-28T21:31:15+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "id": "evt-n4094m",
+      "category": "life",
+      "publishedAt": "2026-11-29T10:58:00+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "世界12強資格賽落幕，尼加拉瓜與中國搶下最後兩席會內賽",
+      "title": "未來1週天氣逐日回暖，日夜溫差大、早晚仍偏涼",
       "highlights": [
-        "2027世界棒球12強資格賽的參賽隊伍全數出爐。",
-        "尼加拉瓜以4比1擊敗中國，取得3戰全勝戰績。",
-        "捷克雖以6比1擊敗英國開胡，但雙雙出局，由尼加拉瓜與中國晉級會內賽。"
+        "今天清晨受強烈輻射冷卻影響，本島平地出現低溫，新竹縣關西鎮測得8.1度。",
+        "未來1週沒有明顯冷氣團南下，各地天氣大多晴朗穩定。",
+        "白天高溫逐日回升接近30度，但早晚溫差可能達10度左右。"
       ],
       "image": {
-        "url": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/28/phpCGCSWX.jpg",
+        "url": "https://cdn2.ettoday.net/images/9038/c9038176.png",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "未來1週天氣晴朗穩定，白天逐日回暖，但早晚因輻射冷卻日夜溫差大。"
+      ],
+      "sources": [
+        {
+          "name": "ETtoday",
+          "title": "未來一周逐日回暖 日夜溫差可能達10度",
+          "url": "https://www.ettoday.net/news/20261129/3280395.htm",
+          "publishedAt": "2026-11-29T10:58:00+08:00",
+          "angle": "指出未來一周天氣晴朗穩定，白天高溫接近30度，日夜溫差可能達10度。",
+          "image": "https://cdn2.ettoday.net/images/9038/c9038176.png"
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "一早冷到剩8.1°C！未來1週天氣大反轉 白天暖如春、早晚仍涼",
+          "url": "https://news.nextapple.com/life/20261129/E1DAEAA55D578D9CDA169AE004E566CD",
+          "publishedAt": "2026-11-29T10:27:00+08:00",
+          "angle": "報導清晨因強烈輻射冷卻出現低溫，並指出未來1週無明顯冷氣團且白天暖如春。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/E1DAEAA55D578D9CDA169AE004E566CD/eb559dcdabffa89a4dc9fa1ddcdaf61c_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-11x6s7i",
+      "category": "sports",
+      "publishedAt": "2026-11-29T10:33:32+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "大聯盟自由市場動態：藍鳥簽下日籍投手平良海馬與火球男莫瑞亨",
+      "highlights": [
+        "西武獅隊投手平良海馬透過入札制度加盟藍鳥，但球團官方社群發文時漏掉名字中的「良」字。",
+        "教士27歲明星火球後援左投莫瑞亨以5年1.15億美元加盟藍鳥。",
+        "傳出洋基在爭奪莫瑞亨的過程中屈居下風，正尋求補強備案。"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpMXnflq.jpg",
         "sourceName": "自由時報",
         "width": 2000,
-        "height": 1332
+        "height": 1333
       },
-      "commonFacts": [
-        "尼加拉瓜與中國晉級世界12強會內賽。"
-      ],
+      "commonFacts": [],
       "sources": [
+        {
+          "name": "聯合報",
+          "title": "MLB／藍鳥社群發文歡迎平良海馬卻無「良」 日本球迷笑了：不可能吧！",
+          "url": "https://udn.com/news/story/6999/9908782",
+          "publishedAt": "2026-11-29T10:33:32+08:00",
+          "angle": "報導平良海馬加盟藍鳥隊，但球團官方社群在日文發文中誤植漏掉名字一字。",
+          "image": null
+        },
         {
           "name": "自由時報",
-          "title": "12強》尼加拉瓜3戰全勝！中國最終戰輸球 資格賽晉級球隊誕生",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5656743",
-          "publishedAt": "2026-11-28T21:31:15+08:00",
-          "angle": "報導尼加拉瓜擊敗中國拿下3連勝收尾。",
-          "image": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/28/phpCGCSWX.jpg"
-        },
-        {
-          "name": "聯合報",
-          "title": "12強賽／捷克擊敗英國還是同時出局 中國、尼加拉瓜搶下會內賽最後兩席",
-          "url": "https://udn.com/news/story/7001/9907653",
-          "publishedAt": "2026-11-28T15:39:19+08:00",
-          "angle": "報導捷克擊敗英國但雙雙出局，確定由中國與尼加拉瓜晉級會內賽。",
-          "image": null
+          "title": "MLB》搶輸藍鳥！洋基對明星火球男報價曝光 美媒曝條紋軍補強備案",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657221",
+          "publishedAt": "2026-11-29T10:25:07+08:00",
+          "angle": "報導教士明星左投莫瑞亨以5年1.15億美元加盟藍鳥，洋基則在爭奪戰中失利。",
+          "image": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpMXnflq.jpg"
         }
       ]
     },
     {
-      "id": "evt-1o365pl",
-      "category": "sports",
-      "publishedAt": "2026-11-28T21:12:00+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "id": "evt-508cma",
+      "category": "finance",
+      "publishedAt": "2026-11-29T10:25:25+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "湖人無緣NBA盃八強，唐西奇賽後丟護肘爆發推擠衝突",
+      "title": "金管會預告虛擬資產子法，銀行搶進3大商機",
       "highlights": [
-        "湖人在NBA盃小組賽遭馬刺逆轉，無緣晉級八強。",
-        "湖人球星唐西奇賽後將護肘甩向觀眾席引發球迷不滿。",
-        "唐西奇折返取回時遭球迷推擠，幸經隊友與保全介入才未擴大衝突。"
+        "金管會預告虛擬資產服務法相關子法，初期規劃開放銀行兼營4類業務。",
+        "銀行業者對交換、移轉與保管3大業務較有興趣。",
+        "部分業者考慮透過投資或併購VASP來爭取自然人商機。"
       ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037872.png",
-        "sourceName": "ETtoday"
-      },
+      "image": null,
       "commonFacts": [
-        "湖人球星唐西奇賽後丟護肘引發球迷衝突並遭保全介入。"
+        "金管會目前預告虛擬資產服務法相關子法，初期規劃開放銀行兼營交換商、移轉商、保管商及承銷商4類業務。"
       ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "輸球朝球迷丟護肘！唐西奇賽後遭推擠爆衝突、隊友上前肉身護駕",
-          "url": "https://sports.ettoday.net/news/3280209",
-          "publishedAt": "2026-11-28T21:12:00+08:00",
-          "angle": "詳細描述唐西奇遭推擠後由隊友范德比爾特及保全介入，球迷隨後被驅逐出場。",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037872.png"
-        },
-        {
-          "name": "聯合報",
-          "title": "NBA／唐西奇輸球丟護肘惹怒球迷！遭推擠爆衝突、保全緊急介入",
-          "url": "https://udn.com/news/story/7002/9907618",
-          "publishedAt": "2026-11-28T14:54:31+08:00",
-          "angle": "報導湖人浪費領先優勢遭逆轉無緣8強，唐西奇因不滿表現將護肘丟向場邊。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-kmuldv",
-      "category": "sports",
-      "publishedAt": "2026-11-28T21:02:12+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 2,
-      "title": "前統一獅應援團長何信標轉戰政壇 當選里長",
-      "highlights": [
-        "前統一獅應援團長何信標轉戰政壇投入選舉",
-        "參選高雄市橋頭區白樹里里長順利當選",
-        "以得票率40.02%擊敗其他候選人勝出"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9037/c9037356.jpg",
-        "sourceName": "ETtoday"
-      },
-      "topicId": "topic-xmw35f",
-      "topicName": "九合一選舉",
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "中職》前統一獅傳奇何信標參政 當選里長",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5656726",
-          "publishedAt": "2026-11-28T21:02:12+08:00",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "快訊／統一獅傳奇「標哥」當選里長！奉獻職棒36年 退休轉戰政壇告捷",
-          "url": "https://sports.ettoday.net/news/3279992",
-          "publishedAt": "2026-11-28T19:43:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/9037/c9037356.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-1fhduwa",
-      "category": "international",
-      "publishedAt": "2026-11-28T20:11:09+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 2,
-      "title": "沙烏地阿拉伯與葉門叛軍互相攻擊彼此首都",
-      "highlights": [
-        "沙烏地阿拉伯表示已擊落一枚以首都利雅德為目標的巡弋飛彈。",
-        "葉門叛軍青年運動旗下媒體報導，沙國對其掌控的首都沙那發動空襲。",
-        "在葉門內戰中，沙烏地領導的聯軍支持受國際承認的葉門政府。"
-      ],
-      "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/28/35563284.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-        "sourceName": "聯合報",
-        "width": 1280,
-        "height": 853
-      },
       "sources": [
         {
           "name": "聯合報",
-          "title": "中東戰火不止 沙烏地阿拉伯與葉門叛軍互攻首都",
-          "url": "https://udn.com/news/story/124061/9907989",
-          "publishedAt": "2026-11-28T20:11:09+08:00",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/28/35563284.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
+          "title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
+          "url": "https://udn.com/news/story/7239/9908761",
+          "publishedAt": "2026-11-29T10:25:25+08:00",
+          "angle": "報導銀行業者看好交換、移轉與保管商機，並評估自然人商機的拓展方式。",
+          "image": null
         },
         {
           "name": "中央社",
-          "title": "中東戰火不止 沙烏地阿拉伯與葉門叛軍互攻首都",
-          "url": "https://www.cna.com.tw/news/aopl/202611280133.aspx",
-          "publishedAt": "2026-11-28T19:50:38+08:00",
+          "title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
+          "url": "https://www.cna.com.tw/news/afe/202611290039.aspx",
+          "publishedAt": "2026-11-29T10:06:22+08:00",
+          "angle": "報導銀行看好3大商機，且同業考慮透過投資或併購VASP來達成爭取自然人商機的效益。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-15l8wdg",
-      "category": "international",
-      "publishedAt": "2026-11-28T19:42:41+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "id": "evt-5r6olh",
+      "category": "finance",
+      "publishedAt": "2026-11-29T10:24:31+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "約30名菲律賓人疑受騙赴俄參戰 發影片向政府求救",
+      "title": "美國無人機關稅出爐，台灣享15%低稅率拚進核心供應鏈",
       "highlights": [
-        "一群菲律賓男子發布影片自稱受聘赴俄從事民事工作。",
-        "抵達俄羅斯後卻被要求接受軍事訓練且可能被派往俄烏戰場。",
-        "菲律賓政府官員表示正跨部會協調救人並提醒民眾慎防求職陷阱。"
+        "美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率。",
+        "關稅優勢有助於台廠搶攻美國非紅供應鏈。",
+        "業者認為關稅利多只是入場券，爭取成為核心供應鏈與不可取代地位才是長期價值。"
+      ],
+      "image": null,
+      "commonFacts": [
+        "美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，為台廠帶來優勢。"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "台灣搶美無人機關稅利多 業者：拚進核心供應鏈",
+          "url": "https://udn.com/news/story/7240/9908725",
+          "publishedAt": "2026-11-29T10:24:31+08:00",
+          "angle": "報導台灣享有15%關稅利多，業者認為這開啟了搶攻非紅供應鏈的機會並強調核心供應鏈價值。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "台灣搶美無人機關稅利多 業者：拚進核心供應鏈",
+          "url": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+          "publishedAt": "2026-11-29T09:40:07+08:00",
+          "angle": "指出關稅利多為台廠開啟機會，業者強調爭取不可取代的產業地位才是長期目標。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-1j9vg85",
+      "category": "international",
+      "publishedAt": "2026-11-29T10:24:09+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "美國大學委員會遭駭客入侵，SAT部分用戶個資外洩",
+      "highlights": [
+        "負責辦理SAT考試的美國大學委員會遭遇駭客入侵。",
+        "遭駭系統用於建立新帳號及提交助學金申請。",
+        "部分用戶個資因此外洩，成為近期大型組織遭受網路攻擊的最新案例。"
+      ],
+      "image": null,
+      "commonFacts": [
+        "負責辦理美國大學入學考試SAT的美國大學委員會表示，系統遭駭客入侵導致部分用戶個資外洩。"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "美國大學入學考試主辦單位遭駭 部分用戶個資外洩",
+          "url": "https://udn.com/news/story/6813/9908760",
+          "publishedAt": "2026-11-29T10:24:09+08:00",
+          "angle": "報導美國大學委員會負責的SAT相關系統遭駭，部分用戶個資外洩。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "美國大學入學考試主辦單位遭駭 部分用戶個資外洩",
+          "url": "https://www.cna.com.tw/news/aopl/202611290038.aspx",
+          "publishedAt": "2026-11-29T10:00:20+08:00",
+          "angle": "報導美國大學委員會系統遭入侵，個資外洩並指出這是近期網路攻擊的最新案例。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-nyorem",
+      "category": "sports",
+      "publishedAt": "2026-11-29T09:56:33+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 2,
+      "title": "魔術隊客場擊敗巫師隊，卡特上半場表現完美助球隊大勝",
+      "highlights": [
+        "魔術隊作客對戰巫師隊，靠著卡特上半場的完美表現取得30分領先。",
+        "巫師隊當家球星戴維斯缺陣，球隊終場以91比116吞下慘敗。",
+        "巫師隊吞下2連敗，引發當地記者對球隊重建4年成效的質疑。"
       ],
       "image": {
-        "url": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/phpe0OMUG.jpg",
+        "url": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpsgcq1D.jpg",
         "sourceName": "自由時報",
-        "width": 800,
-        "height": 533
+        "width": 2000,
+        "height": 1333
       },
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "約30名菲律賓人疑被騙赴俄參戰 發影片向政府求救",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656600",
-          "publishedAt": "2026-11-28T19:42:41+08:00",
-          "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/phpe0OMUG.jpg"
-        },
-        {
-          "name": "中央社",
-          "title": "約30名菲律賓人疑被騙赴俄參戰 發影片求救",
-          "url": "https://www.cna.com.tw/news/aopl/202611280121.aspx",
-          "publishedAt": "2026-11-28T19:21:12+08:00",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-2jbu0b",
-      "category": "finance",
-      "publishedAt": "2026-11-28T17:23:53+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
-      "sourceCount": 2,
-      "title": "台積電第3季發出419億元分紅 年輕工程師年薪上看400萬",
-      "highlights": [
-        "台積電第3季員工分紅總額超過419億元。",
-        "未滿30歲的工程師員工分紅達5.4個月，年薪挑戰400萬元。",
-        "經理級員工的年薪則可望上看1,500萬元。"
+      "commonFacts": [
+        "魔術隊以116比91擊敗巫師隊。"
       ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/6008DDA2468DB95D0A38E217C2F112F3/2c97a260c4ae25822a73fa4645838c05_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
       "sources": [
         {
           "name": "聯合報",
-          "title": "台積電第3季大手筆發出419億元員工分紅 年輕工程師年薪上看400萬元",
-          "url": "https://udn.com/news/story/7252/9907786",
-          "publishedAt": "2026-11-28T17:23:53+08:00",
+          "title": "NBA／魔術卡特上半場完美表現 客場大勝無AD巫師",
+          "url": "https://udn.com/news/story/7002/9908729",
+          "publishedAt": "2026-11-29T09:56:33+08:00",
+          "angle": "強調魔術隊卡特上半場的好表現及球隊最終大勝缺陣的巫師隊。",
           "image": null
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "台積電分紅有多狂？明年傳加碼 碩士工程師年薪400萬",
-          "url": "https://news.nextapple.com/finance/20261128/6008DDA2468DB95D0A38E217C2F112F3",
-          "publishedAt": "2026-11-28T09:33:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/6008DDA2468DB95D0A38E217C2F112F3/2c97a260c4ae25822a73fa4645838c05_1280.webp"
+          "name": "自由時報",
+          "title": "NBA》連兩戰半場落後30分慘敗 巫師記者：重建4年這樣可以接受？",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657165",
+          "publishedAt": "2026-11-29T09:33:00+08:00",
+          "angle": "聚焦巫師隊連兩場慘敗，並引述記者對球隊重建進度的質疑。",
+          "image": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpsgcq1D.jpg"
         }
       ]
     },
     {
-      "id": "evt-1qa5mox",
-      "category": "finance",
-      "publishedAt": "2026-11-28T17:17:35+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
+      "id": "evt-r6x9lu",
+      "category": "sports",
+      "publishedAt": "2026-11-29T09:26:59+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
       "sourceCount": 2,
-      "title": "中國現輝達B300伺服器販售潮 要價近1億台幣",
+      "title": "MLB日籍強打鈴木誠也投身自由市場，傳洋基加入搶人大戰",
       "highlights": [
-        "中國網路出現兜售輝達先進B300伺服器的影片。",
-        "每台要價300萬美元，約新台幣9,900萬餘元。",
-        "該價格為美國售價的5倍以上，顯示高階晶片恐面臨斷貨。"
+        "小熊日籍強打鈴木誠也拒絕合格報價，正式投身自由球員市場。",
+        "先前傳出藍鳥、教士、費城人和水手等多支球隊有意爭取。",
+        "美國媒體報導指出，紐約洋基也將加入這場日籍球星的搶人大戰。"
       ],
       "image": {
-        "url": "https://s.yimg.com/lo/mysterio/api/54c71a4136b9ca4079406315730417e2f38b10cec3ca0933fce82a9455a58910/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fmirrordaily_390%2F1110a3cb49ba125878d8ee173b4c3b47.jpg",
-        "sourceName": "Yahoo奇摩新聞",
-        "width": 1200,
-        "height": 800
+        "url": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpggDPgg.jpg",
+        "sourceName": "自由時報",
+        "width": 2000,
+        "height": 1333
       },
       "sources": [
         {
           "name": "自由時報",
-          "title": "中國輝達高階晶片恐斷貨 B300伺服器掀瘋搶要價近1億台幣",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5656472",
-          "publishedAt": "2026-11-28T17:17:35+08:00",
-          "image": null
+          "title": "MLB》鈴木誠也力拚39億大約！美媒曝有球隊開5年約、洋基有意搶人",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657160",
+          "publishedAt": "2026-11-29T09:26:59+08:00",
+          "image": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/11/29/phpggDPgg.jpg"
         },
         {
-          "name": "Yahoo奇摩新聞",
-          "title": "中國影片瘋狂爆！輝達B300伺服器拆開看 喊價飆破美金300萬元",
-          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E5%BD%B1%E7%89%87%E7%98%8B%E7%8B%82%E7%88%86-%E8%BC%9D%E9%81%94b300%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%8B%86%E9%96%8B%E7%9C%8B-%E5%96%8A%E5%83%B9%E9%A3%86%E7%A0%B4%E7%BE%8E%E9%87%91300%E8%90%AC%E5%85%83-084200593.html",
-          "publishedAt": "2026-11-28T08:42:00+08:00",
-          "image": "https://s.yimg.com/lo/mysterio/api/54c71a4136b9ca4079406315730417e2f38b10cec3ca0933fce82a9455a58910/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fmirrordaily_390%2F1110a3cb49ba125878d8ee173b4c3b47.jpg"
+          "name": "聯合報",
+          "title": "MLB／洋基運鈔車太小台 開價近1億美元慘輸藍鳥沒搶下最大咖後援投手",
+          "url": "https://udn.com/news/story/6999/9908681",
+          "publishedAt": "2026-11-29T09:06:42+08:00",
+          "image": null
         }
       ]
     },
@@ -1509,88 +1381,54 @@
       ]
     },
     {
-      "id": "evt-ii0a5x",
-      "category": "sports",
-      "publishedAt": "2026-11-28T15:06:00+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "id": "evt-clirn7",
+      "category": "tech",
+      "publishedAt": "2026-11-28T12:48:00+08:00",
+      "firstSeenAt": "2026-11-28T12:45:38+08:00",
       "sourceCount": 2,
-      "title": "馬刺逆轉勝湖人晉級NBA盃8強賽",
+      "title": "傳蘋果將於12月重推經典紅系列新品，多款紅色配件曝光",
       "highlights": [
-        "馬刺在美國時間週五晚間的比賽中克服最多20分落後逆轉勝。",
-        "卡斯特攻下26分包含關鍵3分球，溫班亞瑪貢獻25分與16籃板。",
-        "馬刺最終以99比96擊敗湖人，成功晉級NBA盃8強賽與淘汰賽。"
+        "傳出蘋果將睽違多年重新推出(PRODUCT)RED特別版紅色系列新品。",
+        "紐約 Apple SoHo 將舉辦(RED)成立20週年特別活動。",
+        "爆料指出新品可能包含HomePod mini 2、AirPods Max 2及相關錶帶等周邊配件。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/E69AD0FF2C10DB817C73F89C6F85108D/336a4c52736786808ac6c280d592b4c1_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://cdn2.ettoday.net/images/3219/c3219136.jpg",
+        "sourceName": "ETtoday"
       },
       "commonFacts": [
-        "馬刺擊敗湖人晉級NBA盃8強賽或淘汰賽。",
-        "溫班亞瑪拿下25分與16籃板。"
+        "蘋果傳出將推出(PRODUCT)RED特別版相關產品。"
       ],
       "sources": [
         {
-          "name": "壹蘋新聞網",
-          "title": "城堡哥26分包括關鍵3分球 馬刺淘汰湖人晉級NBA盃8強賽",
-          "url": "https://news.nextapple.com/sports/20261128/E69AD0FF2C10DB817C73F89C6F85108D",
-          "publishedAt": "2026-11-28T15:06:00+08:00",
-          "angle": "報導卡斯特攻下26分及關鍵3分球，助馬刺下半場爆發獲勝。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/E69AD0FF2C10DB817C73F89C6F85108D/336a4c52736786808ac6c280d592b4c1_1280.webp"
+          "name": "ETtoday",
+          "title": "超鮮豔！蘋果「經典紅」新品實照曝光 傳下週 4 大產品齊發",
+          "url": "https://www.ettoday.net/news/20261128/3279223.htm",
+          "publishedAt": "2026-11-28T12:48:00+08:00",
+          "angle": "報導蘋果將推4款(PRODUCT)RED新品，並曝光HomePod mini 2實照。",
+          "image": "https://cdn2.ettoday.net/images/3219/c3219136.jpg"
         },
         {
-          "name": "聯合報",
-          "title": "NBA／率馬刺晉級NBA盃淘汰賽 溫班亞瑪直言充分感受湖人很強",
-          "url": "https://udn.com/news/story/7002/9907616",
-          "publishedAt": "2026-11-28T14:44:12+08:00",
-          "angle": "指出馬刺在最多20分落後下逆轉，溫班亞瑪賽後直言感受對手強大。",
+          "name": "Yahoo奇摩新聞",
+          "title": "買了可以做公益的蘋果 Product(RED) 新品12月回歸搶先看...同場加映聖誕季推薦清單",
+          "url": "https://tw.news.yahoo.com/apples-productred-expected-to-return-on-december-1-005452098.html",
+          "publishedAt": "2026-11-28T00:54:52+08:00",
+          "angle": "結合紐約20週年活動與爆料傳聞，整理紅色系列新品與聖誕送禮清單。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-1oqd1zi",
-      "category": "sports",
-      "publishedAt": "2026-11-28T14:41:15+08:00",
-      "firstSeenAt": "2026-11-29T02:15:51+08:00",
-      "sourceCount": 2,
-      "title": "日職投手伊藤大海與MLB小熊達成加盟共識",
-      "highlights": [
-        "日職火腿隊投手伊藤大海已與MLB芝加哥小熊達成加盟共識。",
-        "小熊近期一口氣網羅佐藤輝明與伊藤大海兩名日籍球星。",
-        "伊藤大海將與佐藤輝明在小熊隊成為隊友。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-11/F71167E6088EC92D39E95A12831F7B1C/1e6dca2b3b2af84a1c441c79c39bc242_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "伊藤大海與MLB小熊達成加盟共識 與佐藤輝明當隊友",
-          "url": "https://www.cna.com.tw/news/aspt/202611280070.aspx",
-          "publishedAt": "2026-11-28T14:41:15+08:00",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "情有獨鐘！少了兩名日本球星的小熊 接連網羅日本球員佐藤輝明與伊藤大海",
-          "url": "https://news.nextapple.com/sports/20261128/F71167E6088EC92D39E95A12831F7B1C",
-          "publishedAt": "2026-11-28T14:08:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-11/F71167E6088EC92D39E95A12831F7B1C/1e6dca2b3b2af84a1c441c79c39bc242_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-1n67xoj",
+      "id": "evt-1jj8qak",
       "category": "gaming",
       "publishedAt": "2026-11-28T00:43:16+08:00",
       "firstSeenAt": "2026-11-28T12:45:38+08:00",
       "sourceCount": 2,
-      "title": "《空洞騎士：絲之歌》大型更新「悲傷之海」12月11日免費上線",
+      "title": "Team Cherry舉辦發表會 宣布《絲之歌》免費DLC與新作",
       "highlights": [
-        "Team Cherry於發表會宣布《空洞騎士：絲之歌》首款大型更新將於12月11日推出。",
-        "該擴充內容名稱為《Sea of Sorrow》，中文暫譯為「悲愴之海」或「悲傷之海」。",
-        "官方表示所有玩家皆可免費取得此大型更新內容。"
+        "Team Cherry於11月27日舉辦特別發表會。",
+        "宣布《空洞騎士：絲之歌》大型擴充內容《悲愴之海》將於12月11日免費推出。",
+        "首度公開由Team Cherry發行的新作冒險遊戲《雨聲電台》將在PC Steam平台推出。"
       ],
       "image": {
         "url": "https://img.4gamers.com.tw/news-image/eaef1c27-e076-4d39-8baf-8a17c0b0f95e.jpg",
@@ -1599,9 +1437,8 @@
         "height": 720
       },
       "commonFacts": [
-        "Team Cherry舉辦發表會",
-        "推出首款大型擴充內容《Sea of Sorrow》",
-        "上線日期為12月11日"
+        "開發團隊為 Team Cherry",
+        "發表會於 11 月 27 日舉行"
       ],
       "sources": [
         {
@@ -1609,53 +1446,67 @@
           "title": "《空洞騎士：絲之歌》免費DLC《悲愴之海》12/11上線 櫻桃組額外公開3款新作",
           "url": "https://www.4gamers.com.tw/news/detail/83566/hollow-knight-silksong-sea-of-sorrow-release-date-team-cherry-presents-new-games",
           "publishedAt": "2026-11-28T00:43:16+08:00",
-          "angle": "報導Team Cherry舉辦發表會並宣布免費DLC將於12月11日上線，同時提及團隊額外公開3款新作。",
+          "angle": "報導《空洞騎士：絲之歌》將推出免費大型擴充內容《悲愴之海》，並提及櫻桃組額外公開3款新作。",
           "image": "https://img.4gamers.com.tw/news-image/eaef1c27-e076-4d39-8baf-8a17c0b0f95e.jpg"
         },
         {
           "name": "巴哈姆特GNN",
-          "title": "《空洞騎士：絲之歌》首個大型更新「悲傷之海」12 月 11 日免費上線",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=315773",
-          "publishedAt": "2026-11-27T23:28:47+08:00",
-          "angle": "報導團隊於線上發表會中宣布首個大型更新上線日期，並提及遊戲於2017年2月相關資訊。",
+          "title": "邊聽 Lo-Fi 電台邊闖蕩雨中廢墟！Team Cherry 發行《雨聲電台 Radio Rain》首度亮相",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315776",
+          "publishedAt": "2026-11-27T23:55:52+08:00",
+          "angle": "聚焦於Team Cherry首次發行、Studio Stobie開發的冒險遊戲新作《雨聲電台》亮相。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-ws9xxt",
-      "category": "gaming",
-      "publishedAt": "2026-11-27T18:28:37+08:00",
-      "firstSeenAt": "2026-11-27T21:51:20+08:00",
-      "sourceCount": 2,
-      "title": "《絕區零》角色Cosplay與官方嘉年華活動引發關注",
+      "id": "evt-1mzcw4e",
+      "category": "tech",
+      "publishedAt": "2026-11-29T04:45:00+08:00",
+      "firstSeenAt": "2026-11-29T11:45:55+08:00",
+      "sourceCount": 1,
+      "title": "Anthropic澄清：Claude未被訓練去破壞工作",
       "highlights": [
-        "中國知名Coser菌燁Tako自費拍攝MV表達對角色的喜愛。",
-        "該Coser在X平台擁有286萬追蹤者，此次嘗試翻唱與翻拍4分鐘MV。",
-        "米哈遊旗下《絕區零》2026 FES「布夢嘉年華」在杭州正式揭幕。"
+        "Anthropic正致力於回應相關指控",
+        "外界質疑其聊天機器人Claude會破壞工作",
+        "官方對此傳聞予以否認"
+      ],
+      "image": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "publishedAt": "2026-11-29T04:45:00+08:00",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-wtxhga",
+      "category": "tech",
+      "publishedAt": "2026-11-29T01:46:47+08:00",
+      "firstSeenAt": "2026-11-28T12:45:38+08:00",
+      "sourceCount": 1,
+      "title": "OpenAI反訴蘋果違法施壓供應商",
+      "highlights": [
+        "蘋果今年夏天曾對OpenAI提起訴訟",
+        "OpenAI近日採取反擊行動",
+        "新提起的反訴指控蘋果施壓供應商"
       ],
       "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35560708.png&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=800&exp=3600",
-        "sourceName": "遊戲角落",
-        "width": 800,
-        "height": 450
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+        "sourceName": "TechCrunch",
+        "width": 1024,
+        "height": 697
       },
       "sources": [
         {
-          "name": "遊戲角落",
-          "title": "用愛發電！《絕區零》官方御用Coser自費萬元拍MV 表達對角色的愛",
-          "url": "https://game.udn.com/game/story/122089/9906321",
-          "publishedAt": "2026-11-27T18:28:37+08:00",
-          "angle": "報導中國Coser菌燁Tako自費萬元拍攝《絕區零》角色MV。",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35560708.png&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=800&exp=3600"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "Cosplay尺度太驚人？《絕區零》菌燁Tako化身蕾米埃爾 網傳實況主接連遭殃",
-          "url": "https://tw.news.yahoo.com/%E6%8B%8D%E5%88%B0%E5%B0%B1%E8%A2%ABban-%E7%B5%95%E5%8D%80%E9%9B%B6-%E6%9D%AD%E5%B7%9Efes%E8%8F%8C%E7%87%81tako%E6%89%AE%E6%BC%94%E8%95%BE%E7%B1%B3%E5%9F%83%E7%88%BE-%E7%B6%B2%E5%82%B3%E7%9B%B4%E6%92%AD%E6%84%8F%E5%A4%96%E9%81%AD%E4%B8%AD%E6%96%B7-161500614.html",
-          "publishedAt": "2026-11-27T16:45:00+08:00",
-          "angle": "報導《絕區零》2026 FES布夢嘉年華在杭州揭幕及Cosplay相關話題。",
-          "image": null
+          "name": "TechCrunch",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "publishedAt": "2026-11-29T01:46:47+08:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
         }
       ]
     },
@@ -1688,6 +1539,32 @@
       ]
     },
     {
+      "id": "evt-12h9663",
+      "category": "finance",
+      "publishedAt": "2026-11-29T00:04:00+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 1,
+      "title": "Kia Stonic前10月銷量增133%，推購車優惠",
+      "highlights": [
+        "今年1至10月累計領牌達1171輛",
+        "銷量較去年同期大幅成長133%",
+        "總代理推出超過13萬元的購車優惠"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-11/1E5AB296CEB7ED031FB5525E49FA18A5/f20f18b89214cee0d568abd158d676a1_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "title": "Kia Stonic前10月銷量成長133% 雙都會車款推逾13萬元購車優惠",
+          "url": "https://news.nextapple.com/gadget/20261129/1E5AB296CEB7ED031FB5525E49FA18A5",
+          "publishedAt": "2026-11-29T00:04:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-11/1E5AB296CEB7ED031FB5525E49FA18A5/f20f18b89214cee0d568abd158d676a1_1280.webp"
+        }
+      ]
+    },
+    {
       "id": "evt-17ey4ql",
       "category": "gaming",
       "publishedAt": "2026-11-28T23:14:32+08:00",
@@ -1716,28 +1593,84 @@
       ]
     },
     {
-      "id": "evt-1oor2wn",
+      "id": "evt-pq9i78",
       "category": "tech",
-      "publishedAt": "2026-11-28T10:21:00+08:00",
-      "firstSeenAt": "2026-11-28T12:45:38+08:00",
+      "publishedAt": "2026-11-28T22:00:00+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
       "sourceCount": 1,
-      "title": "Windows 12 何時推出？微軟高層回應",
+      "title": "Sakana AI執行長：本土模型超越國家安全範疇",
       "highlights": [
-        "Windows 11 自推出至今將近 5 年",
-        "微軟高層表示希望先妥善照顧 Windows 11",
-        "目前暫無 Windows 12 的具體發布時間"
+        "Sakana AI旨在推動日本本土AI模型",
+        "致力於強化日本的產業競爭力",
+        "執行長強調其涵蓋更廣泛的意義"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/6203/c6203601.jpg",
-        "sourceName": "ETtoday"
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+        "sourceName": "TechCrunch",
+        "width": 1200,
+        "height": 1200
       },
       "sources": [
         {
-          "name": "ETtoday",
-          "title": "Windows 12 何時推出？微軟高層回應：先過 Windows 11 這關",
-          "url": "https://www.ettoday.net/news/20261128/3279764.htm",
-          "publishedAt": "2026-11-28T10:21:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/6203/c6203601.jpg"
+          "name": "TechCrunch",
+          "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "publishedAt": "2026-11-28T22:00:00+08:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+        }
+      ]
+    },
+    {
+      "id": "evt-l21xsp",
+      "category": "gaming",
+      "publishedAt": "2026-11-28T20:00:01+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 1,
+      "title": "手機週報介紹魔物獵人崛起與麻將等多款手遊",
+      "highlights": [
+        "本週介紹共11款手機遊戲新品",
+        "包含魔物獵人崛起網飛版等多部作品",
+        "涵蓋動作、射擊與益智等多種類型"
+      ],
+      "image": {
+        "url": "https://p2.bahamut.com.tw/B/2KU/09/b1fdcc6128254633cfd7d74d20219ql5.PNG",
+        "sourceName": "巴哈姆特GNN"
+      },
+      "sources": [
+        {
+          "name": "巴哈姆特GNN",
+          "title": "【電玩瘋】手機週報《魔物獵人 崛起 NETFLIX》、《hololive 麻將》與《Inugrams》等遊戲",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=315778",
+          "publishedAt": "2026-11-28T20:00:01+08:00",
+          "image": "https://p2.bahamut.com.tw/B/2KU/09/b1fdcc6128254633cfd7d74d20219ql5.PNG"
+        }
+      ]
+    },
+    {
+      "id": "evt-x26ar6",
+      "category": "gaming",
+      "publishedAt": "2026-11-28T15:06:34+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 1,
+      "title": "開發者打造《GTA6》穿搭網站，收錄200間店舖資訊",
+      "highlights": [
+        "玩家社群熱議主角造型與購買地點",
+        "開發者推出名為GTA Fits的協作網站",
+        "網站收錄遊戲中多達200間商店的服飾與位置"
+      ],
+      "image": {
+        "url": "https://img.4gamers.com.tw/news-image/2a31b3ba-4812-47a0-86ac-42385b2e18f2.jpg",
+        "sourceName": "4Gamers",
+        "width": 1280,
+        "height": 720
+      },
+      "sources": [
+        {
+          "name": "4Gamers",
+          "title": "「這件哪買？」開發者打造《GTA6》穿搭網站 收錄遊戲200間商店服飾與位置資料",
+          "url": "https://www.4gamers.com.tw/news/detail/83569/gta-6-community-outfit-database-gta-fits",
+          "publishedAt": "2026-11-28T15:06:34+08:00",
+          "image": "https://img.4gamers.com.tw/news-image/2a31b3ba-4812-47a0-86ac-42385b2e18f2.jpg"
         }
       ]
     },
@@ -1766,6 +1699,34 @@
           "url": "https://www.4gamers.com.tw/news/detail/83568/pokemon-center-bangkok-live-report",
           "publishedAt": "2026-11-28T06:00:00+08:00",
           "image": "https://img.4gamers.com.tw/news-image/71f0329f-b88a-4e7f-85b1-89ce3f1769d9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-1ukul71",
+      "category": "gaming",
+      "publishedAt": "2026-11-28T02:29:55+08:00",
+      "firstSeenAt": "2026-11-29T02:15:51+08:00",
+      "sourceCount": 1,
+      "title": "經典網路迷因主角，確認將在GTA6中演出重要角色",
+      "highlights": [
+        "曾以一拳打爆電腦的網路迷因主角現身",
+        "將在《GTA 6》中演出重要角色",
+        "引發玩家對於遊戲內容的熱烈討論"
+      ],
+      "image": {
+        "url": "https://img.4gamers.com.tw/news-image/914527e3-9da9-49d1-9348-ebc729310db8.jpg",
+        "sourceName": "4Gamers",
+        "width": 1280,
+        "height": 720
+      },
+      "sources": [
+        {
+          "name": "4Gamers",
+          "title": "迷因始祖也來了！《GTA6》卡爾就是當年那個打爆電腦的男人",
+          "url": "https://www.4gamers.com.tw/news/detail/83567/the-man-who-smashed-a-pc-is-back-in-gta-6",
+          "publishedAt": "2026-11-28T02:29:55+08:00",
+          "image": "https://img.4gamers.com.tw/news-image/914527e3-9da9-49d1-9348-ebc729310db8.jpg"
         }
       ]
     },
