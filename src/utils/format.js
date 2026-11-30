@@ -97,3 +97,46 @@ export const formatNewsTime = (iso) => {
   }).format(date)
   return `${monthDay} ${time}`
 }
+
+// 以台北時區格式化資料抓取時間，跨日時補上月日避免誤判為今天
+// iso: ISO 8601 時間字串
+// now: 基準時間，預設為現在
+// 回傳: 如「今天 07:15」或「11/29 21:23」，無效時回傳空字串
+export const formatUpdatedTime = (iso, now = new Date()) => {
+  const date = toDate(iso)
+  if (!date) return ''
+  const time = formatClock(iso)
+  if (dayKey(date) === dayKey(now)) return `今天 ${time}`
+  const parts = new Intl.DateTimeFormat('en-US', {
+    ...taipei,
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(date)
+  const month = parts.find((part) => part.type === 'month')?.value ?? ''
+  const day = parts.find((part) => part.type === 'day')?.value ?? ''
+  return `${Number(month)}/${Number(day)} ${time}`
+}
+
+// 判斷抓取時間是否超過指定小時數而視為過期
+// iso: ISO 8601 時間字串
+// maxHours: 允許的最大未更新小時數，預設 8 小時
+// now: 基準時間，預設為現在
+// 回傳: 是否已過期
+export const isDataStale = (iso, maxHours = 8, now = new Date()) => {
+  const date = toDate(iso)
+  if (!date) return false
+  const diffMs = now.getTime() - date.getTime()
+  return diffMs > maxHours * 60 * 60 * 1000
+}
+
+// 將資料距今未更新的時間轉成友善說明文字
+// iso: ISO 8601 時間字串
+// now: 基準時間，預設為現在
+// 回傳: 如「約 15 小時」或「超過 2 天」，無效時回傳空字串
+export const formatStaleAge = (iso, now = new Date()) => {
+  const date = toDate(iso)
+  if (!date) return ''
+  const hours = Math.max(1, Math.floor((now.getTime() - date.getTime()) / (60 * 60 * 1000)))
+  if (hours >= 24) return `超過 ${Math.floor(hours / 24)} 天`
+  return `約 ${hours} 小時`
+}

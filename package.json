@@ -13,6 +13,7 @@
     "fetch": "node scripts/fetch-all.mjs",
     "fetch:news": "node scripts/fetch-news.mjs",
     "fetch:weather": "node scripts/fetch-weather.mjs",
+    "fetch:topics": "node scripts/fetch-topics.mjs",
     "test": "node --test scripts/lib/*.test.mjs"
   },
   "dependencies": {

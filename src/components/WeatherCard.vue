@@ -16,6 +16,10 @@ const props = defineProps({
     type: String,
     default: '',
   },
+  updatedLabel: {
+    type: String,
+    default: '',
+  },
 })
 
 defineEmits(['update:cityId'])
@@ -23,10 +27,15 @@ defineEmits(['update:cityId'])
 const open = ref(false)
 const moreHours = ref(false)
 
-// 逐時、未來三天或日出日落有資料時才提供詳細面板
+// 逐時、未來三天、出門提醒或日出日落有資料時可展開詳細預報
 // 回傳: 是否可展開
 const hasDetail = computed(() => {
-  return Boolean(props.weather.hourly?.length || props.weather.forecast?.length || props.weather.sun)
+  return Boolean(
+    props.weather.reminder
+    || props.weather.hourly?.length
+    || props.weather.forecast?.length
+    || props.weather.sun,
+  )
 })
 
 // 預設 6 小時，展開後連同後面 6 小時一起顯示
@@ -39,6 +48,7 @@ const shownHours = computed(() => {
 // 展開或收合詳細預報
 // 回傳: 無
 const toggle = () => {
+  if (!hasDetail.value) return
   open.value = !open.value
 }
 
@@ -61,50 +71,67 @@ const barStyle = (prob) => {
 // 回傳: 句子
 const hourText = (hour) => `${hour.label}，${hour.temp}°，降雨機率 ${hour.rainProb}%`
 
-// 三天預報給讀屏與游標的完整句子，畫面上不放天氣描述
+// 三天預報給讀屏與游標的完整句子
 // day: 單日預報
 // 回傳: 句子
 const dayText = (day) => `${day.label}，${day.condition}，降雨機率 ${day.rainProb}%，高 ${day.high}°，低 ${day.low}°`
 </script>
 
 <template>
-  <section class="weather-card rounded-2xl px-4 py-3 sm:px-5" aria-labelledby="weather-heading">
+  <section class="header-weather mt-2.5 text-sm text-muted" aria-labelledby="weather-heading">
     <h2 id="weather-heading" class="sr-only">今日天氣</h2>
-    <div class="flex flex-wrap items-center gap-x-3 gap-y-2 sm:gap-x-4">
+    <div class="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-ink">
       <CityPicker
-        class="order-1 shrink-0"
+        class="shrink-0"
         :cities="cities"
         :city-id="cityId"
         @update:city-id="$emit('update:cityId', $event)"
       />
-      <p class="order-2 flex min-w-0 items-center gap-1.5 sm:gap-2">
-        <span class="font-serif text-3xl font-bold leading-none tracking-tight whitespace-nowrap">
-          {{ weather.current.temp }}<span class="align-top text-lg font-semibold">°</span>
-        </span>
-        <span class="truncate text-base">{{ weather.current.condition }}</span>
-        <WeatherIcon class="size-7 shrink-0 sm:size-8" :code="weather.current.conditionCode" />
-      </p>
+      <span class="text-line" aria-hidden="true">|</span>
       <button
-        v-if="hasDetail"
         type="button"
-        class="order-3 ml-auto inline-flex min-h-11 shrink-0 cursor-pointer items-center text-sm underline decoration-1 underline-offset-4 sm:order-4"
+        class="inline-flex min-h-8 cursor-pointer items-center gap-1.5 rounded-full px-2 text-sm text-ink hover:bg-surface/80"
         :aria-expanded="open"
         aria-controls="weather-detail"
         @click="toggle"
       >
-        {{ open ? '收合' : '詳細' }}
+        <WeatherIcon class="size-4 shrink-0" :code="weather.current.conditionCode" />
+        <span class="font-semibold tabular-nums">{{ weather.current.temp }}°</span>
+        <span class="text-body">{{ weather.current.condition }}</span>
+        <span class="text-xs text-muted tabular-nums">({{ weather.current.low }}°–{{ weather.current.high }}°)</span>
+        <span v-if="hasDetail" class="ml-0.5 text-xs font-medium text-brand">
+          {{ open ? '收合' : '詳情' }}
+        </span>
       </button>
-      <p v-if="weather.reminder" class="order-4 w-full text-sm leading-5 sm:order-3 sm:w-auto sm:min-w-64 sm:flex-1">{{ weather.reminder }}</p>
     </div>
 
-    <div v-if="open" id="weather-detail" class="mt-4">
-      <p class="weather-muted text-xs">
-        高 {{ weather.current.high }}°
-        <span aria-hidden="true"> · </span>
-        低 {{ weather.current.low }}°
-        <span aria-hidden="true"> · </span>
-        降雨機率 {{ weather.current.rainProb }}%
-      </p>
+    <div
+      v-if="open"
+      id="weather-detail"
+      class="weather-card mt-3 rounded-2xl px-4 py-4 text-left sm:px-5"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <p class="weather-muted text-xs">
+          高 {{ weather.current.high }}°
+          <span aria-hidden="true"> · </span>
+          低 {{ weather.current.low }}°
+          <span aria-hidden="true"> · </span>
+          降雨機率 {{ weather.current.rainProb }}%
+          <template v-if="updatedLabel">
+            <span aria-hidden="true"> · </span>
+            天氣更新 {{ updatedLabel }}
+          </template>
+        </p>
+        <button
+          type="button"
+          class="weather-muted cursor-pointer text-xs underline decoration-1 underline-offset-4 hover:text-cream"
+          @click="toggle"
+        >
+          收合
+        </button>
+      </div>
+
+      <p v-if="weather.reminder" class="mt-2 text-sm leading-6 text-cream">{{ weather.reminder }}</p>
 
       <template v-if="weather.hourly?.length">
         <div class="mt-4 flex items-center justify-between gap-3">

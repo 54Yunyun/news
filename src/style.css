@@ -3,13 +3,15 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "LXGW WenKai TC", "Songti TC", ui-serif, serif;
+  --font-sans: var(--reading-body-font);
+  --font-serif: var(--reading-heading-font);
 
   --color-paper: #f6f2ea;
+  --color-surface: #efe9dc;
   --color-card: #ffffff;
-  --color-ink: #1f2421;
-  --color-muted: #5c625e;
+  --color-ink: #1a1f1c;
+  --color-body: #3f4642;
+  --color-muted: #666c68;
   --color-line: #ded8cb;
   --color-brand: #a93b24;
   --color-pine: #1f2a27;
@@ -22,11 +24,33 @@
   --scroll-thumb-hover: rgba(0, 0, 0, 0.4);
 }
 
+:root {
+  --reading-body-font: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --reading-heading-font: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+}
+
+[data-font="serif"] {
+  --reading-body-font: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --reading-heading-font: "Noto Serif TC", "Songti TC", ui-serif, serif;
+}
+
+[data-font="wenkai"] {
+  --reading-body-font: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --reading-heading-font: "LXGW WenKai TC", "Songti TC", ui-serif, serif;
+}
+
+[data-font="system"] {
+  --reading-body-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --reading-heading-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
 .dark {
   --color-paper: #1a1714;
+  --color-surface: #2d2722;
   --color-card: #24201c;
-  --color-ink: #ede6da;
-  --color-muted: #a9a296;
+  --color-ink: #f1ebe0;
+  --color-body: #cdc6ba;
+  --color-muted: #9e978b;
   --color-line: #3a342d;
   --color-brand: #e0705a;
   --color-pine: #223330;
@@ -40,8 +64,25 @@
 html {
   color-scheme: light;
   background-color: var(--color-paper);
+  font-size: 100%;
   scrollbar-width: thin;
   scrollbar-color: var(--scroll-thumb) transparent;
+}
+
+html[data-font-size="sm"] {
+  font-size: 93.75%;
+}
+
+html[data-font-size="md"] {
+  font-size: 100%;
+}
+
+html[data-font-size="lg"] {
+  font-size: 110%;
+}
+
+html[data-font-size="xl"] {
+  font-size: 120%;
 }
 
 ::-webkit-scrollbar {
@@ -215,3 +256,143 @@ body {
     transform: translateY(0);
   }
 }
+
+.font-preview-sans {
+  font-family: "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-preview-serif {
+  font-family: "Noto Serif TC", "Songti TC", ui-serif, serif;
+}
+
+.font-preview-wenkai {
+  font-family: "LXGW WenKai TC", "Songti TC", ui-serif, serif;
+}
+
+.font-preview-system {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+.settings-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgb(26 23 20 / 32%);
+}
+
+.settings-panel {
+  position: fixed;
+  z-index: 50;
+  top: 4.5rem;
+  right: 1rem;
+  width: min(380px, calc(100vw - 2rem));
+  max-height: calc(100vh - 6rem);
+  overflow: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: var(--color-card);
+  color: var(--color-ink);
+  box-shadow: 0 18px 44px rgb(26 23 20 / 22%);
+}
+
+@media (max-width: 639px) {
+  .settings-backdrop {
+    background: rgb(26 23 20 / 48%);
+  }
+
+  .settings-panel {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: 82vh;
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .settings-panel,
+  .mascot-bubble {
+    animation: city-in 180ms ease;
+  }
+}
+
+.mascot-widget {
+  position: fixed;
+  bottom: 1.25rem;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.mascot-widget.is-right {
+  right: 1rem;
+  align-items: flex-end;
+}
+
+.mascot-widget.is-left {
+  left: 1rem;
+  align-items: flex-start;
+}
+
+.mascot-widget > * {
+  pointer-events: auto;
+}
+
+.mascot-bubble {
+  max-width: 230px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-card);
+  color: var(--color-ink);
+  box-shadow: 0 10px 26px rgb(26 23 20 / 16%);
+}
+
+.mascot-figure {
+  filter: drop-shadow(0 8px 16px rgb(26 23 20 / 18%));
+}
+
+.news-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgb(26 23 20 / 48%);
+}
+
+.news-modal-panel {
+  width: 100%;
+  max-width: 680px;
+  max-height: 85vh;
+  overflow: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  background: var(--color-card);
+  color: var(--color-ink);
+  box-shadow: 0 20px 50px rgb(26 23 20 / 28%);
+}
+
+@media (max-width: 639px) {
+  .news-modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .news-modal-panel {
+    max-height: 88vh;
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .news-modal-panel {
+    animation: city-in 180ms ease;
+  }
+}
+

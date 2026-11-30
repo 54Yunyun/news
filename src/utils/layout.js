@@ -1,6 +1,8 @@
 import { categories } from '../constants/categories.js'
 
-const newsCategories = new Set(categories.filter((item) => item.id !== 'all').map((item) => item.id))
+const newsCategories = new Set(
+  categories.filter((item) => item.id !== 'all' && item.id !== 'topics').map((item) => item.id),
+)
 
 // 依排序模式挑頭條與最多四則次要。同一 topicId 只佔一格，子事件不另佔頭條或次要
 // items: 目前要顯示的新聞，順序沿用清單排序

@@ -1,0 +1,51 @@
+{
+  "maxAgeDays": 14,
+  "perTopic": 8,
+  "maxLlmCalls": 10,
+  "topics": [
+    {
+      "id": "bts",
+      "label": "BTS",
+      "subtitle": "防彈少年團",
+      "description": "BTS 防彈少年團最新回歸、演出與成員動態",
+      "queries": [
+        {
+          "id": "bts-tw",
+          "q": "\"BTS\" OR \"防彈少年團\"",
+          "hl": "zh-TW",
+          "gl": "TW",
+          "ceid": "TW:zh-Hant"
+        },
+        {
+          "id": "bts-en",
+          "q": "\"BTS\" (HYBE OR comeback OR album OR tour OR concert OR Jin OR Suga OR J-Hope OR RM OR Jimin OR Jungkook)",
+          "hl": "en-US",
+          "gl": "US",
+          "ceid": "US:en"
+        }
+      ]
+    },
+    {
+      "id": "sunsun",
+      "label": "玩偶順順",
+      "subtitle": "SUNSUN",
+      "description": "パペットスンスン（Puppet Sunsun / 玩偶順順）聯名、周邊與活動消息",
+      "queries": [
+        {
+          "id": "sunsun-jp",
+          "q": "\"パペットスンスン\"",
+          "hl": "ja",
+          "gl": "JP",
+          "ceid": "JP:ja"
+        },
+        {
+          "id": "sunsun-tw",
+          "q": "\"玩偶順順\" OR \"Puppet Sunsun\" OR \"パペットスンスン\"",
+          "hl": "zh-TW",
+          "gl": "TW",
+          "ceid": "TW:zh-Hant"
+        }
+      ]
+    }
+  ]
+}

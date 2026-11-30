@@ -136,14 +136,14 @@ const onBackdrop = (event) => {
     <button
       ref="trigger"
       type="button"
-      class="inline-flex min-h-11 max-w-full cursor-pointer items-center gap-1.5 text-base font-medium text-cream"
+      class="inline-flex min-h-8 max-w-full cursor-pointer items-center gap-1 text-sm font-medium text-current hover:text-brand"
       aria-haspopup="listbox"
       :aria-expanded="open"
       aria-controls="city-panel"
       @click="toggle"
     >
       <svg
-        class="size-4 shrink-0"
+        class="size-3.5 shrink-0"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
@@ -157,7 +157,7 @@ const onBackdrop = (event) => {
       </svg>
       <span class="truncate">{{ currentName }}</span>
       <svg
-        class="size-4 shrink-0"
+        class="size-3.5 shrink-0 opacity-75"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"

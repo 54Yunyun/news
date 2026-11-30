@@ -1,11 +1,11 @@
 name: 每日簡報
 
 on:
-  # 推送到 main、排程或手動執行時，跑完整抓取與部署流程（GITHUB_TOKEN 寫回資料不會遞迴觸發）
+  # 推送到 main、外部定時器（workflow_dispatch）或備援排程觸發時，跑完整抓取與部署流程（GITHUB_TOKEN 寫回資料不會遞迴觸發）
   push:
     branches: [main]
   schedule:
-    # 23:17、04:17、10:17 UTC = 臺灣時間 07:17、12:17、18:17（UTC+8，沒有日光節約，避開整點與 :10 高峰）
+    # 備援排程：23:17、04:17、10:17 UTC = 臺灣時間 07:17、12:17、18:17（主排程建議改由外部定時器呼叫 workflow_dispatch）
     - cron: '17 23,4,10 * * *'
   workflow_dispatch:
 
@@ -14,6 +14,7 @@ permissions:
   pages: write
   id-token: write
 
+# 同一時間只允許一個抓取與部署流程執行，外部定時器與備援排程撞期時會依序排隊，避免資料寫回衝突
 concurrency:
   group: daily-briefing
   cancel-in-progress: false
@@ -23,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
 
@@ -34,7 +35,7 @@ jobs:
 
       - run: npm ci
 
-      - name: 抓取新聞與天氣
+      - name: 抓取新聞、天氣與客製專區
         id: fetch
         continue-on-error: true
         run: npm run fetch
@@ -68,10 +69,30 @@ jobs:
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
-      - uses: actions/upload-pages-artifact@v5
+      - name: 上傳 Pages 成品
+        id: upload
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
       - name: 部署
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+        with:
+          timeout: 150000
+          error_count: 15
+
+      - name: 部署失敗或逾時等待重試
+        if: steps.deployment.outcome == 'failure' && steps.upload.outcome == 'success'
+        run: |
+          echo "初次部署失敗或逾時，等待 20 秒後重試"
+          sleep 20
+
+      - name: 重新部署
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure' && steps.upload.outcome == 'success'
+        uses: actions/deploy-pages@v5
+        with:
+          timeout: 180000
+          error_count: 20

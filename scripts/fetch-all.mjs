@@ -12,4 +12,6 @@ const run = (file) => {
 
 const newsCode = await run('./fetch-news.mjs')
 const weatherCode = await run('./fetch-weather.mjs')
+const topicsCode = await run('./fetch-topics.mjs')
+if (topicsCode !== 0) console.error('[fetch-all] 客製專區抓取未完成，維持原有資料')
 if (newsCode !== 0 || weatherCode !== 0) process.exitCode = 1

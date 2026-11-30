@@ -17,12 +17,18 @@
         document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
         var theme = document.querySelector('meta[name="theme-color"]')
         if (theme) theme.setAttribute('content', dark ? '#1A1714' : '#F6F2EA')
+        var font = localStorage.getItem('news-font') || 'sans'
+        if (['sans', 'serif', 'wenkai', 'system'].indexOf(font) === -1) font = 'sans'
+        document.documentElement.dataset.font = font
+        var fontSize = localStorage.getItem('news-font-size') || 'md'
+        if (['sm', 'md', 'lg', 'xl'].indexOf(fontSize) === -1) fontSize = 'md'
+        document.documentElement.dataset.fontSize = fontSize
       } catch (e) {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap"
       rel="stylesheet"
     />
     <title>每日新聞</title>
