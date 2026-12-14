@@ -1,28 +1,171 @@
 {
-  "generatedAt": "2026-12-15T04:53:41+08:00",
-  "updatedAt": "2026-12-15T04:53:41+08:00",
-  "previousGeneratedAt": "2026-12-14T18:19:44+08:00",
+  "generatedAt": "2026-12-15T07:19:25+08:00",
+  "updatedAt": "2026-12-15T07:19:25+08:00",
+  "previousGeneratedAt": "2026-12-15T04:53:41+08:00",
   "todayBrief": [
-    "微軟正調查 Microsoft 365 服務大當機並影響 Teams 等功能。",
-    "台灣五人制棒球代表隊在世界盃逆轉古巴，奪下隊史首冠。",
-    "2波冷空氣接力南下，週末北台灣急凍探12度。"
+    "美股4大指數紅翻黑，費半大跌3%，台積電ADR挫。",
+    "強冷空氣周日襲台，鋒面與冷氣團夾擊全台有雨降溫。",
+    "世界盃5人制棒球賽台灣逆轉古巴奪隊史首冠。"
   ],
   "items": [
     {
-      "id": "evt-1kiaarl",
+      "id": "evt-12ydrs9",
+      "category": "finance",
+      "publishedAt": "2026-12-15T07:11:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 4,
+      "title": "美股4大指數紅翻黑 費半大跌3%台積電ADR挫",
+      "highlights": [
+        "美股周一開盤走高後隨即全面紅翻黑",
+        "市場受AI疑慮與聯準會升息預期影響",
+        "費半暴跌3%，科技與半導體類股倒一片"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/B0398394CE5ECD51D545A1888DD6BBA4/f705e60489d39bc2e1fa172745ec83df_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "title": "美股天崩開局？4大指數紅翻黑費半跌3% 台積電ADR收挫",
+          "url": "https://news.nextapple.com/finance/20261215/B0398394CE5ECD51D545A1888DD6BBA4",
+          "publishedAt": "2026-12-15T07:11:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/B0398394CE5ECD51D545A1888DD6BBA4/f705e60489d39bc2e1fa172745ec83df_1280.webp"
+        },
+        {
+          "name": "聯合報",
+          "title": "AI熱潮及聯準會升息引發投資人疑慮 美股收盤挫跌",
+          "url": "https://udn.com/news/story/6811/9940325",
+          "publishedAt": "2026-12-15T07:00:54+08:00",
+          "image": null
+        },
+        {
+          "name": "自由時報",
+          "title": "美股收盤》科技股重摔！費半重挫逾3％ 台積電ADR跌2.35％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5672827",
+          "publishedAt": "2026-12-15T06:39:46+08:00",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "AI熱潮及聯準會升息引發投資人疑慮 美股收盤挫跌",
+          "url": "https://www.cna.com.tw/news/afe/202612150012.aspx",
+          "publishedAt": "2026-12-15T06:36:47+08:00",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-12ewrlz",
+      "category": "international",
+      "publishedAt": "2026-12-15T07:01:20+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 4,
+      "title": "川普G20場邊簽署貿易協議 美越與美印達成合作",
+      "highlights": [
+        "美國總統川普在G20場邊與越南簽署貿易協議",
+        "美國同日也與印度簽署新的貿易協議",
+        "川普形容美印協議是規模最大的協議之一"
+      ],
+      "image": {
+        "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91564/20261215de91564_E0000274962_1_l.jpg",
+        "sourceName": "NHK"
+      },
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "G20場邊川普與越南簽貿易協議 美國印度也簽署",
+          "url": "https://udn.com/news/story/6809/9940323",
+          "publishedAt": "2026-12-15T07:01:20+08:00",
+          "image": null
+        },
+        {
+          "name": "NHK",
+          "title": "G20首脳会議始まる トランプ大統領は「平和」に意欲",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261215de91564",
+          "publishedAt": "2026-12-15T06:54:54+08:00",
+          "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91564/20261215de91564_E0000274962_1_l.jpg"
+        },
+        {
+          "name": "ETtoday",
+          "title": "川普G20力讚關稅政策 習近平稱處理貿易失衡應擴大合作",
+          "url": "https://www.ettoday.net/news/20261215/3288784.htm",
+          "publishedAt": "2026-12-15T06:46:00+08:00",
+          "image": "https://cdn2.ettoday.net/images/9057/c9057145.jpg"
+        },
+        {
+          "name": "中央社",
+          "title": "G20場邊川普與越南簽貿易協議 美國印度也簽署",
+          "url": "https://www.cna.com.tw/news/aopl/202612150011.aspx",
+          "publishedAt": "2026-12-15T06:29:45+08:00",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-mkvnjs",
+      "category": "international",
+      "publishedAt": "2026-12-15T05:24:49+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 4,
+      "title": "普丁G20視訊否認侵略烏克蘭 烏國痛批謊話連篇",
+      "highlights": [
+        "普丁透過視訊向G20峰會發表談話",
+        "普丁在會中堅稱俄羅斯並未入侵烏克蘭",
+        "烏克蘭外長西比哈抨擊此說法為荒謬謊言"
+      ],
+      "image": {
+        "url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+        "sourceName": "自由時報"
+      },
+      "topicId": "topic-7hcre5",
+      "topicName": "G20峰會",
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇",
+          "url": "https://udn.com/news/story/6809/9940251",
+          "publishedAt": "2026-12-15T05:24:49+08:00",
+          "image": null
+        },
+        {
+          "name": "自由時報",
+          "title": "普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672825",
+          "publishedAt": "2026-12-15T04:45:04+08:00",
+          "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
+        },
+        {
+          "name": "中央社",
+          "title": "普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇",
+          "url": "https://www.cna.com.tw/news/aopl/202612150008.aspx",
+          "publishedAt": "2026-12-15T04:34:37+08:00",
+          "image": null
+        },
+        {
+          "name": "BBC News",
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T03:35:45+08:00",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-esygr5",
       "category": "international",
       "publishedAt": "2026-12-15T03:50:07+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 7,
-      "title": "川普主持 G20 峰會登場 俄羅斯外長缺席領袖大合照",
+      "sourceCount": 4,
+      "title": "川普主持G20峰會登場 俄外長缺席領袖大合照",
       "highlights": [
-        "本屆 20 國集團領導人峰會在佛羅里達州邁阿密舉行。",
-        "美國總統川普主持會議並與各國領袖拍攝大合照。",
-        "俄羅斯外交部長拉夫羅夫缺席了本次的領袖合影。"
+        "本屆G20領導人峰會在佛州邁阿密展開",
+        "美國總統川普主持會議並與領袖拍攝大合照",
+        "俄羅斯外交部長拉夫羅夫缺席此次領袖合影"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/F07AB84BCB599603DA256D40DC42E593/5fd652ea13c7e1bc1c96e5c3e70c3d6b_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://cdn2.ettoday.net/images/9058/c9058757.jpg",
+        "sourceName": "ETtoday"
       },
       "topicId": "topic-7hcre5",
       "topicName": "G20峰會",
@@ -35,27 +178,6 @@
           "image": null
         },
         {
-          "name": "自由時報",
-          "title": "邁阿密G20峰會登場 俄外長缺席大合照 美官員稱川習晚宴料不談輝達案",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672813",
-          "publishedAt": "2026-12-15T03:49:53+08:00",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "川普稱G20將討論貿易、戰爭與和平 與習近平談AI",
-          "url": "https://www.cna.com.tw/news/aopl/202612150005.aspx",
-          "publishedAt": "2026-12-15T03:16:29+08:00",
-          "image": null
-        },
-        {
-          "name": "NHK",
-          "title": "G20開幕 高市首相“中東地域安定化 自由で公正な国際秩序を”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554",
-          "publishedAt": "2026-12-15T02:01:46+08:00",
-          "image": null
-        },
-        {
           "name": "ETtoday",
           "title": "習近平G20峰會抨擊經濟保護主義 喊擴大合作才能解決貿易失衡",
           "url": "https://www.ettoday.net/news/20261215/3288761.htm",
@@ -63,11 +185,11 @@
           "image": "https://cdn2.ettoday.net/images/9058/c9058757.jpg"
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "市場關注G20峰會 美股早盤走高那指勁揚1.2%",
-          "url": "https://news.nextapple.com/finance/20261214/F07AB84BCB599603DA256D40DC42E593",
-          "publishedAt": "2026-12-14T23:45:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/F07AB84BCB599603DA256D40DC42E593/5fd652ea13c7e1bc1c96e5c3e70c3d6b_1280.webp"
+          "name": "中央社",
+          "title": "川普主持G20峰會登場 俄羅斯外長缺席領袖大合照",
+          "url": "https://www.cna.com.tw/news/aopl/202612150002.aspx",
+          "publishedAt": "2026-12-15T01:22:21+08:00",
+          "image": null
         },
         {
           "name": "BBC News",
@@ -79,156 +201,220 @@
       ]
     },
     {
-      "id": "evt-18psvg3",
-      "category": "international",
-      "publishedAt": "2026-12-15T03:49:12+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 6,
-      "title": "中國移民梁傑財紐約遇害 17 歲青少年被控謀殺不認罪",
+      "id": "evt-cuh3di",
+      "category": "tech",
+      "publishedAt": "2026-12-14T12:45:19+08:00",
+      "firstSeenAt": "2026-12-14T07:20:00+08:00",
+      "sourceCount": 4,
+      "title": "Anthropic執行長坦言：人類尚不知AI運作原理",
       "highlights": [
-        "17 歲青少年蓋迪斯特涉嫌在地鐵站毆打中國移民梁傑財致死。",
-        "嫌犯針對謀殺罪名出庭表示不認罪。",
-        "法官裁定嫌犯持續以成人身分受審，駁回移交家事法庭請求。"
+        "Anthropic執行長阿莫代受訪時表示不知AI如何運作",
+        "他形容開發AI比較像是種植物而非設計橋樑",
+        "相關言論引發外界對人工智慧黑盒子機制的關注"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/9046/c9046806.jpg",
-        "sourceName": "ETtoday"
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/631E1B7B9F06A2F855E2BD887640FA06/d03652aaad04edc10230d0b1ac30b2ff_1280.webp",
+        "sourceName": "壹蘋新聞網"
       },
       "sources": [
         {
-          "name": "聯合報",
-          "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪",
-          "url": "https://udn.com/news/story/6813/9940238",
-          "publishedAt": "2026-12-15T03:49:12+08:00",
+          "name": "BBC News",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-14T12:45:19+08:00",
           "image": null
         },
         {
-          "name": "自由時報",
-          "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672823",
-          "publishedAt": "2026-12-15T03:45:04+08:00",
+          "name": "壹蘋新聞網",
+          "title": "AI恐成失控怪物？Anthropic執行長認了：連開發者都無法完全掌握",
+          "url": "https://news.nextapple.com/aitech/20261214/631E1B7B9F06A2F855E2BD887640FA06",
+          "publishedAt": "2026-12-14T12:20:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/631E1B7B9F06A2F855E2BD887640FA06/d03652aaad04edc10230d0b1ac30b2ff_1280.webp"
+        },
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "科學家談AI助攻情報分析 提醒不能取代人工獨立判斷 (圖)",
+          "url": "https://tw.news.yahoo.com/%E7%A7%91%E5%AD%B8%E5%AE%B6%E8%AB%87ai%E5%8A%A9%E6%94%BB%E6%83%85%E5%A0%B1%E5%88%86%E6%9E%90-%E6%8F%90%E9%86%92%E4%B8%8D%E8%83%BD%E5%8F%96%E4%BB%A3%E4%BA%BA%E5%B7%A5%E7%8D%A8%E7%AB%8B%E5%88%A4%E6%96%B7-%E5%9C%96-103624666.html",
+          "publishedAt": "2026-12-14T10:36:24+08:00",
           "image": null
         },
         {
           "name": "中央社",
-          "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪",
-          "url": "https://www.cna.com.tw/news/aopl/202612150006.aspx",
-          "publishedAt": "2026-12-15T03:32:31+08:00",
+          "title": "澳洲企業接連遭遇網攻 總理籲確保人類掌控AI",
+          "url": "https://www.cna.com.tw/news/ait/202612140021.aspx",
+          "publishedAt": "2026-12-14T09:24:29+08:00",
           "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-skfmmb",
+      "category": "life",
+      "publishedAt": "2026-12-15T06:58:39+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 3,
+      "title": "強冷空氣周日襲台 鋒面與冷氣團夾擊全台有雨降溫",
+      "highlights": [
+        "專家指出周日將有鋒面與大陸冷氣團南下",
+        "冷空氣強度比預期更強，全台各地降溫有感",
+        "氣象專家正持續監測並分析最凍的時間點"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9058/c9058778.jpg",
+        "sourceName": "ETtoday"
+      },
+      "topicId": "topic-1n0jrmh",
+      "topicName": "週末降溫",
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "強冷空氣要來了 周日鋒面接冷氣團全台有雨大降溫 賈新興曝最凍時間點",
+          "url": "https://udn.com/news/story/7266/9940327",
+          "publishedAt": "2026-12-15T06:58:39+08:00",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "首波冷氣團剩12度 專家冬衣備戰：今年入冬最有感一波",
+          "url": "https://www.ettoday.net/news/20261215/3288785.htm",
+          "publishedAt": "2026-12-15T06:51:00+08:00",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058778.jpg"
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "今晨13.8°C！週末挑戰冷氣團急凍11°C 雨擴全台",
+          "url": "https://news.nextapple.com/life/20261215/CBBC30004B68068A0AABF7BA0DB12A0D",
+          "publishedAt": "2026-12-15T06:33:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/CBBC30004B68068A0AABF7BA0DB12A0D/ece31f612e6c411aa7f71ef7f44d8721_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-fmzgcq",
+      "category": "international",
+      "publishedAt": "2026-12-15T06:33:00+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 3,
+      "title": "紐約地鐵華裔廚師遇襲案開庭，17歲主嫌出庭否認謀殺",
+      "highlights": [
+        "紐約地鐵華裔廚師梁傑財遭圍毆致死案開庭審理。",
+        "17歲主嫌蓋迪斯特當庭否認兩項謀殺重罪。",
+        "法官裁定維持其成人身分受審，其餘涉案青少年將交由家事法庭處理。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/E4DBEE757F6E19EEBE5D8A209ADD6632/caa723ee9366a4582126e44c638b7cd9_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [
+        "紐約地鐵發生華裔廚師梁傑財遭攻擊致死案",
+        "17歲主嫌蓋迪斯特出庭不認罪",
+        "法官裁定主嫌以成人身分受審"
+      ],
+      "topicId": "topic-apxkua",
+      "topicName": "紐約地鐵襲擊案",
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "title": "打死華裔廚師竟喊無罪！紐約17歲惡少否認謀殺",
+          "url": "https://news.nextapple.com/international/20261215/E4DBEE757F6E19EEBE5D8A209ADD6632",
+          "publishedAt": "2026-12-15T06:33:00+08:00",
+          "angle": "強調全美怒火與法官駁回移交家事法庭的裁定。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/E4DBEE757F6E19EEBE5D8A209ADD6632/caa723ee9366a4582126e44c638b7cd9_1280.webp"
         },
         {
           "name": "BBC News",
           "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
           "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T01:53:10+08:00",
+          "publishedAt": "2026-12-15T06:25:15+08:00",
+          "angle": "提及主嫌以成人受審，另有兩名13與15歲嫌疑人將面對家事法庭審理。",
           "image": null
         },
         {
           "name": "ETtoday",
-          "title": "13歲少年打死華裔廚師「僅安置18個月」？川普轟：美國淪全球笑柄",
-          "url": "https://www.ettoday.net/news/20261214/3288739.htm",
-          "publishedAt": "2026-12-14T23:15:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/9046/c9046806.jpg"
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "13歲少年殘殺梁杰財 川普：若輕判將成全球笑柄",
-          "url": "https://news.nextapple.com/international/20261214/9A0D93C66403DEA57D4A22AF2B654E7A",
-          "publishedAt": "2026-12-14T19:50:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/9A0D93C66403DEA57D4A22AF2B654E7A/5ead44475f7e9f8c28008b20c690a353_1280.webp"
+          "title": "謀殺華裔梁傑財！ 紐約17歲青少年不認罪",
+          "url": "https://www.ettoday.net/news/20261215/3288770.htm",
+          "publishedAt": "2026-12-15T05:36:00+08:00",
+          "angle": "報導42歲中國移民廚師梁傑財遇害案開庭及主嫌不認罪經過。",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058506.jpg"
         }
       ]
     },
     {
-      "id": "evt-etmq4r",
-      "category": "tech",
-      "publishedAt": "2026-12-15T01:49:03+08:00",
-      "firstSeenAt": "2026-12-14T12:18:46+08:00",
-      "sourceCount": 6,
-      "title": "微軟調查 Microsoft 365 服務大當機 影響 Teams 等功能",
+      "id": "evt-77ddsa",
+      "category": "international",
+      "publishedAt": "2026-12-15T06:06:53+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 3,
+      "title": "邁阿密G20峰會登場，川習兩人談及貿易與關稅政策",
       "highlights": [
-        "微軟正調查影響 Microsoft 365 服務的全新當機事件。",
-        "多數回報來自歐洲地區，涵蓋 Teams、SharePoint 等服務。",
-        "官方正積極搶修並恢復用戶的正常存取權限。"
+        "G20峰會在美國邁阿密登場，美國總統川普款待各國領袖。",
+        "川普在峰會力讚關稅政策，中國國家主席習近平則強調應擴大合作處理貿易失衡。",
+        "俄羅斯外交部長未出席大合照，並傳出輝達執行長黃仁勳將出席晚宴。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/A3D7EC66C0C6D16DE9DDB102A984E0C1/0532a8610d27f28eb61c88fc8b1b6a38_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://cdn2.ettoday.net/images/9044/c9044979.jpg",
+        "sourceName": "ETtoday"
       },
+      "commonFacts": [
+        "20國集團G20峰會在美國邁阿密舉行",
+        "川普與習近平皆在峰會相關場合發表看法"
+      ],
+      "topicId": "topic-7hcre5",
+      "topicName": "G20峰會",
       "sources": [
         {
-          "name": "TechCrunch",
-          "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams",
-          "publishedAt": "2026-12-15T01:49:03+08:00",
-          "image": null
-        },
-        {
-          "name": "BBC News",
-          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T20:53:07+08:00",
-          "image": null
-        },
-        {
           "name": "自由時報",
-          "title": "IG與臉書一度當機 Meta致歉：技術問題已修復",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5672675",
-          "publishedAt": "2026-12-14T19:55:51+08:00",
+          "title": "邁阿密G20峰會登場 俄外長缺席大合照 川習晚宴料不談輝達案",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672813",
+          "publishedAt": "2026-12-15T06:06:53+08:00",
+          "angle": "報導俄外長缺席大合照及川習晚宴動向。",
           "image": null
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "微軟、Meta接連大當機！IG數萬人報災情 印度近300航班取消",
-          "url": "https://news.nextapple.com/international/20261214/A3D7EC66C0C6D16DE9DDB102A984E0C1",
-          "publishedAt": "2026-12-14T19:37:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/A3D7EC66C0C6D16DE9DDB102A984E0C1/0532a8610d27f28eb61c88fc8b1b6a38_1280.webp"
-        },
-        {
-          "name": "中央社",
-          "title": "IG與臉書一度當機 Meta致歉：技術問題已修復",
-          "url": "https://www.cna.com.tw/news/ait/202612140243.aspx",
-          "publishedAt": "2026-12-14T19:11:29+08:00",
+          "name": "聯合報",
+          "title": "川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作",
+          "url": "https://udn.com/news/story/6809/9940266",
+          "publishedAt": "2026-12-15T05:58:13+08:00",
+          "angle": "聚焦川普讚揚關稅政策與習近平呼籲擴大合作因應貿易失衡。",
           "image": null
         },
         {
-          "name": "Yahoo奇摩新聞",
-          "title": "FB、IG故障！Meta大當機燒全球 官方認了「有出現問題」道歉",
-          "url": "https://tw.news.yahoo.com/fb-ig%E6%95%85%E9%9A%9C-meta%E5%A4%A7%E7%95%B6%E6%A9%9F%E7%87%92%E5%85%A8%E7%90%83-%E5%AE%98%E6%96%B9%E8%AA%8D%E4%BA%86-%E6%9C%89%E5%87%BA%E7%8F%BE%E5%95%8F%E9%A1%8C-091200130.html",
-          "publishedAt": "2026-12-14T09:12:00+08:00",
-          "image": null
+          "name": "ETtoday",
+          "title": "彭博：黃仁勳傳出席G20晚宴 將同場習近平",
+          "url": "https://www.ettoday.net/news/20261215/3288772.htm",
+          "publishedAt": "2026-12-15T05:46:00+08:00",
+          "angle": "引述彭博報導指出黃仁勳預計出席G20晚宴與習近平同場。",
+          "image": "https://cdn2.ettoday.net/images/9044/c9044979.jpg"
         }
       ]
     },
     {
-      "id": "evt-113xgly",
+      "id": "evt-1btpl0e",
       "category": "finance",
-      "publishedAt": "2026-12-15T02:20:21+08:00",
+      "publishedAt": "2026-12-15T00:48:00+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 4,
-      "title": "外媒分析竹科成功模式 美國難以複製晶片霸主",
+      "sourceCount": 3,
+      "title": "CNN分析美國難以複製台灣晶片製造文化與竹科優勢",
       "highlights": [
-        "外媒專題報導指出美國發展晶片製造面臨挑戰",
-        "美方設廠遭遇繁複行政程序與人才短缺問題",
-        "文化差異也使台灣的成功模式難在美國複製"
+        "針對川普指控台灣偷走美國晶片產業，CNN實地走訪新竹科學園區。",
+        "報導指出台灣供應鏈集中、行政效率及獨特工作文化，美國難以在短時間內複製。",
+        "台積電的晶圓代工模式也是台灣半導體產業的關鍵競爭優勢。"
       ],
       "image": {
         "url": "https://cdn2.ettoday.net/images/8046/c8046773.jpg",
         "sourceName": "ETtoday"
       },
+      "commonFacts": [
+        "美國總統川普屢次指控台灣竊取美國晶片產業",
+        "CNN報導分析認為美國難以複製台灣的晶片製造文化"
+      ],
       "sources": [
-        {
-          "name": "聯合報",
-          "title": "外媒報導 竹科成功模式 美國難複製",
-          "url": "https://udn.com/news/story/7240/9940073",
-          "publishedAt": "2026-12-15T02:20:21+08:00",
-          "image": null
-        },
         {
           "name": "ETtoday",
           "title": "美國砸錢也難複製台灣！CNN揭竹科4大優勢 工作文化像軍隊",
           "url": "https://finance.ettoday.net/news/3288755",
           "publishedAt": "2026-12-15T00:48:00+08:00",
+          "angle": "詳細提及CNN特派員走訪竹科，點出供應鏈與工作文化等4大優勢。",
           "image": "https://cdn2.ettoday.net/images/8046/c8046773.jpg"
         },
         {
@@ -236,6 +422,7 @@
           "title": "川普老說台「竊取」美晶片產業！專家吐真相：美難以複製台晶片製造文化",
           "url": "https://news.nextapple.com/international/20261214/80169DEF664E286EF30429C307792E0D",
           "publishedAt": "2026-12-14T23:18:00+08:00",
+          "angle": "報導CNN探討美國在廠房行政與人才文化上難以追上台灣。",
           "image": "https://static-cdn.nextapple.tw/prod/2026-12/80169DEF664E286EF30429C307792E0D/2b9f403f48be9ccad179197394c8abdc_1280.webp"
         },
         {
@@ -243,728 +430,7 @@
           "title": "CNN：美國難以複製台灣晶片製造文化",
           "url": "https://www.cna.com.tw/news/afe/202612140279.aspx",
           "publishedAt": "2026-12-14T22:09:52+08:00",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1mobdyw",
-      "category": "life",
-      "publishedAt": "2026-12-15T00:07:45+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 4,
-      "title": "教召改制引發民怨 專家認為應先追求公平",
-      "highlights": [
-        "國防部宣布後備軍人教召改為一年一召引起討論",
-        "新規規劃固定編組與連訓4年強化戰力銜接",
-        "各界對於政策仍有疑慮呼籲應先解決公平問題"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/39B68E055CC38D8D409CE4341242984A/712001181620db5e6b8b6d10b651dbec_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "讀家觀點／教召改制 先求公平",
-          "url": "https://udn.com/news/story/7339/9940154",
-          "publishedAt": "2026-12-15T00:07:45+08:00",
-          "image": null
-        },
-        {
-          "name": "自由時報",
-          "title": "教召抽中「金馬獎」！台北男崩潰問「怎麼去」 過來人曝超狂交通方式",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5672678",
-          "publishedAt": "2026-12-14T20:41:23+08:00",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "國軍教召改「一年一訓」引爆民怨 國防部明10點記者會說明",
-          "url": "https://news.nextapple.com/politics/20261214/39B68E055CC38D8D409CE4341242984A",
-          "publishedAt": "2026-12-14T16:50:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/39B68E055CC38D8D409CE4341242984A/712001181620db5e6b8b6d10b651dbec_1280.webp"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "教召租浴廁5.7億！退役上將：洗澡20分鐘？",
-          "url": "https://tw.news.yahoo.com/%E6%95%99%E5%8F%AC%E7%A7%9F%E6%B5%B4%E5%BB%815-7%E5%84%84-%E9%80%80%E5%BD%B9%E4%B8%8A%E5%B0%87-%E6%B4%97%E6%BE%A120%E5%88%86%E9%90%98-085213541.html",
-          "publishedAt": "2026-12-14T16:07:57+08:00",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-yacjkp",
-      "category": "life",
-      "publishedAt": "2026-12-15T00:00:00+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 4,
-      "title": "2波冷空氣接力南下 週末北台灣急凍探12度",
-      "highlights": [
-        "本週將有2波冷空氣接力報到影響台灣天氣",
-        "首波東北季風持續影響並帶來局部地區降雨",
-        "週末將迎大陸冷氣團北台灣低溫恐降至12度"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/B97CEBF48E416E5FC36A7EB241520F12/588b4e201242da15ba8c75e05145d815_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "sources": [
-        {
-          "name": "壹蘋新聞網",
-          "title": "2波冷空氣接力！週末大陸冷氣團南下 北台灣急凍探12°C",
-          "url": "https://news.nextapple.com/life/20261215/B97CEBF48E416E5FC36A7EB241520F12",
-          "publishedAt": "2026-12-15T00:00:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/B97CEBF48E416E5FC36A7EB241520F12/588b4e201242da15ba8c75e05145d815_1280.webp"
-        },
-        {
-          "name": "ETtoday",
-          "title": "入冬首波冷氣團要來了！周末先雨後凍 北部空曠處「恐剩10度」",
-          "url": "https://www.ettoday.net/news/20261214/3288716.htm",
-          "publishedAt": "2026-12-14T21:00:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058675.png"
-        },
-        {
-          "name": "中央社",
-          "title": "15日大台北地區、東半部有短暫雨 20日愈晚愈冷中部以北低溫探13度",
-          "url": "https://www.cna.com.tw/news/ahel/202612140217.aspx",
-          "publishedAt": "2026-12-14T18:01:33+08:00",
-          "image": null
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "本週變天！週六短暫回暖又轉雨 週日低溫「恐探10度」",
-          "url": "https://tw.news.yahoo.com/%E6%9C%AC%E9%80%B1%E8%AE%8A%E5%A4%A9-%E9%80%B1%E5%85%AD%E7%9F%AD%E6%9A%AB%E5%9B%9E%E6%9A%96%E5%8F%88%E8%BD%89%E9%9B%A8-%E9%80%B1%E6%97%A5%E4%BD%8E%E6%BA%AB-%E6%81%90%E6%8E%A210%E5%BA%A6-145823883.html",
-          "publishedAt": "2026-12-14T17:32:58+08:00",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1rm2fez",
-      "category": "life",
-      "publishedAt": "2026-12-14T21:55:00+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 4,
-      "title": "國防大學陸軍學院張姓少校收假未返校，被發現陳屍住處附近車內",
-      "highlights": [
-        "國防大學陸軍學院張姓少校原定14日上午7時30分返校，因遲未現身且失聯，經家屬報案協尋。",
-        "警方於14日上午9時許在張男住家附近的停車格尋獲其座車，並發現張男已陳屍車內、明顯死亡。",
-        "警方初步排除外力介入，詳細案發原因與死因仍待進一步調查釐清。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/4718/c4718457.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "事件發生於14日上午",
-        "死者為就讀國防大學陸軍學院的張姓少校",
-        "家屬報案後，警方於上午9時許在住家附近尋獲張男座車並確認其死亡"
-      ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "國防大學進修少校陳屍車內！逾假未返校 住處附近被找到",
-          "url": "https://www.ettoday.net/news/20261214/3288728.htm",
-          "publishedAt": "2026-12-14T21:55:00+08:00",
-          "angle": "報導張姓少校原定上午7點30分返校未果，家屬報案後於住處附近車內尋獲遺體。",
-          "image": "https://cdn2.ettoday.net/images/4718/c4718457.jpg"
-        },
-        {
-          "name": "自由時報",
-          "title": "國防大學進修少校逾假失聯 家人報警尋獲倒臥座車亡",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672705",
-          "publishedAt": "2026-12-14T20:23:57+08:00",
-          "angle": "提到張姓少校逾假失聯，桃園市警察局龍潭分局於上午9時許在住家附近尋獲倒臥座車身亡。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "律師告張國華涉內線交易 盼北檢儘速搜索扣押",
-          "url": "https://www.cna.com.tw/news/asoc/202612140260.aspx",
-          "publishedAt": "2026-12-14T20:11:06+08:00",
-          "angle": "此篇實際內容為律師告張國華涉內線交易，與國防大學少校事件無關。",
-          "image": null
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "國防大學少校收假未返校！驚見陳屍車內 校方發聲了",
-          "url": "https://tw.news.yahoo.com/%E5%9C%8B%E9%98%B2%E5%A4%A7%E5%AD%B8%E5%B0%91%E6%A0%A1%E6%94%B6%E5%81%87%E6%9C%AA%E8%BF%94%E6%A0%A1-%E9%A9%9A%E8%A6%8B%E9%99%B3%E5%B1%8D%E8%BB%8A%E5%85%A7-%E6%A0%A1%E6%96%B9%E7%99%BC%E8%81%B2%E4%BA%86-143758355.html",
-          "publishedAt": "2026-12-14T14:37:58+08:00",
-          "angle": "指出張男為30多歲少校，警方初步排除外力介入，校方並表達遺憾與不捨。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-13b1hnl",
-      "category": "finance",
-      "publishedAt": "2026-12-15T02:54:25+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "華爾街9家投行看好美股，預測2027年標普500指數有望大漲20%",
-      "highlights": [
-        "彭博經濟研究公布報告指出，預估全球經濟成長率將放緩，並列出AI泡沫破裂與台海衝突等八大風險。",
-        "儘管市場擔憂利率走高與AI投資放緩，華爾街9家投行仍預測美股2027年漲幅達雙位數。",
-        "高盛與摩根士丹利等9家銀行的平均預測顯示，標準普爾500指數在2027年底有望突破8500點，上漲約20%。"
-      ],
-      "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/07/35587736.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
-        "sourceName": "聯合報",
-        "width": 1280,
-        "height": 854
-      },
-      "commonFacts": [
-        "多家華爾街投資銀行對2027年美股做出預測",
-        "市場同時存在利率走高與AI投資放緩的擔憂"
-      ],
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "彭博預測2027年全球經濟 估八大風險…AI泡沫破裂、台海衝突等是變數",
-          "url": "https://udn.com/news/story/6811/9940043",
-          "publishedAt": "2026-12-15T02:54:25+08:00",
-          "angle": "報導彭博經濟研究對2027年全球經濟的基本預測及列出的八大風險。",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/07/35587736.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600"
-        },
-        {
-          "name": "自由時報",
-          "title": "擺脫AI震盪！華爾街9投行：2027美股漲幅達雙位數",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5672800",
-          "publishedAt": "2026-12-14T23:55:37+08:00",
-          "angle": "報導高盛、摩根士丹利等9家華爾街投行預測2027年美股漲幅達雙位數。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "9大投行看旺美股 標普500指數2027年底有望大漲20%",
-          "url": "https://www.cna.com.tw/news/afe/202612140271.aspx",
-          "publishedAt": "2026-12-14T21:09:30+08:00",
-          "angle": "指出9家投行預測標普500指數2027年底有望大漲約20%至突破8500點。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1coaqaq",
-      "category": "finance",
-      "publishedAt": "2026-12-15T02:25:08+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "國科會表示台積電有意進駐龍科三期，強調台灣未來用電無虞",
-      "highlights": [
-        "國科會主委吳誠文表示台積電已明確表達進駐龍科三期意願，力拚2028年底陸續取得用地。",
-        "針對供電問題，國科會指出經濟部已完成盤點，未來用電無虞，且未收到廠商反映缺電。",
-        "大亞電線電纜董事長沈尚弘認為，張忠謀所指的台灣電力有限，應是指台灣缺綠電而非缺電。"
-      ],
-      "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35612501.jpg&M=1&s=Y&x=143&y=123&sw=685&sh=457&exp=3600",
-        "sourceName": "聯合報",
-        "width": 685,
-        "height": 457
-      },
-      "commonFacts": [
-        "台積電創辦人張忠謀曾提及台灣電力有限或缺電相關議題",
-        "國科會主委吳誠文於14日做出相關回應"
-      ],
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "國科會：台積明確表達進駐龍科 未來用電無虞 拚2028取得用地",
-          "url": "https://udn.com/news/story/7240/9940031",
-          "publishedAt": "2026-12-15T02:25:08+08:00",
-          "angle": "報導台積電明確表達進駐龍科三期意願，拚2028年底取得用地，且供電無虞。",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35612501.jpg&M=1&s=Y&x=143&y=123&sw=685&sh=457&exp=3600"
-        },
-        {
-          "name": "自由時報",
-          "title": "張忠謀指台灣電力有限 吳誠文：未收到廠商反映缺電",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5672753",
-          "publishedAt": "2026-12-14T21:43:04+08:00",
-          "angle": "回應張忠謀的言論，強調目前產業建廠電力規劃沒問題、未收到缺電反映。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "大亞：台灣不缺電 持續布局綠電儲能市場",
-          "url": "https://www.cna.com.tw/news/afe/202612140273.aspx",
-          "publishedAt": "2026-12-14T21:36:39+08:00",
-          "angle": "引用大亞董座沈尚弘說法，指台灣不缺電，缺的是綠電。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1d440su",
-      "category": "sports",
-      "publishedAt": "2026-12-15T02:09:16+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "美國華裔花滑選手劉美賢獲選美聯社年度最佳女運動員",
-      "highlights": [
-        "美國華裔花式滑冰選手劉美賢在今年2月米蘭冬奧逆轉奪金，終結美國花滑女單24年奧運金牌荒。",
-        "劉美賢獲選為美聯社年度最佳女運動員，締造歷史紀錄。",
-        "她成為該獎項設立96年以來，史上第2位獲獎的花式滑冰選手。"
-      ],
-      "image": {
-        "url": "https://sports.ltn.com.tw/assets/images/rwd/1200_sport.png",
-        "sourceName": "自由時報",
-        "width": 1200,
-        "height": 900
-      },
-      "commonFacts": [
-        "劉美賢為美國華裔花式滑冰選手",
-        "今年2月在米蘭冬奧逆轉奪金並終結美國花滑女單24年奧運金牌荒",
-        "獲選為美聯社年度最佳女運動員，為獎項96年來第2位獲獎的花滑選手"
-      ],
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "花滑界第2人 劉美賢獲選美聯社年度最佳女運動員",
-          "url": "https://udn.com/news/story/7005/9940208",
-          "publishedAt": "2026-12-15T02:09:16+08:00",
-          "angle": "報導劉美賢繼冬奧奪金後再獲美聯社年度最佳女運動員的成就。",
-          "image": null
-        },
-        {
-          "name": "自由時報",
-          "title": "花滑界第2人 劉美賢獲選美聯社年度最佳女運動員",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5672817",
-          "publishedAt": "2026-12-15T02:00:07+08:00",
-          "angle": "報導劉美賢成為美聯社獎項96年來第2位獲獎的花滑選手。",
-          "image": "https://sports.ltn.com.tw/assets/images/rwd/1200_sport.png"
-        },
-        {
-          "name": "中央社",
-          "title": "花滑界第2人 劉美賢獲選美聯社年度最佳女運動員",
-          "url": "https://www.cna.com.tw/news/aspt/202612150003.aspx",
-          "publishedAt": "2026-12-15T01:48:23+08:00",
-          "angle": "自洛杉磯發匴報導劉美賢獲選美聯社年度最佳女運動員及冬奧奪金背景。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1rsg87m",
-      "category": "international",
-      "publishedAt": "2026-12-15T01:58:00+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "舊金山亞裔二寶媽遭休假官員槍殺，全美多地舉辦悼念與抗議活動",
-      "highlights": [
-        "舊金山50歲亞裔二寶媽兼特教助理教師奎恩，在行車糾紛中遭休假的CBP官員開槍擊斃。",
-        "紐約華裔廚師梁傑財遭毆打致死案引發關注，親友準備參加葬禮且嫌犯將再度出庭應訊。",
-        "週末全美上百個城市出現和平集會與示威，悼念遇害者並反映亞裔對公共安全與仇恨犯罪的深層憂慮。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9058/c9058758.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "近期美國發生多起亞裔民眾遇害的治安事件",
-        "全美各地發起抗議或悼念運動，反映亞裔對仇恨犯罪與安全的憂慮"
-      ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "舊金山亞裔二寶媽下班遛狗…慘遭休假官員槍殺！夫小悲痛送別",
-          "url": "https://www.ettoday.net/news/20261215/3288762.htm",
-          "publishedAt": "2026-12-15T01:58:00+08:00",
-          "angle": "報導50歲亞裔二寶媽奎恩在舊金山路怒事件中遭休假CBP官員槍殺。",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058758.jpg"
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "又有亞裔遇害！舊金山2寶媽取餐途中 遭非執勤聯邦人員槍殺",
-          "url": "https://news.nextapple.com/international/20261214/3EB26E71C7198163BFBFC52145E0481F",
-          "publishedAt": "2026-12-14T21:13:00+08:00",
-          "angle": "報導死者奎恩為洛威爾高中教職員，在取餐途中與非執勤聯邦人員發生糾紛遇害。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/3EB26E71C7198163BFBFC52145E0481F/648b237a4fb37aba9cbc2cd29af17a62_1280.webp"
-        },
-        {
-          "name": "公視",
-          "title": "全美上百城市亞裔和平示威 悼念梁傑財遇害",
-          "url": "https://news.pts.org.tw/article/840008",
-          "publishedAt": "2026-12-14T20:51:15+08:00",
-          "angle": "報導全美上百城市出現亞裔和平示威，悼念梁傑財並關注公共安全與仇恨犯罪。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1rbf491",
-      "category": "politics",
-      "publishedAt": "2026-12-15T00:06:00+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "直播主街拍遭路人質疑國安問題，沈伯洋呼籲警覺但勿捕風捉影",
-      "highlights": [
-        "Twitch實況主斗艾在台北街頭直播時，遭路人質疑拍攝街景涉及國安問題並引發討論。",
-        "民進黨立委沈伯洋對此表示，民眾保持警戒並非壞事，但千萬不能捕風捉影或把所有直播主當成有問題。",
-        "相關言論引發各界與評論人反酸與議論。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9057/c9057563.png",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "事件起因於Twitch實況主斗艾在街頭直播時遭路人質疑拍攝街景",
-        "民進黨立委沈伯洋對此發表「警覺與勿捕風捉影」的看法"
-      ],
-      "topicId": "topic-kl0ti8",
-      "topicName": "沈伯洋相關爭議",
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "網紅拍街景被盤問 沈伯洋回應讓他怒：除了講廢話就沒其他功能嗎",
-          "url": "https://www.ettoday.net/news/20261215/3288713.htm",
-          "publishedAt": "2026-12-15T00:06:00+08:00",
-          "angle": "報導實況主直播遭質疑後，沈伯洋的回應引發謝寒冰等人的批評與反酸。",
-          "image": "https://cdn2.ettoday.net/images/9057/c9057563.png"
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "實況主直播遭路人逼問 沈伯洋：警覺心很重要但不能捕風捉影",
-          "url": "https://news.nextapple.com/politics/20261214/B46AEAC9B59E89AFF4EB2B20DC4BE3B5",
-          "publishedAt": "2026-12-14T17:17:00+08:00",
-          "angle": "報導實況主遭路人逼問拍攝街景，沈伯洋強調警覺心重要但不能捕風捉影。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/B46AEAC9B59E89AFF4EB2B20DC4BE3B5/f4f904011e520a5109314ecfa1419114_1280.webp"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "直播主街頭遭質疑國安疑慮 沈伯洋發文籲:勿捕風捉影",
-          "url": "https://tw.news.yahoo.com/%E7%9B%B4%E6%92%AD%E4%B8%BB%E8%A1%97%E9%A0%AD%E9%81%AD%E8%B3%AA%E7%96%91%E5%9C%8B%E5%AE%89%E7%96%91%E6%85%AE-%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%99%BC%E6%96%87%E7%B1%B2-%E5%8B%BF%E6%8D%95%E9%A2%A8%E6%8D%89%E5%BD%B1-154153897.html",
-          "publishedAt": "2026-12-14T16:34:02+08:00",
-          "angle": "報導直播主街頭遭質疑國安疑慮的經過，以及沈伯洋發文呼籲民眾切勿捕風捉影。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-1ggwgqn",
-      "category": "finance",
-      "publishedAt": "2026-12-14T22:23:18+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "今彩539頭獎開出3注獎金800萬元，威力彩槓龜",
-      "highlights": [
-        "第115000100期威力彩頭獎槓龜。",
-        "第115000301期今彩539頭獎開出3注，每注獎金800萬元。",
-        "今彩539中獎號碼為39、25、02、05、10。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/AF1005BBF05FE263AC4479A1B1029897/a552c25f4cfb2947a48c43548baa8985_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "commonFacts": [
-        "今彩539頭獎開出3注"
-      ],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "快對獎！今彩539頭獎開3注 800萬獎落南投、嘉義",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672756",
-          "publishedAt": "2026-12-14T22:23:18+08:00",
-          "angle": "報導威力彩槓龜及今彩539頭獎開出3注的落點彩券行。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "今彩539第115301期 頭獎3注中獎",
-          "url": "https://www.cna.com.tw/news/ahel/202612140280.aspx",
-          "publishedAt": "2026-12-14T22:10:54+08:00",
-          "angle": "提供今彩539第115301期中獎號碼與每注800萬元的派彩結果。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "樂透開獎！20261214威力彩、今彩539、39樂合彩、三星彩、四星彩獎號出爐",
-          "url": "https://news.nextapple.com/life/20261214/AF1005BBF05FE263AC4479A1B1029897",
-          "publishedAt": "2026-12-14T20:50:00+08:00",
-          "angle": "列出當日多項樂透開獎項目的總覽資訊。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/AF1005BBF05FE263AC4479A1B1029897/a552c25f4cfb2947a48c43548baa8985_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-cwp1fd",
-      "category": "life",
-      "publishedAt": "2026-12-14T22:23:10+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "台鐵新自強號旅客糾紛！男童朗讀故事書引發爭議",
-      "highlights": [
-        "台鐵137次新自強號發生旅客糾紛，因男童朗讀故事書音量大引發不滿。",
-        "有男乘客播放交響樂反制，雙方爆發爭執並停靠嘉義站處理。",
-        "事件導致鐵路警察到場協助，列車並因此延誤發車。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9058/c9058674.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "發生在台鐵137次新自強號",
-        "因男童朗讀故事引起乘客糾紛"
-      ],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "有氣質？童坐火車唸故事遭「交響樂」反制 母槓乘客害誤點15分鐘",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672765",
-          "publishedAt": "2026-12-14T22:23:10+08:00",
-          "angle": "指出男童母親朗讀故事書音量較大，引來男乘客播放交響樂反制。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "台鐵爆衝突！男童車廂內「朗讀3小時」 乘客被吵到崩潰",
-          "url": "https://www.ettoday.net/news/20261214/3288709.htm",
-          "publishedAt": "2026-12-14T20:45:00+08:00",
-          "angle": "提及男童連續朗讀3小時，雙方要求鐵路警察協助並導致列車延誤11分鐘。",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058674.jpg"
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "男童搭台鐵朗讀3小時 他崩潰氣炸...鐵警也來了",
-          "url": "https://tw.news.yahoo.com/%E7%94%B7%E7%AB%A5%E6%90%AD%E5%8F%B0%E9%90%B5%E6%9C%97%E8%AE%803%E5%B0%8F%E6%99%82-%E4%BB%96%E5%B4%A9%E6%BD%B0%E6%B0%A3%E7%82%B8-%E9%90%B5%E8%AD%A6%E4%B9%9F%E4%BE%86%E4%BA%86-141200404.html",
-          "publishedAt": "2026-12-14T14:12:00+08:00",
-          "angle": "簡述男童搭車朗讀引發乘客崩潰及鐵警到場。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-3h9jni",
-      "category": "life",
-      "publishedAt": "2026-12-14T21:34:08+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "高雄男毒駕大街狂撞逼車遭逮，新北毒駕肇事案續審",
-      "highlights": [
-        "高雄一名男子疑吸毒精神恍惚，駕車沿路衝撞物品、逼車並捶打車輛。",
-        "警方獲報後在殯儀館停車場將其攔截壓制，依法移送偵辦。",
-        "另起新北毒駕撞死姊妹案，嫌犯求交保遭法院裁定延押。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9058/c9058539.jpg",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "喪屍上身？高雄男毒駕一路惹事 逼車衝撞、捶引擎蓋被逮下場慘",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672749",
-          "publishedAt": "2026-12-14T21:34:08+08:00",
-          "angle": "報導高雄男開車失控衝撞店家與路面車輛的過程。",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "高雄男吸毒大暴走！大街亂撞狂逼車、 捶特斯拉 警壓制逮人",
-          "url": "https://www.ettoday.net/news/20261214/3288670.htm",
-          "publishedAt": "2026-12-14T18:26:00+08:00",
-          "angle": "指出高雄林姓男子疑吸毒暴走，警方訊後建請檢方聲請預防性羈押。",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058539.jpg"
-        },
-        {
-          "name": "中央社",
-          "title": "毒駕男撞姊妹釀1死1傷 稱想工作求交保法院裁定延押",
-          "url": "https://www.cna.com.tw/news/asoc/202612140138.aspx",
-          "publishedAt": "2026-12-14T14:53:42+08:00",
-          "angle": "報導新北王姓男子毒駕釀死傷案的延押裁定與被告說詞。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-114e7ns",
-      "category": "sports",
-      "publishedAt": "2026-12-14T21:21:44+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 3,
-      "title": "TPBL新北國王洋將努利因不當手勢遭禁賽1場、罰款2萬元",
-      "highlights": [
-        "新北國王洋將努利在對戰福爾摩沙夢想家時做出不當手勢。",
-        "聯盟紀律委員會決議處以新台幣2萬元罰款並禁賽1場。",
-        "國王先前對戰夢想家獲勝，並寫下4連勝戰績。"
-      ],
-      "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35612123.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=785&exp=3600",
-        "sourceName": "聯合報",
-        "width": 1279,
-        "height": 785
-      },
-      "commonFacts": [
-        "努利因不當手勢遭處罰款2萬元、禁賽1場",
-        "事件涉及對戰福爾摩沙夢想家"
-      ],
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "TPBL／努利比賽中做不當手勢 遭罰款2萬、禁賽1場",
-          "url": "https://udn.com/news/story/7003/9939843",
-          "publishedAt": "2026-12-14T21:21:44+08:00",
-          "angle": "報導聯盟聲明與紀律委員會對努利的懲處結果。",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35612123.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=785&exp=3600"
-        },
-        {
-          "name": "中央社",
-          "title": "TPBL努利比賽中做不當手勢 遭罰款2萬、禁賽1場",
-          "url": "https://www.cna.com.tw/news/aspt/202612140261.aspx",
-          "publishedAt": "2026-12-14T20:14:08+08:00",
-          "angle": "報導中央社發布的聯盟官方處分公告。",
-          "image": null
-        },
-        {
-          "name": "自由時報",
-          "title": "TPBL》國王利空？ 超級洋將努利因不當手勢遭處禁賽1場",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5672697",
-          "publishedAt": "2026-12-14T20:09:12+08:00",
-          "angle": "補充國王先前戰績與努利前場比賽的得分表現。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-jlqdtw",
-      "category": "finance",
-      "publishedAt": "2026-12-14T21:15:41+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "華信航空高雄往返花蓮航線宣布明年2月11日停飛",
-      "highlights": [
-        "華信航空高雄至花蓮航線因載客率低迷，將於明年2月11日起停飛。",
-        "華信表示釋出之運能將轉投入離島航線服務。",
-        "立榮航空的台北至花蓮航線也將採取減班方式因應。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_730130389345.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [
-        "華信航空將停飛高雄花蓮航線"
-      ],
-      "sources": [
-        {
-          "name": "公視",
-          "title": "華信航空高雄往返花蓮航線 明年2/11起將停飛",
-          "url": "https://news.pts.org.tw/article/840011",
-          "publishedAt": "2026-12-14T21:15:41+08:00",
-          "angle": "說明停飛原因為旅客經常僅有個位數，並比較不同交通工具的耗時與票價。",
-          "image": null
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "乘客跌至\"剩個位數\"! 華信高雄-花蓮航班 明年2/11起停飛",
-          "url": "https://tw.news.yahoo.com/%E4%B9%98%E5%AE%A2%E8%B7%8C%E8%87%B3-%E5%89%A9%E5%80%8B%E4%BD%8D%E6%95%B8-%E8%8F%AF%E4%BF%A1%E9%AB%98%E9%9B%84-%E8%8A%B1%E8%93%AE%E8%88%AA%E7%8F%AD-%E6%98%8E%E5%B9%B42-153858929.html",
-          "publishedAt": "2026-12-14T15:38:58+08:00",
-          "angle": "指出最後營運日為明年2月10日，停飛經民航局核定。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "立榮台北花蓮將減班 華信高雄花蓮明年停飛",
-          "url": "https://www.cna.com.tw/news/ahel/202612140160.aspx",
-          "publishedAt": "2026-12-14T15:38:29+08:00",
-          "angle": "同步報導立榮航空台北花蓮航線將減班因應。",
-          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_730130389345.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-s4k5vm",
-      "category": "sports",
-      "publishedAt": "2026-12-14T20:41:41+08:00",
-      "firstSeenAt": "2026-12-14T12:18:46+08:00",
-      "sourceCount": 3,
-      "title": "台灣五人制棒球代表隊世界盃逆轉古巴，奪下隊史首冠",
-      "highlights": [
-        "台灣代表隊在世界盃五人制棒球賽冠軍戰對上尋求3連霸的古巴。",
-        "中華隊在首盤落敗後連趕兩盤，以2比1逆轉勝封王。",
-        "總教練馮韋國拿下教練獎，陳炫辰獲選賽會MVP。"
-      ],
-      "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/ABE49372D06709407E1007CC49FFE954/0a77579ef0b5469ecb0d63fa863f1d85_1280.webp",
-        "sourceName": "壹蘋新聞網"
-      },
-      "commonFacts": [
-        "台灣在世界盃五人制棒球賽擊敗古巴奪冠",
-        "陳炫辰獲得MVP"
-      ],
-      "sources": [
-        {
-          "name": "公視",
-          "title": "台灣五人制棒球世界盃首奪冠 古巴三連霸夢碎",
-          "url": "https://news.pts.org.tw/article/840000",
-          "publishedAt": "2026-12-14T20:41:41+08:00",
-          "angle": "報導台灣代表隊以靈活戰術擊敗古巴，奪下隊史首座五人制棒球世界盃冠軍。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "世界盃5人制棒球賽台灣奪隊史首冠 陳炫辰獲MVP",
-          "url": "https://www.cna.com.tw/news/aspt/202612140107.aspx",
-          "publishedAt": "2026-12-14T13:32:36+08:00",
-          "angle": "列出各盤比數細節及教練獎與MVP得主。",
-          "image": null
-        },
-        {
-          "name": "壹蘋新聞網",
-          "title": "台灣棒球再創歷史！五人制世界盃逆轉古巴 7戰全勝奪冠",
-          "url": "https://news.nextapple.com/sports/20261214/ABE49372D06709407E1007CC49FFE954",
-          "publishedAt": "2026-12-14T11:55:00+08:00",
-          "angle": "強調中華隊在波多黎各完成7戰全勝並逆轉奪冠的過程。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/ABE49372D06709407E1007CC49FFE954/0a77579ef0b5469ecb0d63fa863f1d85_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-d0whkp",
-      "category": "life",
-      "publishedAt": "2026-12-14T20:36:00+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "基隆老翁騎車停路邊突倒地身亡，後方騎士疑碰撞遭移送",
-      "highlights": [
-        "基隆一名76歲黃姓老翁騎車行經安樂路一段時，疑似身體不適將車停在路旁後倒地身亡。",
-        "警方調閱監視器發現後方魏姓男子騎車經過時，前輪疑似輕微碰撞黃姓老翁背部。",
-        "魏男雖曾上前協助，但因死因待釐清，警方訊後依過失致死罪將魏男移送地檢署偵辦。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/9058/c9058664.png",
-        "sourceName": "ETtoday"
-      },
-      "commonFacts": [
-        "基隆發生7旬老翁停路邊倒地身亡事件",
-        "後方有男子曾上前協助"
-      ],
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "基隆老翁停路邊突倒地身亡 雨衣騎士疑剎不住碰撞遭送辦",
-          "url": "https://www.ettoday.net/news/20261214/3288705.htm",
-          "publishedAt": "2026-12-14T20:36:00+08:00",
-          "angle": "報導警方調閱監視器發現後方騎士疑似輕微碰撞老翁背部，並依過失致死罪移送。",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058664.png"
-        },
-        {
-          "name": "自由時報",
-          "title": "基隆7旬翁機車停路邊倒地不治 「好心人」協助送醫竟成被告",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672667",
-          "publishedAt": "2026-12-14T19:20:58+08:00",
-          "angle": "報導老翁騎車行經安樂路一段時身體不適停車倒地，好心協助送醫的男子竟成被告。",
-          "image": null
-        },
-        {
-          "name": "Yahoo奇摩新聞",
-          "title": "貨車臨停卸貨! 駕駛遭後方轎車追撞\"夾擊身亡\"",
-          "url": "https://tw.news.yahoo.com/%E8%B2%A8%E8%BB%8A%E8%87%A8%E5%81%9C%E5%8D%B8%E8%B2%A8-%E9%A7%95%E9%A7%9B%E9%81%AD%E5%BE%8C%E6%96%B9%E8%BD%8E%E8%BB%8A%E8%BF%BD%E6%92%9E-%E5%A4%BE%E6%93%8A%E8%BA%AB%E4%BA%A1-101608526.html",
-          "publishedAt": "2026-12-14T14:58:02+08:00",
-          "angle": "報導高雄發生小貨車駕駛臨停卸貨遭後方轎車追撞夾擊身亡的獨立事件。",
+          "angle": "簡述川普說法與CNN針對台灣晶片製造文化的報導內容。",
           "image": null
         }
       ]
@@ -1017,54 +483,6 @@
       ]
     },
     {
-      "id": "evt-1rx8lkm",
-      "category": "sports",
-      "publishedAt": "2026-12-14T20:28:33+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "新北富邦U18棒球賽開打，新北藍與高雄市分別奪勝",
-      "highlights": [
-        "2026新北富邦國際城市U18棒球邀請賽持續進行。",
-        "新北藍隊靠著顏承君超前安與投手好投，以2比1險勝澳洲維多利亞代表隊。",
-        "高雄市隊則在江陳廷偉單場3安3打點帶領下，以5比0擊敗京畿道隊。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1200x900_wmky_0_C20261214000109.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [
-        "新北富邦國際城市U18棒球邀請賽持續進行"
-      ],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "新北富邦U18》前U15國手林亞倫猛飆三振秀！新北藍險勝澳洲代表",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5672713",
-          "publishedAt": "2026-12-14T20:28:33+08:00",
-          "angle": "報導衛冕軍新北藍靠著顏承君安打與林亞倫好投險勝澳洲代表。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "新北U18江陳廷偉關鍵長打高雄搶勝 欣賞申皓瑋盼增爆發力",
-          "url": "https://www.cna.com.tw/news/aspt/202612140255.aspx",
-          "publishedAt": "2026-12-14T19:54:55+08:00",
-          "angle": "報導高雄市隊江陳廷偉單場3安3打點助隊擊敗京畿道隊，並提及欣賞球星申皓瑋。",
-          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1200x900_wmky_0_C20261214000109.jpg"
-        },
-        {
-          "name": "聯合報",
-          "title": "新北U18／顏承君超前安 新北藍隊擊敗澳洲維多利亞",
-          "url": "https://udn.com/news/story/7001/9938909",
-          "publishedAt": "2026-12-14T13:02:22+08:00",
-          "angle": "報導新北藍隊克服落後局勢，靠黃世堯與顏承君安打以2比1擊敗澳洲維多利亞隊。",
-          "image": null
-        }
-      ]
-    },
-    {
       "id": "evt-17055cf",
       "category": "politics",
       "publishedAt": "2026-12-14T19:56:00+08:00",
@@ -1112,456 +530,282 @@
       ]
     },
     {
-      "id": "evt-1faaok1",
-      "category": "politics",
-      "publishedAt": "2026-12-14T16:34:00+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 3,
-      "title": "北捷拆閘門指示燈挨轟澄清，國民黨回應黨內提名爭議",
+      "id": "evt-1pb0vlc",
+      "category": "life",
+      "publishedAt": "2026-12-15T06:53:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 2,
+      "title": "台中大遠百發生試衣間偷拍案，熱心父親與民眾合力逮人",
       "highlights": [
-        "台北捷運部分車站拆除紅色門檔改以燈號顯示，遭部分網友質疑，北捷發布聲明嚴正澄清。",
-        "國民黨內傳出凌濤與黃健豪恐不獲2028立委提名的消息。",
-        "國民黨內人士對此表示應多自我檢討、少相互指責。"
+        "台中大遠百發生試衣間偷拍事件，18歲女子發現隔壁伸出手機偷拍。",
+        "女子父親與店員及熱心民眾合力壓制涉案男子。",
+        "涉案的22歲日籍男子事後遭到法院裁定收押。"
       ],
       "image": {
-        "url": "https://cdn2.ettoday.net/images/9058/c9058411.jpg",
+        "url": "https://cdn2.ettoday.net/images/9058/c9058779.jpg",
         "sourceName": "ETtoday"
       },
-      "commonFacts": [],
+      "commonFacts": [
+        "台中大遠百發生試衣間偷拍事件",
+        "被害女子父親與民眾合力壓制嫌犯"
+      ],
       "sources": [
         {
           "name": "ETtoday",
-          "title": "2捷運站「拆閘門」遭質疑配合中共 北捷嚴正澄清",
-          "url": "https://www.ettoday.net/news/20261214/3288582.htm",
-          "publishedAt": "2026-12-14T16:34:00+08:00",
-          "angle": "報導北捷澄清國父紀念館站與市政府站閘門燈號優化措施與政治無關。",
-          "image": "https://cdn2.ettoday.net/images/9058/c9058411.jpg"
+          "title": "最強爸爸「擒拿偷拍日男」內褲破了 色狼身分起底",
+          "url": "https://www.ettoday.net/news/20261215/3288787.htm",
+          "publishedAt": "2026-12-15T06:53:00+08:00",
+          "angle": "提及抓狼男子的老婆爆料與日籍嫌犯身分遭到起底。",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058779.jpg"
         },
         {
-          "name": "Yahoo奇摩新聞",
-          "title": "凌濤、黃健豪被封殺？國民黨：非鄭麗文風格",
-          "url": "https://tw.news.yahoo.com/%E5%87%8C%E6%BF%A4-%E9%BB%83%E5%81%A5%E8%B1%AA%E8%A2%AB%E5%B0%81%E6%AE%BA-%E5%9C%8B%E6%B0%91%E9%BB%A8-%E9%9D%9E%E9%84%AD%E9%BA%97%E6%96%87%E9%A2%A8%E6%A0%BC-102606751.html",
-          "publishedAt": "2026-12-14T16:08:40+08:00",
-          "angle": "報導桃園市議員凌濤爆料選後會報中被點名不一定獲提名的黨內風波。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "傳凌濤黃健豪2028恐不被提名 國民黨：多檢討少指責",
-          "url": "https://www.cna.com.tw/news/aipl/202612140170.aspx",
-          "publishedAt": "2026-12-14T16:05:50+08:00",
-          "angle": "報導凌濤與黃健豪傳出2028恐不被提名，國民黨回應呼籲多檢討少指責。",
+          "name": "自由時報",
+          "title": "台中爸爸「擒拿技」扭壓偷拍日男 太太爆料：內褲因劈腿破了",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672822",
+          "publishedAt": "2026-12-15T06:38:18+08:00",
+          "angle": "補充報導日籍男子遭台中法院裁定收押。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-khd84x",
+      "id": "evt-o8a1je",
       "category": "international",
-      "publishedAt": "2026-12-15T04:45:04+08:00",
+      "publishedAt": "2026-12-15T05:25:14+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "普丁G20視訊否認俄羅斯侵略烏克蘭，遭烏方抨擊謊話連篇",
+      "title": "日本首相高市早苗於G20峰會致詞，強調不容許武力改變現狀",
       "highlights": [
-        "俄羅斯總統普丁透過視訊向G20峰會發表演說。",
-        "普丁在談話中堅稱俄羅斯並未入侵烏克蘭，並批評西方對俄制裁。",
-        "烏克蘭外交部長西比哈公開抨擊普丁的說法是荒謬謊言。"
+        "G20領導人峰會在美國佛州邁阿密登場。",
+        "日本首相高市早苗在全體會議中致詞發言。",
+        "她強調在世界任何地方，絕不能容許以武力或脅迫手段單方面改變現狀。"
       ],
       "image": {
-        "url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-        "sourceName": "自由時報"
+        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261215/1024x537_858465056487.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
       },
       "commonFacts": [
-        "普丁透過視訊參與G20峰會談話"
+        "G20領導人峰會在美國佛州邁阿密舉行",
+        "日本首相高市早苗於會議中發表致詞"
       ],
       "topicId": "topic-7hcre5",
       "topicName": "G20峰會",
       "sources": [
         {
-          "name": "自由時報",
-          "title": "普丁G20否認俄羅斯侵略 烏克蘭抨擊謊話連篇",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672825",
-          "publishedAt": "2026-12-15T04:45:04+08:00",
-          "angle": "報導普丁否認侵略烏克蘭，烏克蘭外長西比哈痛批其謊話連篇。",
-          "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
+          "name": "聯合報",
+          "title": "高市早苗G20峰會致詞 不容許以武力單方面改變現狀",
+          "url": "https://udn.com/news/story/6809/9940249",
+          "publishedAt": "2026-12-15T05:25:14+08:00",
+          "angle": "報導高市早苗在G20全體會議的反武力改變現狀談話。",
+          "image": null
         },
         {
-          "name": "BBC News",
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T03:35:45+08:00",
-          "angle": "報導普丁向世界領袖發表視訊談話並砲轟西方對俄制裁。",
-          "image": null
+          "name": "中央社",
+          "title": "高市早苗G20峰會致詞 不容許以武力單方面改變現狀",
+          "url": "https://www.cna.com.tw/news/aopl/202612150007.aspx",
+          "publishedAt": "2026-12-15T04:24:34+08:00",
+          "angle": "外電報導高市早苗於邁阿密G20峰會的談話內容。",
+          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261215/1024x537_858465056487.jpg"
         }
       ]
     },
     {
-      "id": "evt-fqu1uj",
-      "category": "finance",
-      "publishedAt": "2026-12-15T03:59:35+08:00",
+      "id": "evt-1tp06ky",
+      "category": "international",
+      "publishedAt": "2026-12-15T03:49:42+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "因應消費稅減稅商機 日本辦公家具大廠推電子棚札",
+      "title": "川普於G20開幕致詞表示將討論貿易、戰爭與和平及人工智慧",
       "highlights": [
-        "日本預定明年4月實施食料品消費稅減稅政策",
-        "零售業擔憂頻繁更換標價將帶來龐大作業負擔",
-        "辦公家具大廠看好商機積極推銷電子棚札系統"
+        "美國總統川普在G20峰會開幕式上發表致詞。",
+        "他表示各國領袖將在會中探討貿易、戰爭與和平等重要議題。",
+        "川普並透露將與中國國家主席習近平討論人工智慧相關議題。"
       ],
-      "image": {
-        "url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/phpAw4qLE.png",
-        "sourceName": "自由時報",
-        "width": 1671,
-        "height": 941
-      },
+      "image": null,
+      "commonFacts": [
+        "美國總統川普在G20峰會開幕致詞",
+        "川普提到將與習近平討論AI議題"
+      ],
+      "topicId": "topic-7hcre5",
+      "topicName": "G20峰會",
       "sources": [
         {
-          "name": "NHK",
-          "title": "消費税減税 値札切り替えに商機 電子棚札にオフィス家具大手が",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91502",
-          "publishedAt": "2026-12-15T03:59:35+08:00",
+          "name": "聯合報",
+          "title": "川普稱G20將討論貿易、戰爭與和平 與習近平談AI",
+          "url": "https://udn.com/news/story/6809/9940232",
+          "publishedAt": "2026-12-15T03:49:42+08:00",
+          "angle": "報導川普開幕談話涵蓋貿易、戰爭與和平，以及與習近平談論AI。",
           "image": null
         },
         {
-          "name": "自由時報",
-          "title": "有人還不知道？冰箱耗電地雷曝光 1動作恐讓電費增加",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5672777",
-          "publishedAt": "2026-12-14T22:27:20+08:00",
-          "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/phpAw4qLE.png"
+          "name": "中央社",
+          "title": "川普稱G20將討論貿易、戰爭與和平 與習近平談AI",
+          "url": "https://www.cna.com.tw/news/aopl/202612150005.aspx",
+          "publishedAt": "2026-12-15T03:16:29+08:00",
+          "angle": "外電報導川普在佛州多羅G20峰會的開幕談話要點。",
+          "image": null
         }
       ]
     },
     {
-      "id": "evt-n77re1",
-      "category": "finance",
-      "publishedAt": "2026-12-15T02:28:15+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "id": "evt-vr96ja",
+      "category": "international",
+      "publishedAt": "2026-12-15T03:49:12+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "國防部322億無人機採購案 雷虎與中光電搶單",
+      "title": "中國移民紐約地鐵遇害 17歲涉案少年否認謀殺罪",
       "highlights": [
-        "國防部正式公告約322億元無人機採購案招標",
-        "本次釋出5型共2299套無人機系統引發關注",
-        "國內軍工產業包含雷虎與中光電等業者積極搶標"
+        "17歲美國青少年蓋迪斯特涉嫌在紐約地鐵站毆打中國移民廚師梁傑財致死。",
+        "蓋迪斯特針對謀殺罪名出庭表示不認罪。",
+        "法官裁定駁回辯方將案件移交家事法庭的請求，維持以成人身分受審。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/B1926B2FA9428FB76D5565A754B7C61D/48c5b976fa5e379577748d09e630197f_1280.webp",
+        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261215/1024x537_030223585137.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
+      },
+      "commonFacts": [
+        "涉案的17歲青少年蓋迪斯特被控謀殺中國移民廚師梁傑財。",
+        "嫌犯於今日針對謀殺罪名表示不認罪。",
+        "法官裁定駁回辯方請求，維持以成人身分受審。"
+      ],
+      "topicId": "topic-apxkua",
+      "topicName": "紐約地鐵襲擊案",
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪",
+          "url": "https://udn.com/news/story/6813/9940238",
+          "publishedAt": "2026-12-15T03:49:12+08:00",
+          "angle": "報導蓋迪斯特針對謀殺罪名不認罪，且法官裁定以成人身分受審。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "中國移民梁傑財紐約遇害 17歲青少年被控謀殺不認罪",
+          "url": "https://www.cna.com.tw/news/aopl/202612150006.aspx",
+          "publishedAt": "2026-12-15T03:32:31+08:00",
+          "angle": "報導蓋迪斯特針對謀殺罪名不認罪，且法官裁定以成人身分受審。",
+          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261215/1024x537_030223585137.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-1bm8s68",
+      "category": "sports",
+      "publishedAt": "2026-12-15T02:09:16+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "華裔花滑選手劉美賢獲選美聯社年度最佳女運動員",
+      "highlights": [
+        "美國華裔花式滑冰選手劉美賢在米蘭冬奧逆轉奪金。",
+        "劉美賢的勝利終結了美國花滑女單24年的奧運金牌荒。",
+        "劉美賢獲選美聯社年度最佳女運動員，成為獎項設立96年來的第2位花滑獲獎者。"
+      ],
+      "image": null,
+      "commonFacts": [
+        "美國華裔花式滑冰選手劉美賢獲得美聯社年度最佳女運動員。",
+        "劉美賢今年2月在米蘭冬奧奪金，終結美國花滑女單24年奧運金牌荒。",
+        "這是該獎項設立96年來第2位獲獎的花滑選手。"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "花滑界第2人 劉美賢獲選美聯社年度最佳女運動員",
+          "url": "https://udn.com/news/story/7005/9940208",
+          "publishedAt": "2026-12-15T02:09:16+08:00",
+          "angle": "報導劉美賢繼米蘭冬奧奪金後再創歷史，獲選美聯社年度最佳女運動員。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "花滑界第2人 劉美賢獲選美聯社年度最佳女運動員",
+          "url": "https://www.cna.com.tw/news/aspt/202612150003.aspx",
+          "publishedAt": "2026-12-15T01:48:23+08:00",
+          "angle": "報導劉美賢獲選美聯社年度最佳女運動員，成為獎項96年來第2位花滑得主。",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "evt-htcvd2",
+      "category": "finance",
+      "publishedAt": "2026-12-14T23:45:00+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "關注G20峰會與經濟數據 美股早盤走高那指勁揚",
+      "highlights": [
+        "市場等待美國經濟數據出爐。",
+        "投資人同步關注在佛州舉行的20國集團（G20）峰會。",
+        "美股主要指數在早盤走高，那斯達克指數勁揚1.2%。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/F07AB84BCB599603DA256D40DC42E593/5fd652ea13c7e1bc1c96e5c3e70c3d6b_1280.webp",
         "sourceName": "壹蘋新聞網"
       },
+      "commonFacts": [
+        "市場等待美國經濟數據並關注在佛州舉行的20國集團（G20）峰會。",
+        "美股主要指數在早盤走高。"
+      ],
+      "topicId": "topic-7hcre5",
+      "topicName": "G20峰會",
       "sources": [
         {
-          "name": "聯合報",
-          "title": "國防部無人機322億採購案 雷虎、中光電等掀搶單大戰",
-          "url": "https://udn.com/news/story/7238/9940026",
-          "publishedAt": "2026-12-15T02:28:15+08:00",
-          "image": null
+          "name": "壹蘋新聞網",
+          "title": "市場關注G20峰會 美股早盤走高那指勁揚1.2%",
+          "url": "https://news.nextapple.com/finance/20261214/F07AB84BCB599603DA256D40DC42E593",
+          "publishedAt": "2026-12-14T23:45:00+08:00",
+          "angle": "報導美股早盤走高，那指勁揚1.2%。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/F07AB84BCB599603DA256D40DC42E593/5fd652ea13c7e1bc1c96e5c3e70c3d6b_1280.webp"
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "世紀民生奪國防部2.47億無人機標案 前11月營收翻倍至53.76億元",
-          "url": "https://news.nextapple.com/finance/20261214/B1926B2FA9428FB76D5565A754B7C61D",
-          "publishedAt": "2026-12-14T14:27:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/B1926B2FA9428FB76D5565A754B7C61D/48c5b976fa5e379577748d09e630197f_1280.webp"
+          "name": "中央社",
+          "title": "市場關注G20峰會 美股早盤走高那指勁揚1.2%",
+          "url": "https://www.cna.com.tw/news/afe/202612140286.aspx",
+          "publishedAt": "2026-12-14T23:13:10+08:00",
+          "angle": "以紐約發電報導市場動態與美股早盤表現。",
+          "image": null
         }
       ]
     },
     {
-      "id": "evt-8gfrr7",
+      "id": "evt-ix5mpi",
       "category": "finance",
-      "publishedAt": "2026-12-15T02:15:12+08:00",
+      "publishedAt": "2026-12-14T22:10:54+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "受股災效應影響 11家金控11月獲利月減37%",
+      "title": "今彩539第115301期開獎 頭獎3注中獎",
       "highlights": [
-        "受到國內外股市大幅修正衝擊金控獲利降溫",
-        "11家已公布自結獲利的公司11月合計進帳209億元",
-        "單月獲利較上月減少37.4%但累計前11月仍成長"
+        "今彩539第115301期開獎號碼為39、25、02、05、10。",
+        "本期今彩539頭獎共有3注中獎。",
+        "每注可獲得新台幣800萬元的獎金。"
       ],
       "image": {
-        "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2025/09/10/2/33104775.jpg&s=Y&x=0&y=131&sw=1280&sh=853&exp=3600",
-        "sourceName": "聯合報",
-        "width": 1280,
-        "height": 853
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/AF1005BBF05FE263AC4479A1B1029897/a552c25f4cfb2947a48c43548baa8985_1280.webp",
+        "sourceName": "壹蘋新聞網"
       },
+      "commonFacts": [
+        "今彩539第115301期開獎。"
+      ],
       "sources": [
-        {
-          "name": "聯合報",
-          "title": "股災效應！金控11月獲利大降溫 11家僅進帳209億元 月減37%",
-          "url": "https://udn.com/news/story/7239/9940014",
-          "publishedAt": "2026-12-15T02:15:12+08:00",
-          "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2025/09/10/2/33104775.jpg&s=Y&x=0&y=131&sw=1280&sh=853&exp=3600"
-        },
         {
           "name": "中央社",
-          "title": "市場震盪金融業10月底AUM為48.2兆元 月減0.26兆",
-          "url": "https://www.cna.com.tw/news/afe/202612140274.aspx",
-          "publishedAt": "2026-12-14T21:50:41+08:00",
+          "title": "今彩539第115301期 頭獎3注中獎",
+          "url": "https://www.cna.com.tw/news/ahel/202612140280.aspx",
+          "publishedAt": "2026-12-14T22:10:54+08:00",
+          "angle": "詳細報導今彩539開獎號碼與頭獎3注中獎、每注800萬元之派彩結果。",
           "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-w89s6m",
-      "category": "tech",
-      "publishedAt": "2026-12-15T01:10:00+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 2,
-      "title": "Meta遭爆切書背餵AI 擬掃描2000萬本書",
-      "highlights": [
-        "解密訴訟文件揭露Meta曾啟動羊皮紙計畫訓練AI。",
-        "Meta大量採購實體書並切除書背掃描內文建立資料庫。",
-        "計畫在數個月內取得並掃描多達2000萬本書引發質疑。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/8080/c8080502.jpg",
-        "sourceName": "ETtoday"
-      },
-      "sources": [
-        {
-          "name": "ETtoday",
-          "title": "Meta買書「切書背餵AI」！擬掃2000萬本 全球掃描器被買光",
-          "url": "https://finance.ettoday.net/news/3288756",
-          "publishedAt": "2026-12-15T01:10:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/8080/c8080502.jpg"
         },
         {
           "name": "壹蘋新聞網",
-          "title": "Meta祕密「毀書餵AI」！擬掃描2000萬本 掃描器買到全球供貨吃緊",
-          "url": "https://news.nextapple.com/international/20261214/C3AEDFC3D4F4A749853CCA019FC69787",
-          "publishedAt": "2026-12-14T22:09:00+08:00",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/C3AEDFC3D4F4A749853CCA019FC69787/5b4492f1458ecae6d67239bb5bc89da5_1280.webp"
-        }
-      ]
-    },
-    {
-      "id": "evt-ilz1ni",
-      "category": "sports",
-      "publishedAt": "2026-12-15T00:25:13+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 2,
-      "title": "HBL複賽能仁家商逆轉勝松山高中",
-      "highlights": [
-        "高中籃球聯賽HBL12強複賽首戰由能仁家商對決衛冕軍松山高中。",
-        "能仁家商一度落後21分，靠著廣承翰在決勝節砍下17分帶領下展開逆轉。",
-        "終場能仁家商以69比66擊敗松山高中，拿下複賽首勝。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1248x900_wmkn_0_C20261214000117.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [
-        "能仁家商對戰松山高中",
-        "廣承翰決勝節砍17分",
-        "能仁以69比66獲勝"
-      ],
-      "sources": [
-        {
-          "name": "聯合報",
-          "title": "HBL／廣承翰決勝節砍17分 能仁逆轉松山奪複賽首勝",
-          "url": "https://udn.com/news/story/7003/9939976",
-          "publishedAt": "2026-12-15T00:25:13+08:00",
-          "angle": "報導能仁家商克服21分落後，靠著廣承翰在決勝節狂砍17分逆轉擊敗松山高中。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "HBL廣承翰決勝節砍17分 能仁逆轉松山奪複賽首勝",
-          "url": "https://www.cna.com.tw/news/aspt/202612140284.aspx",
-          "publishedAt": "2026-12-14T22:30:03+08:00",
-          "angle": "報導能仁家商在HBL12強複賽首戰以69比66險勝衛冕軍松山高中。",
-          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1248x900_wmkn_0_C20261214000117.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-x3c3ja",
-      "category": "international",
-      "publishedAt": "2026-12-15T00:23:19+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 2,
-      "title": "俄羅斯證實將在烏克蘭實施耶誕與新年停火",
-      "highlights": [
-        "俄羅斯軍方證實將在耶誕節及新年假期期間在烏克蘭實施停火。",
-        "若停火協議確實被遵守，烏克蘭將可獲得共計6天的喘息期。",
-        "此前美國總統川普與克里姆林宮也曾發出類似的停火聲明。"
-      ],
-      "image": {
-        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/960x640_wmkn_849217906896_0.jpg",
-        "sourceName": "中央社",
-        "width": 1024,
-        "height": 1024
-      },
-      "commonFacts": [
-        "俄羅斯證實耶誕與新年期間在烏克蘭停火"
-      ],
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T00:23:19+08:00",
-          "angle": "指出若停火確實執行，烏克蘭將迎來6天的緩衝期。",
-          "image": null
-        },
-        {
-          "name": "中央社",
-          "title": "俄軍證實 耶誕與新年假期將在烏克蘭停火",
-          "url": "https://www.cna.com.tw/news/aopl/202612140275.aspx",
-          "publishedAt": "2026-12-14T21:51:43+08:00",
-          "angle": "報導俄軍證實耶誕與新年停火，並提及美國總統川普與克里姆林宮此前發出的類似聲明。",
-          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/960x640_wmkn_849217906896_0.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-1v7zq77",
-      "category": "politics",
-      "publishedAt": "2026-12-15T00:11:47+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 2,
-      "title": "南韓8米魚雷發射管疑走私台灣 警方展開偵辦",
-      "highlights": [
-        "南韓警方證實掌握潛艦用魚雷發射管運送至台灣證據。",
-        "疑似供海鯤號使用並已展開相關偵辦行動。",
-        "涉案人員包含退役軍官及軍工廠負責人。"
-      ],
-      "image": {
-        "url": "https://cdn2.ettoday.net/images/5903/c5903392.jpg",
-        "sourceName": "ETtoday"
-      },
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "不只設計圖！南韓8米魚雷發射管走私台灣 疑供海鯤號使用",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672801",
-          "publishedAt": "2026-12-15T00:11:47+08:00",
-          "image": null
-        },
-        {
-          "name": "ETtoday",
-          "title": "南韓前中校爆走私魚雷發射管來台 曾對台洩露韓潛艦設計圖被判刑",
-          "url": "https://www.ettoday.net/news/20261214/3288743.htm",
-          "publishedAt": "2026-12-14T23:33:00+08:00",
-          "image": "https://cdn2.ettoday.net/images/5903/c5903392.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-1tooz3u",
-      "category": "international",
-      "publishedAt": "2026-12-15T00:03:02+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 2,
-      "title": "以色列新政府上路，將調查10月7日攻擊事件並引發政壇對立",
-      "highlights": [
-        "以色列新內閣批准針對2023年10月7日哈瑪斯攻擊事件的當局失職進行調查。",
-        "新總理艾森科特上路並計畫走訪美國與川普會面，修復對外關係。",
-        "民眾在特拉維夫街頭分化示威，前總理納坦雅胡則透過視訊呼籲支持者反對新政府。"
-      ],
-      "image": {
-        "url": "https://news-data.pts.org.tw/media/304891/conversions/baqOkwCGS9nWA9PH2y8iFbAwh7911or4WR1bFPFQ-og_jpg.jpg",
-        "sourceName": "公視",
-        "width": 1120,
-        "height": 630
-      },
-      "commonFacts": [
-        "以色列新政府成立並通過對攻擊事件的調查案"
-      ],
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T00:03:02+08:00",
-          "angle": "報導以色列新內閣首度批准調查2023年10月7日哈瑪斯攻擊事件中的官方疏失。",
-          "image": null
-        },
-        {
-          "name": "公視",
-          "title": "以國新總理艾森科特上任 納坦雅胡呼籲支持者反對新政府",
-          "url": "https://news.pts.org.tw/article/840006",
-          "publishedAt": "2026-12-14T20:50:38+08:00",
-          "angle": "報導新總理艾森科特上任後的優先外交計畫，以及引發支持與反對陣營走上街頭的抗議。",
-          "image": "https://news-data.pts.org.tw/media/304891/conversions/baqOkwCGS9nWA9PH2y8iFbAwh7911or4WR1bFPFQ-og_jpg.jpg"
-        }
-      ]
-    },
-    {
-      "id": "evt-iqp29o",
-      "category": "gaming",
-      "publishedAt": "2026-12-14T23:46:06+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
-      "sourceCount": 2,
-      "title": "《藥師少女的獨語》作者提及劇場版靈感來源提及《我英》引發中國網友出征",
-      "highlights": [
-        "《藥師少女的獨語》原創劇場版《亡妃的秘寶》於日本上映。",
-        "作者日向夏在社群平台分享劇場版原案參考了多部知名作品。",
-        "因參考清單中包含《我的英雄學院》，引發中國網友出征批評。"
-      ],
-      "image": {
-        "url": "https://img.4gamers.com.tw/news-image/517db06d-3973-439d-bf83-141fdf1f6444.jpg",
-        "sourceName": "4Gamers",
-        "width": 1280,
-        "height": 720
-      },
-      "commonFacts": [
-        "《藥師少女的獨語》作者日向夏分享劇場版靈感來源",
-        "因提及《我的英雄學院》引發中國網友不滿與出征"
-      ],
-      "sources": [
-        {
-          "name": "4Gamers",
-          "title": "《藥師少女的獨語》作者日向夏提劇場版受《我英》啟發 遭中國網民出征",
-          "url": "https://www.4gamers.com.tw/news/detail/83982/the-apothecary-diaries-author-natsu-hyuuga-says-my-hero-academia-movie-inspired-her",
-          "publishedAt": "2026-12-14T23:46:06+08:00",
-          "angle": "報導日向夏於X分享劇場版參考多部作品後遭到中國網民出征。",
-          "image": "https://img.4gamers.com.tw/news-image/517db06d-3973-439d-bf83-141fdf1f6444.jpg"
-        },
-        {
-          "name": "遊戲角落",
-          "title": "又踩到地雷？《藥師少女的獨語》作者談靈感來源卻因《我的英雄學院》遭中國網友出征",
-          "url": "https://game.udn.com/game/story/122089/9938794",
-          "publishedAt": "2026-12-14T13:39:38+08:00",
-          "angle": "報導日向夏談及參考作品包含《我的英雄學院》等引發網路爭議。",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "evt-102v7bj",
-      "category": "politics",
-      "publishedAt": "2026-12-14T22:48:31+08:00",
-      "firstSeenAt": "2026-12-15T04:53:41+08:00",
-      "sourceCount": 2,
-      "title": "最高檢統計國安案件大增，政壇傳出網軍洗訊息爭議",
-      "highlights": [
-        "最高檢察署統計今年截至11月底，檢察機關新收國安相關案件達139件，超越去年全年。",
-        "最高檢強調將持續整合情資打擊境外敵對勢力。",
-        "民眾黨主席黃國昌指控國民黨主席鄭麗文找網軍洗訊息，鄭麗文對此做出回應。"
-      ],
-      "image": {
-        "url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/5672781_1_1.jpg",
-        "sourceName": "自由時報",
-        "width": 800,
-        "height": 933
-      },
-      "commonFacts": [],
-      "sources": [
-        {
-          "name": "自由時報",
-          "title": "證實找網軍洗訊息？鄭麗文：黨中央會有SOP教戰手冊",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672781",
-          "publishedAt": "2026-12-14T22:48:31+08:00",
-          "angle": "報導黃國昌指控鄭麗文找網軍洗訊息，以及鄭麗文的相關反應。",
-          "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/5672781_1_1.jpg"
-        },
-        {
-          "name": "中央社",
-          "title": "境外勢力威脅加劇 最高檢：國安案件新收139件超越去年",
-          "url": "https://www.cna.com.tw/news/asoc/202612140259.aspx",
-          "publishedAt": "2026-12-14T20:09:04+08:00",
-          "angle": "報導最高檢統計今年前11個月國安案件新收數量已超越去年全年。",
-          "image": null
+          "title": "樂透開獎！20261214威力彩、今彩539、39樂合彩、三星彩、四星彩獎號出爐",
+          "url": "https://news.nextapple.com/life/20261214/AF1005BBF05FE263AC4479A1B1029897",
+          "publishedAt": "2026-12-14T20:50:00+08:00",
+          "angle": "提供當日包含威力彩、今彩539等各類彩券的開獎資訊。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/AF1005BBF05FE263AC4479A1B1029897/a552c25f4cfb2947a48c43548baa8985_1280.webp"
         }
       ]
     },
@@ -1607,6 +851,116 @@
       ]
     },
     {
+      "id": "evt-1wsdn5p",
+      "category": "life",
+      "publishedAt": "2026-12-14T21:50:33+08:00",
+      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "sourceCount": 2,
+      "title": "入冬首波冷氣團醞釀中 氣象專家示警週末明顯降溫",
+      "highlights": [
+        "今日各地平地清晨最低溫落在14至17度之間。",
+        "周末將迎來明顯降雨及降溫，北部空曠處低溫可能下滑。",
+        "下週一清晨可能是最冷時段，有機會迎來入冬首波大陸冷氣團。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9058/c9058675.png",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [],
+      "topicId": "topic-1n0jrmh",
+      "topicName": "週末降溫",
+      "sources": [
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "冷氣團醞釀中！明回暖、後天又變天 「這三天」冷到剩14度",
+          "url": "https://tw.news.yahoo.com/%E5%86%B7%E6%B0%A3%E5%9C%98%E9%86%9E%E9%87%80%E4%B8%AD-%E6%98%8E%E5%9B%9E%E6%9A%96-%E5%BE%8C%E5%A4%A9%E5%8F%88%E8%AE%8A%E5%A4%A9-%E9%80%99%E4%B8%89%E5%A4%A9-%E5%86%B7%E5%88%B0%E5%89%A914%E5%BA%A6-215033474.html",
+          "publishedAt": "2026-12-14T21:50:33+08:00",
+          "angle": "報導今日清晨各地平地最低溫數據以及大台北與東半部的雨勢。",
+          "image": null
+        },
+        {
+          "name": "ETtoday",
+          "title": "入冬首波冷氣團要來了！周末先雨後凍 北部空曠處「恐剩10度」",
+          "url": "https://www.ettoday.net/news/20261214/3288716.htm",
+          "publishedAt": "2026-12-14T21:00:00+08:00",
+          "angle": "指出周末鋒面通過將帶來降雨與冷空氣，可能迎來入冬首波大陸冷氣團。",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058675.png"
+        }
+      ]
+    },
+    {
+      "id": "evt-90k3o5",
+      "category": "life",
+      "publishedAt": "2026-12-14T21:43:00+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "南港國小否認營養午餐菜包整班倒掉 澄清食安傳聞",
+      "highlights": [
+        "網路傳出南港國小營養午餐菜包發臭、整班倒掉及學生腹痛等爭議。",
+        "校方發布聲明澄清並駁斥傳聞，強調經逐班查證並未發現菜包遭全數丟棄。",
+        "校方表示針對學生腸胃不適已聯繫家長追蹤，目前無跡象顯示與午餐有關。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9058/c9058693.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "南港國小營養午餐傳出菜包爭議與學生身體不適狀況。",
+        "校方已發布聲明駁斥網路流傳的整班倒掉等不實訊息。"
+      ],
+      "sources": [
+        {
+          "name": "ETtoday",
+          "title": "南港國小營養午餐傳「整班倒掉菜包」學生吃完腹痛 校方緊急回應",
+          "url": "https://www.ettoday.net/news/20261214/3288722.htm",
+          "publishedAt": "2026-12-14T21:43:00+08:00",
+          "angle": "報導南港國小菜包爭議與學生腹瀉傳聞，並列出校方查證後的回應。",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058693.jpg"
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "南港國小爆「營養午餐菜包遭整班倒掉」！校方調查結果出爐駁斥不實",
+          "url": "https://news.nextapple.com/life/20261214/7DE679D871CC3709B920BF9FA51A29DA",
+          "publishedAt": "2026-12-14T21:18:00+08:00",
+          "angle": "報導南港國小針對網路流傳午餐菜包遭整班倒掉一事的駁斥與調查結果。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/7DE679D871CC3709B920BF9FA51A29DA/37d5b6c78024bcd20cd8eba3d7ba5d28_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-8x9fcl",
+      "category": "sports",
+      "publishedAt": "2026-12-14T20:14:08+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "TPBL努利做不當手勢 遭罰款2萬元並禁賽1場",
+      "highlights": [
+        "新北國王洋將努利於12日比賽中做出不當手勢。",
+        "聯盟經紀律委員會決議後進行懲處。",
+        "處以新台幣2萬元罰款並禁賽1場。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/26DFFAE15BB6B973EC5C9647E51283D2/6cd5a60abf3963ddfc8ed29e0f9f2ebd_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "TPBL努利比賽中做不當手勢 遭罰款2萬、禁賽1場",
+          "url": "https://www.cna.com.tw/news/aspt/202612140261.aspx",
+          "publishedAt": "2026-12-14T20:14:08+08:00",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "有錢就想要衝進場？TPBL開鍘重罰夢想家總經理韓駿鎧",
+          "url": "https://news.nextapple.com/sports/20261214/26DFFAE15BB6B973EC5C9647E51283D2",
+          "publishedAt": "2026-12-14T19:56:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/26DFFAE15BB6B973EC5C9647E51283D2/6cd5a60abf3963ddfc8ed29e0f9f2ebd_1280.webp"
+        }
+      ]
+    },
+    {
       "id": "evt-1l45kz0",
       "category": "sports",
       "publishedAt": "2026-12-14T18:48:00+08:00",
@@ -1646,118 +1000,567 @@
       ]
     },
     {
-      "id": "evt-ovj9wz",
-      "category": "gaming",
-      "publishedAt": "2026-12-14T18:28:12+08:00",
-      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "id": "evt-1uig0lo",
+      "category": "politics",
+      "publishedAt": "2026-12-14T18:44:14+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "《人機迷網》歷經6年波折終獲成功，製作人透露曾遭內部批評無聊",
+      "title": "國民黨團期盼鄭麗文扮演造王者，希望農曆年前確定2028總統人選",
       "highlights": [
-        "卡普空原創IP《人機迷網》歷經6年波折後推出，銷售與評價亮眼。",
-        "遊戲上市後僅16天即賣出200萬套並入圍TGA多個獎項。",
-        "製作人透露開發初期曾遭內部QA批評無聊差點遭到取消。"
+        "國民黨立法院黨團書記長許宇甄喊話，期待黨主席鄭麗文無私無我扮演造王者角色。",
+        "黨團認為提名時程不宜再拖，希望能在農曆年前確定2028總統人選以穩定軍心。",
+        "國民黨因九合一大選失利，黨內對2028大選布局及主席動向高度關注。"
       ],
       "image": {
-        "url": "https://img.4gamers.com.tw/news-image/6b1e2249-0a01-4aed-a413-5caf3b1d22f9.jpg",
-        "sourceName": "4Gamers",
-        "width": 1280,
-        "height": 720
+        "url": "https://cdn2.ettoday.net/images/9021/c9021981.jpg",
+        "sourceName": "ETtoday"
       },
       "commonFacts": [
-        "《人機迷網》開發歷時6年並獲得亮眼銷售與評價"
+        "兩篇報導皆提及國民黨團呼籲黨主席鄭麗文扮演造王者，並希望盡快確定2028總統人選。"
       ],
       "sources": [
         {
-          "name": "4Gamers",
-          "title": "《人機迷網》曾遭QA痛批無聊「把開發時間還來」 製作人盼續作別再花6年",
-          "url": "https://www.4gamers.com.tw/news/detail/83985/pragmata-early-build-criticized-by-capcom-qa-producer-hopes-sequel-wont-take-six-years",
-          "publishedAt": "2026-12-14T18:28:12+08:00",
-          "angle": "報導遊戲上市16天賣出200萬套且入圍TGA，並提及曾面臨取消危機。",
-          "image": "https://img.4gamers.com.tw/news-image/6b1e2249-0a01-4aed-a413-5caf3b1d22f9.jpg"
+          "name": "中央社",
+          "title": "藍委盼鄭麗文無私無我扮造王者 春節前確定總統人選",
+          "url": "https://www.cna.com.tw/news/aipl/202612140236.aspx",
+          "publishedAt": "2026-12-14T18:44:14+08:00",
+          "angle": "報導國民黨團書記長許宇甄期盼鄭麗文扮造王者並在春節前確定人選。",
+          "image": null
         },
         {
-          "name": "遊戲角落",
-          "title": "曾被內部批評「浪費時間」...《人機迷網》製作人談開發初期辛酸",
-          "url": "https://game.udn.com/game/story/122089/9938579",
-          "publishedAt": "2026-12-14T12:40:02+08:00",
-          "angle": "引述製作人大山直人的訪談，談及開發初期曾被批評浪費時間的辛酸。",
+          "name": "ETtoday",
+          "title": "國民黨團發聲了！ 盼鄭麗文能無私無我扮演2028造王者",
+          "url": "https://www.ettoday.net/news/20261214/3288669.htm",
+          "publishedAt": "2026-12-14T18:15:00+08:00",
+          "angle": "報導國民黨團發聲期盼鄭麗文無私無我扮造王者，並提及九合一敗選後對大選布局的憂心。",
+          "image": "https://cdn2.ettoday.net/images/9021/c9021981.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-bhtf89",
+      "category": "finance",
+      "publishedAt": "2026-12-14T18:38:00+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "統一投信推出第5檔主動式ETF，統一00428A預計明年1月開募",
+      "highlights": [
+        "統一投信推出統一台股千里馬主動式ETF（00428A），預計明年1月4日至6日募集。",
+        "該檔ETF採用精選優質大型股搭配選擇權交易策略的雙引擎設計。",
+        "初期產業配置以半導體、電子零組件及通信網路為主，提供多元收益來源。"
+      ],
+      "image": {
+        "url": "https://cdn2.ettoday.net/images/9058/c9058547.jpg",
+        "sourceName": "ETtoday"
+      },
+      "commonFacts": [
+        "兩篇報導皆提到統一投信推出統一台股千里馬主動式ETF（00428A），並於明年1月4日開募。"
+      ],
+      "sources": [
+        {
+          "name": "ETtoday",
+          "title": "選擇權交易策略ETF+1！ 統一00428A於明年1月開募",
+          "url": "https://finance.ettoday.net/news/3288676",
+          "publishedAt": "2026-12-14T18:38:00+08:00",
+          "angle": "報導該檔ETF主打雙引擎設計，讓小資族用1萬元即可參與。",
+          "image": "https://cdn2.ettoday.net/images/9058/c9058547.jpg"
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "統一投信推第5檔主動式ETF！00428A明年1/4開募 雙引擎設計曝光",
+          "url": "https://news.nextapple.com/finance/20261214/48F43257144C2C6BCB3A65B5CA736540",
+          "publishedAt": "2026-12-14T18:35:00+08:00",
+          "angle": "報導其為統一投信第5檔主動式ETF，並說明初期產業配置重心。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/48F43257144C2C6BCB3A65B5CA736540/ab42b63af4930bd5a7bc9d7bf8db1ad8_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-nd8g7e",
+      "category": "life",
+      "publishedAt": "2026-12-14T18:01:33+08:00",
+      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "sourceCount": 2,
+      "title": "本週天氣多變，週日恐迎來強冷空氣與明顯降溫",
+      "highlights": [
+        "明後天水氣變化頻繁，基隆北海岸及東北部地區需注意局部較大雨勢。",
+        "20日將有冷空氣影響且愈晚愈冷，中部以北低溫恐下探至攝氏13度。",
+        "部分氣象預估指出，下週一清晨中南部空曠地區低溫可能降至10至12度。"
+      ],
+      "image": {
+        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_510131303555.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
+      },
+      "commonFacts": [],
+      "topicId": "topic-1n0jrmh",
+      "topicName": "週末降溫",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "15日大台北地區、東半部有短暫雨 20日愈晚愈冷中部以北低溫探13度",
+          "url": "https://www.cna.com.tw/news/ahel/202612140217.aspx",
+          "publishedAt": "2026-12-14T18:01:33+08:00",
+          "angle": "氣象署指出15日天氣類似、17至18日水氣增多，20日冷空氣南下使中部以北低溫探13度。",
+          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_510131303555.jpg"
+        },
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "本週變天！週六短暫回暖又轉雨 週日低溫「恐探10度」",
+          "url": "https://tw.news.yahoo.com/%E6%9C%AC%E9%80%B1%E8%AE%8A%E5%A4%A9-%E9%80%B1%E5%85%AD%E7%9F%AD%E6%9A%AB%E5%9B%9E%E6%9A%96%E5%8F%88%E8%BD%89%E9%9B%A8-%E9%80%B1%E6%97%A5%E4%BD%8E%E6%BA%AB-%E6%81%90%E6%8E%A210%E5%BA%A6-145823883.html",
+          "publishedAt": "2026-12-14T17:32:58+08:00",
+          "angle": "氣象粉專指出本週天氣多變，週日有強冷空氣南下，下週一清晨中北部空曠地區低溫恐探10至12度。",
           "image": null
         }
       ]
     },
     {
-      "id": "evt-gqbmms",
-      "category": "sports",
-      "publishedAt": "2026-12-14T18:06:21+08:00",
+      "id": "evt-bgmyqs",
+      "category": "life",
+      "publishedAt": "2026-12-14T15:38:58+08:00",
       "firstSeenAt": "2026-12-14T18:19:44+08:00",
       "sourceCount": 2,
-      "title": "桃園台啤永豐雲豹12月主場將舉辦耶誕變裝活動，並祭出進場抽萬元行李箱",
+      "title": "華信高雄至花蓮航線明年2月停飛，立榮台北花蓮將減班",
       "highlights": [
-        "桃園台啤永豐雲豹12月將進行4場主場賽事，分別對決夢想家、戰神、國王與特攻。",
-        "球團將攜手台灣啤酒打造玩翻聖誕台啤相挺活動。",
-        "球團舉辦變裝主題活動，並讓球迷有機會抽中萬元行李箱。"
+        "受限於載客率低迷，華信航空宣布將正式停辦「高雄至花蓮」雙向航線。",
+        "華信高雄至花蓮航線已獲民航局核定，最後營運日為明年2月10日，自2月11日起停飛。",
+        "立榮航空的「台北至花蓮」航線也將採取減班方式因應。"
       ],
       "image": {
-        "url": "https://static-cdn.nextapple.tw/prod/2026-12/15DCC28822FECCA5C1C5FB0865762C8C/74d3f951fdb19605b03e1be259b819bd_1280.webp",
-        "sourceName": "壹蘋新聞網"
+        "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_730130389345.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
       },
       "commonFacts": [
-        "桃園台啤永豐雲豹12月將進行4場主場賽事"
+        "兩篇報導皆提到華信航空將停飛高雄至花蓮航線。"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo奇摩新聞",
+          "title": "乘客跌至\"剩個位數\"! 華信高雄-花蓮航班 明年2/11起停飛",
+          "url": "https://tw.news.yahoo.com/%E4%B9%98%E5%AE%A2%E8%B7%8C%E8%87%B3-%E5%89%A9%E5%80%8B%E4%BD%8D%E6%95%B8-%E8%8F%AF%E4%BF%A1%E9%AB%98%E9%9B%84-%E8%8A%B1%E8%93%AE%E8%88%AA%E7%8F%AD-%E6%98%8E%E5%B9%B42-153858929.html",
+          "publishedAt": "2026-12-14T15:38:58+08:00",
+          "angle": "詳細說明華信航空因載客率低迷與營運規劃，獲民航局核定於明年2月11日停飛高雄至花蓮航線。",
+          "image": null
+        },
+        {
+          "name": "中央社",
+          "title": "立榮台北花蓮將減班 華信高雄花蓮明年停飛",
+          "url": "https://www.cna.com.tw/news/ahel/202612140160.aspx",
+          "publishedAt": "2026-12-14T15:38:29+08:00",
+          "angle": "簡要報導華信停飛高雄至花蓮航線，並提及立榮航空台北至花蓮航線將減班。",
+          "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/1998x1049_730130389345.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-189r0nf",
+      "category": "sports",
+      "publishedAt": "2026-12-14T15:37:23+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 2,
+      "title": "穀保家商逆轉勝鶯歌工商，將與平鎮高中爭奪高中鋁棒聯賽冠軍",
+      "highlights": [
+        "高中鋁棒聯賽4強賽中，穀保家商與鶯歌工商交手。",
+        "7局上穀保遭對手扳平，7局下黃譯皓敲出再見安打。",
+        "穀保最終以4比3險勝，連續3屆闖進冠軍戰，將與平鎮高中爭冠。"
+      ],
+      "image": {
+        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1347x900_wmkn_0_C20261214000063.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
+      },
+      "commonFacts": [
+        "兩篇報導皆提到穀保家商靠著黃譯皓7局下再見安打以4比3擊敗鶯歌工商，連續3屆挺進冠軍戰將對決平鎮高中。"
       ],
       "sources": [
         {
           "name": "聯合報",
-          "title": "TPBL／玩翻12月耶誕主場 雲豹再推變裝活動",
-          "url": "https://udn.com/news/story/7003/9939627",
-          "publishedAt": "2026-12-14T18:06:21+08:00",
-          "angle": "詳細列出12月4場主場賽事的對戰組合，並提及攜手台灣啤酒打造耶誕主場。",
+          "title": "鋁棒聯賽／黃譯皓再見安助穀保搶勝 將與平鎮爭冠",
+          "url": "https://udn.com/news/story/7001/9939276",
+          "publishedAt": "2026-12-14T15:37:23+08:00",
+          "angle": "報導穀保家商在7局下靠著黃譯皓再見安打驚險搶勝。",
           "image": null
         },
         {
-          "name": "壹蘋新聞網",
-          "title": "進場能抽萬元行李箱！4場主場日台啤雲豹要球迷變裝進場",
-          "url": "https://news.nextapple.com/sports/20261214/15DCC28822FECCA5C1C5FB0865762C8C",
-          "publishedAt": "2026-12-14T17:54:00+08:00",
-          "angle": "強調進場球迷可參與變裝活動並有機會抽中萬元行李箱。",
-          "image": "https://static-cdn.nextapple.tw/prod/2026-12/15DCC28822FECCA5C1C5FB0865762C8C/74d3f951fdb19605b03e1be259b819bd_1280.webp"
+          "name": "中央社",
+          "title": "高中鋁棒聯賽黃譯皓再見安助穀保搶勝 將與平鎮爭冠",
+          "url": "https://www.cna.com.tw/news/aspt/202612140150.aspx",
+          "publishedAt": "2026-12-14T15:21:08+08:00",
+          "angle": "報導高中鋁棒聯賽4強賽況及穀保家商晉級冠軍戰的過程。",
+          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1347x900_wmkn_0_C20261214000063.jpg"
         }
       ]
     },
     {
-      "id": "evt-1sk7pxb",
-      "category": "tech",
-      "publishedAt": "2026-12-14T10:36:24+08:00",
-      "firstSeenAt": "2026-12-14T07:20:00+08:00",
+      "id": "evt-1dghwp6",
+      "category": "sports",
+      "publishedAt": "2026-12-14T15:28:29+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 2,
-      "title": "專家與澳洲總理提醒AI應用風險，強調高風險決策須由人類掌控",
+      "title": "小波特轉戰鵜鶘首秀轟28分助隊擊敗國王",
       "highlights": [
-        "美國科技公司專家指出AI雖能加速資訊分析，但無法取代人工獨立判斷。",
-        "專家警告AI可能使未經證實的訊息看似可信，擴大錯誤資訊影響。",
-        "澳洲總理在與AI產業高層會談時，強調必須確保AI由人類掌控。"
+        "鵜鶘透過交易換來小波特，轉隊首秀狂轟全隊最高的28分。",
+        "小波特打破隊史球員初登場得分紀錄，助鵜鶘以122比110擊敗國王。",
+        "鵜鶘在此役獲勝後終止3連敗，威廉森也貢獻23分。"
       ],
       "image": {
-        "url": "https://s.yimg.com/lo/mysterio/api/8c1f6a6961a45e5a67062542dce1c2be08e10883d54740b3b59951cd0ea93f46/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcna.com.tw%2Fdaf245cca818f41cb1bf9f3e9d3c35ca.jpg_up.jpg",
-        "sourceName": "Yahoo奇摩新聞",
-        "width": 1200,
-        "height": 900
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/5275BE29D096B6A81F38066076D7963F/2b540196b61a14ed8ecd8f4a097d0ead_1280.webp",
+        "sourceName": "壹蘋新聞網"
       },
-      "commonFacts": [],
+      "commonFacts": [
+        "小波特轉戰鵜鶘首秀攻下28分",
+        "對手為國王隊"
+      ],
       "sources": [
         {
-          "name": "Yahoo奇摩新聞",
-          "title": "科學家談AI助攻情報分析 提醒不能取代人工獨立判斷 (圖)",
-          "url": "https://tw.news.yahoo.com/%E7%A7%91%E5%AD%B8%E5%AE%B6%E8%AB%87ai%E5%8A%A9%E6%94%BB%E6%83%85%E5%A0%B1%E5%88%86%E6%9E%90-%E6%8F%90%E9%86%92%E4%B8%8D%E8%83%BD%E5%8F%96%E4%BB%A3%E4%BA%BA%E5%B7%A5%E7%8D%A8%E7%AB%8B%E5%88%A4%E6%96%B7-%E5%9C%96-103624666.html",
-          "publishedAt": "2026-12-14T10:36:24+08:00",
-          "angle": "報導科技公司首席科學家觀點，提醒AI不能取代人工獨立判斷。",
-          "image": "https://s.yimg.com/lo/mysterio/api/8c1f6a6961a45e5a67062542dce1c2be08e10883d54740b3b59951cd0ea93f46/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcna.com.tw%2Fdaf245cca818f41cb1bf9f3e9d3c35ca.jpg_up.jpg"
+          "name": "聯合報",
+          "title": "NBA／波特轉戰鵜鶘首秀狂轟28分寫歷史 國王菜鳥破紀錄仍吞敗",
+          "url": "https://udn.com/news/story/7002/9939253",
+          "publishedAt": "2026-12-14T15:28:29+08:00",
+          "angle": "報導小波特初次登場攻下全場最高28分及7籃板，搭配威廉森的23分擊敗國王。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "重磅交易立刻見效！小波特鵜鶘首秀狂轟28分 打破隊史紀錄",
+          "url": "https://news.nextapple.com/sports/20261214/5275BE29D096B6A81F38066076D7963F",
+          "publishedAt": "2026-12-14T13:23:00+08:00",
+          "angle": "強調交易立刻見效，小波特打破隊史初登場得分紀錄，助隊以122比110終止3連敗。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/5275BE29D096B6A81F38066076D7963F/2b540196b61a14ed8ecd8f4a097d0ead_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-y4v1te",
+      "category": "sports",
+      "publishedAt": "2026-12-14T13:32:36+08:00",
+      "firstSeenAt": "2026-12-14T12:18:46+08:00",
+      "sourceCount": 2,
+      "title": "世界盃5人制棒球賽台灣逆轉古巴奪隊史首冠",
+      "highlights": [
+        "台灣在世界盃5人制棒球賽冠軍戰擊敗古巴，奪下隊史首冠與7戰全勝戰績。",
+        "中華隊首盤以1比7落後，隨後以8比1、11比6連勝兩盤逆轉封王。",
+        "總教練馮韋國拿下教練獎，陳炫辰則榮獲賽會最有價值球員（MVP）。"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/ABE49372D06709407E1007CC49FFE954/0a77579ef0b5469ecb0d63fa863f1d85_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "commonFacts": [
+        "台灣擊敗古巴奪下世界盃5人制棒球賽冠軍",
+        "陳炫辰獲得MVP"
+      ],
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "世界盃5人制棒球賽台灣奪隊史首冠 陳炫辰獲MVP",
+          "url": "https://www.cna.com.tw/news/aspt/202612140107.aspx",
+          "publishedAt": "2026-12-14T13:32:36+08:00",
+          "angle": "報導台灣擊敗古巴奪隊史首冠，教練馮韋國獲教練獎、陳炫辰獲MVP。",
+          "image": null
+        },
+        {
+          "name": "壹蘋新聞網",
+          "title": "台灣棒球再創歷史！五人制世界盃逆轉古巴 7戰全勝奪冠",
+          "url": "https://news.nextapple.com/sports/20261214/ABE49372D06709407E1007CC49FFE954",
+          "publishedAt": "2026-12-14T11:55:00+08:00",
+          "angle": "強調中華隊在波多黎各以7戰全勝、盤數2比1逆轉尋求3連霸的古巴封王。",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/ABE49372D06709407E1007CC49FFE954/0a77579ef0b5469ecb0d63fa863f1d85_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-80kudy",
+      "category": "sports",
+      "publishedAt": "2026-12-14T13:02:22+08:00",
+      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "sourceCount": 2,
+      "title": "新北U18棒球賽新北藍逆轉勝澳洲維多利亞",
+      "highlights": [
+        "新北富邦U18棒球賽地主新北藍隊迎戰澳洲維多利亞隊。",
+        "新北藍隊一度落後，靠著黃世堯敲出追平安、顏承君擊出超前安。",
+        "新北藍隊最終以2比1獲勝，教練李家寶希望藉由實戰調整團隊首戰僅敲3安的狀況。"
+      ],
+      "image": {
+        "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1200x900_wmky_0_C20261214000023.jpg",
+        "sourceName": "中央社",
+        "width": 1024,
+        "height": 1024
+      },
+      "commonFacts": [
+        "新北藍隊以2比1擊敗澳洲維多利亞隊",
+        "黃世堯敲追平安、顏承君敲超前安"
+      ],
+      "sources": [
+        {
+          "name": "聯合報",
+          "title": "新北U18／顏承君超前安 新北藍隊擊敗澳洲維多利亞",
+          "url": "https://udn.com/news/story/7001/9938909",
+          "publishedAt": "2026-12-14T13:02:22+08:00",
+          "angle": "報導新北藍隊克服落後，靠黃世堯與顏承君安打以2比1險勝澳洲維多利亞隊。",
+          "image": null
         },
         {
           "name": "中央社",
-          "title": "澳洲企業接連遭遇網攻 總理籲確保人類掌控AI",
-          "url": "https://www.cna.com.tw/news/ait/202612140021.aspx",
-          "publishedAt": "2026-12-14T09:24:29+08:00",
-          "angle": "報導澳洲總理在企業遭遇網攻後，呼籲確保AI由人類掌控。",
-          "image": null
+          "title": "新北U18顏承君超前安 新北藍隊擊敗澳洲維多利亞",
+          "url": "https://www.cna.com.tw/news/aspt/202612140089.aspx",
+          "publishedAt": "2026-12-14T12:39:55+08:00",
+          "angle": "報導新北U18賽事中新北藍隊以2比1擊敗澳洲維多利亞隊，教練提及透過實戰調整。",
+          "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261214/1200x900_wmky_0_C20261214000023.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-8kugm3",
+      "category": "tech",
+      "publishedAt": "2026-12-15T07:13:28+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "Kodiak AI 實現德州公開高速公路無人駕駛貨運",
+      "highlights": [
+        "無人駕駛大卡車每日為 Ikea 運送貨物",
+        "行駛於德州的一段高速公路上",
+        "車上未配置人類安全操作員"
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675",
+        "sourceName": "TechCrunch",
+        "width": 1200,
+        "height": 675
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+          "publishedAt": "2026-12-15T07:13:28+08:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "evt-kdzl9m",
+      "category": "finance",
+      "publishedAt": "2026-12-15T07:00:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "巴菲特與比爾蓋茲私生活掀關注",
+      "highlights": [
+        "股神巴菲特辭世後各界紛紛致哀",
+        "外界重新關注傳奇投資大師私人生活",
+        "報導提及巴菲特長達 25 年的關係"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/11/phpOP1E8n.jpg",
+        "sourceName": "自由時報",
+        "width": 2000,
+        "height": 1333
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "LTN經濟通》婚外情司空見慣？巴菲特、比爾蓋茲最奇葩",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669979",
+          "publishedAt": "2026-12-15T07:00:00+08:00",
+          "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/11/phpOP1E8n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-15yvqra",
+      "category": "finance",
+      "publishedAt": "2026-12-15T07:00:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "花蓮壽豐鄉出現逾 50 個魚池水塘法拍案",
+      "highlights": [
+        "司法院公告出現獨特的魚池水塘法拍",
+        "花蓮縣壽豐鄉一拍底價接近 3 億元",
+        "拍賣內容包含超過 50 個魚池與水塘"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/5672434_1.jpg",
+        "sourceName": "自由時報",
+        "width": 1567,
+        "height": 914
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "魚池水塘也遭法拍 一拍底價更近3億元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5672434",
+          "publishedAt": "2026-12-15T07:00:00+08:00",
+          "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/5672434_1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-poz75a",
+      "category": "finance",
+      "publishedAt": "2026-12-15T06:58:31+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "美商務部長引輝達財報回應出口管制批評",
+      "highlights": [
+        "美國商務部長盧特尼克面臨多方抨擊",
+        "爭議焦點涉及對中 AI 晶片出口管制",
+        "部長搬出輝達財報進行反擊"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/phpuLcfJ4.jpg",
+        "sourceName": "自由時報",
+        "width": 2000,
+        "height": 1333
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "遭圍攻後反擊！美商務部長搬出輝達財報 矛頭對準「她」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5672760",
+          "publishedAt": "2026-12-15T06:58:31+08:00",
+          "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/14/phpuLcfJ4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-195i7bc",
+      "category": "politics",
+      "publishedAt": "2026-12-15T06:57:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "雲林縣長選舉定案劉建國吐露奮鬥心聲",
+      "highlights": [
+        "立委張嘉郡決定不提選舉無效訴訟",
+        "劉建國回憶單親母親獨自扛家計養大",
+        "感謝社會各界溫暖並將與各方打拼"
+      ],
+      "image": {
+        "url": "https://static-cdn.nextapple.tw/prod/2026-12/E397BD62E588983F085E4EAFA860BEC5/8e6c073466ad64e4e66f58876c257572_1280.webp",
+        "sourceName": "壹蘋新聞網"
+      },
+      "sources": [
+        {
+          "name": "壹蘋新聞網",
+          "title": "劉建國戰勝「雲林張家」！單親母幫傭養大他 2特質刻進骨子裡",
+          "url": "https://news.nextapple.com/politics/20261215/E397BD62E588983F085E4EAFA860BEC5",
+          "publishedAt": "2026-12-15T06:57:00+08:00",
+          "image": "https://static-cdn.nextapple.tw/prod/2026-12/E397BD62E588983F085E4EAFA860BEC5/8e6c073466ad64e4e66f58876c257572_1280.webp"
+        }
+      ]
+    },
+    {
+      "id": "evt-1d1nyho",
+      "category": "politics",
+      "publishedAt": "2026-12-15T06:28:58+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "國民黨呼籲檢討勿互打唐湘龍直言是真是假",
+      "highlights": [
+        "鄭麗文在基隆茶會強調勝敗選皆需檢討",
+        "呼籲黨內更加團結避免網內互打",
+        "評論員唐湘龍在節目中直言分析"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5672818_1_1.jpg",
+        "sourceName": "自由時報",
+        "width": 800,
+        "height": 476
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "鄭麗文喊「檢討」別「互打」 唐湘龍笑：檢討是假的、互打是真的",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672818",
+          "publishedAt": "2026-12-15T06:28:58+08:00",
+          "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5672818_1_1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-4v65yo",
+      "category": "politics",
+      "publishedAt": "2026-12-15T06:23:37+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "中官媒報導量暴增，大動作圍剿立委沈伯洋",
+      "highlights": [
+        "部分人士認為沈伯洋具備政治能量。",
+        "中國共產黨極力試圖摧毀其政治形象。",
+        "中媒對其負面新聞過去一年暴增7倍。"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpcdrId2.jpg",
+        "sourceName": "自由時報",
+        "width": 800,
+        "height": 532
+      },
+      "topicId": "topic-kl0ti8",
+      "topicName": "沈伯洋相關爭議",
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "「領導人過世級」動員！中官媒圍剿沈伯洋 報導量比習近平還多",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672793",
+          "publishedAt": "2026-12-15T06:23:37+08:00",
+          "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpcdrId2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-1gnly0a",
+      "category": "politics",
+      "publishedAt": "2026-12-15T05:59:47+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "傳南韓8米魚雷發射管走私台灣 疑已供海鯤號使用",
+      "highlights": [
+        "南韓警方證實潛艦用魚雷發射管疑密運至台灣",
+        "相關單位已掌握證據並展開偵辦調查",
+        "外傳該設備可能已提供給海鯤號使用"
+      ],
+      "image": {
+        "url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/5672801_1_1.jpg",
+        "sourceName": "自由時報",
+        "width": 800,
+        "height": 533
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "傳南韓8米魚雷發射管走私台灣 疑已供海鯤號使用",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672801",
+          "publishedAt": "2026-12-15T05:59:47+08:00",
+          "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/5672801_1_1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-e1dt96",
+      "category": "politics",
+      "publishedAt": "2026-12-15T05:30:00+08:00",
+      "firstSeenAt": "2026-12-15T07:19:25+08:00",
+      "sourceCount": 1,
+      "title": "基隆議會第三勢力有8席 藍綠均未過半 爭關鍵少數",
+      "highlights": [
+        "基隆市議會正副議長將於25日進行改選",
+        "藍綠兩黨席次均未過半形成對壘局面",
+        "8席第三勢力動向成關鍵少數備受關注"
+      ],
+      "image": {
+        "url": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+        "sourceName": "自由時報"
+      },
+      "sources": [
+        {
+          "name": "自由時報",
+          "title": "基隆議會第三勢力有8席 藍綠均未過半 爭關鍵少數",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1782287",
+          "publishedAt": "2026-12-15T05:30:00+08:00",
+          "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
         }
       ]
     },
@@ -1846,6 +1649,62 @@
       ]
     },
     {
+      "id": "evt-1obxwjg",
+      "category": "tech",
+      "publishedAt": "2026-12-15T03:20:57+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "ClickHouse完成5億美元融資 估值達250億美元",
+      "highlights": [
+        "資料庫新創公司ClickHouse獲得高盛等資金挹注",
+        "在短短約1年間估值從150億美元躍升至250億美元",
+        "該公司主要提供人工智慧代理相關的資料庫技術服務"
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
+        "sourceName": "TechCrunch",
+        "width": 1200,
+        "height": 788
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+          "publishedAt": "2026-12-15T03:20:57+08:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788"
+        }
+      ]
+    },
+    {
+      "id": "evt-5ijwnx",
+      "category": "tech",
+      "publishedAt": "2026-12-15T03:13:47+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "因應AI電力需求激增 Antares Nuclear募資9.35億美元",
+      "highlights": [
+        "核分裂新創公司Antares Nuclear宣布完成4.65億美元D輪融資",
+        "公司計畫為美國軍方建造小型模組化反應爐",
+        "募資金額飆升反映出人工智慧帶動的龐大電力需求"
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502",
+        "sourceName": "TechCrunch",
+        "width": 1200,
+        "height": 502
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+          "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
+          "publishedAt": "2026-12-15T03:13:47+08:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502"
+        }
+      ]
+    },
+    {
       "id": "evt-1sv1sg",
       "category": "tech",
       "publishedAt": "2026-12-15T02:17:53+08:00",
@@ -1874,32 +1733,82 @@
       ]
     },
     {
-      "id": "evt-4v65yo",
-      "category": "politics",
-      "publishedAt": "2026-12-15T01:08:37+08:00",
+      "id": "evt-1m9j3eq",
+      "category": "gaming",
+      "publishedAt": "2026-12-15T00:00:01+08:00",
       "firstSeenAt": "2026-12-15T04:53:41+08:00",
       "sourceCount": 1,
-      "title": "中官媒報導量暴增，大動作圍剿立委沈伯洋",
+      "title": "《SEGA 新創造球會》預告 12 月 16 日將推出 Ver. 3.0 大規模改版",
       "highlights": [
-        "部分人士認為沈伯洋具備政治能量。",
-        "中國共產黨極力試圖摧毀其政治形象。",
-        "中媒對其負面新聞過去一年暴增7倍。"
+        "遊戲將於 12 月 16 日迎來 Ver. 3.0 大規模改版。",
+        "跨足 PlayStation 5、PS4、iOS、Android 與 PC 平台。",
+        "製作人透過書信分享 Ver. 3.0 的設計理念與未來發展規劃。"
       ],
       "image": {
-        "url": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpcdrId2.jpg",
-        "sourceName": "自由時報",
-        "width": 800,
-        "height": 532
+        "url": "https://p2.bahamut.com.tw/B/2KU/96/a5cf58e92f3cb52e1a5f709ec221g7k5.JPG",
+        "sourceName": "巴哈姆特GNN"
       },
-      "topicId": "topic-kl0ti8",
-      "topicName": "沈伯洋相關爭議",
       "sources": [
         {
-          "name": "自由時報",
-          "title": "領導人過世級動員！中官媒圍剿沈伯洋 報導量比習近平還多",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672793",
-          "publishedAt": "2026-12-15T01:08:37+08:00",
-          "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/phpcdrId2.jpg"
+          "name": "巴哈姆特GNN",
+          "title": "即將邁向 2027 的《SEGA 新創造球會》會如何發展？向久井製作人請教 Ver. 3.0 設計理念與未來規劃",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316796",
+          "publishedAt": "2026-12-15T00:00:01+08:00",
+          "image": "https://p2.bahamut.com.tw/B/2KU/96/a5cf58e92f3cb52e1a5f709ec221g7k5.JPG"
+        }
+      ]
+    },
+    {
+      "id": "evt-bbcjp",
+      "category": "gaming",
+      "publishedAt": "2026-12-14T23:46:06+08:00",
+      "firstSeenAt": "2026-12-14T18:19:44+08:00",
+      "sourceCount": 1,
+      "title": "《藥師少女的獨語》作者透露劇場版受《我英》等作品啟發，遭中國網民出征",
+      "highlights": [
+        "全新原創劇場版動畫已於 12 月 11 日在日本地區上映。",
+        "作者日向夏分享劇場版原案曾參考多部知名動漫作品。",
+        "因提及作品受《我英》啟發而引發中國網民出征爭議。"
+      ],
+      "image": {
+        "url": "https://img.4gamers.com.tw/news-image/517db06d-3973-439d-bf83-141fdf1f6444.jpg",
+        "sourceName": "4Gamers",
+        "width": 1280,
+        "height": 720
+      },
+      "sources": [
+        {
+          "name": "4Gamers",
+          "title": "《藥師少女的獨語》作者日向夏提劇場版受《我英》啟發 遭中國網民出征",
+          "url": "https://www.4gamers.com.tw/news/detail/83982/the-apothecary-diaries-author-natsu-hyuuga-says-my-hero-academia-movie-inspired-her",
+          "publishedAt": "2026-12-14T23:46:06+08:00",
+          "image": "https://img.4gamers.com.tw/news-image/517db06d-3973-439d-bf83-141fdf1f6444.jpg"
+        }
+      ]
+    },
+    {
+      "id": "evt-1lzjhpr",
+      "category": "gaming",
+      "publishedAt": "2026-12-14T21:03:00+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "2K 公開《生化奇兵》系列致粉絲影片，誓言實現 20 年前未達成要素",
+      "highlights": [
+        "2K 於 12 月 12 日公開暢談系列未來的最新影片。",
+        "影片中展示了系列最新作的相關內容與消息。",
+        "官方表示將在新作中實現所有 20 年前未能達成的要素。"
+      ],
+      "image": {
+        "url": "https://p2.bahamut.com.tw/B/2KU/35/6e76a49cf0c25592c10e5a43a021i635.JPG",
+        "sourceName": "巴哈姆特GNN"
+      },
+      "sources": [
+        {
+          "name": "巴哈姆特GNN",
+          "title": "《生化奇兵》重製版公開致粉絲訊息影片 將實現所有 20 年前未能達成的要素",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316795",
+          "publishedAt": "2026-12-14T21:03:00+08:00",
+          "image": "https://p2.bahamut.com.tw/B/2KU/35/6e76a49cf0c25592c10e5a43a021i635.JPG"
         }
       ]
     },
@@ -1954,6 +1863,58 @@
           "url": "https://gnn.gamer.com.tw/detail.php?sn=316794",
           "publishedAt": "2026-12-14T19:40:10+08:00",
           "image": "https://p2.bahamut.com.tw/B/2KU/22/576f7b651d76d7bce47c6ce70821i5q5.JPG"
+        }
+      ]
+    },
+    {
+      "id": "evt-1lfkabt",
+      "category": "gaming",
+      "publishedAt": "2026-12-14T19:29:04+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "開發《金剛戰士》系列手機與格鬥遊戲工作室 nWay 宣布關閉",
+      "highlights": [
+        "曾製作《金剛戰士》系列手遊與對戰格鬥遊戲。",
+        "美國開發工作室 nWay 驚傳即將關閉。",
+        "執行長 Steve Kuroki 透過 LinkedIn 發文透露此消息。"
+      ],
+      "image": {
+        "url": "https://p2.bahamut.com.tw/B/2KU/12/6f4e9b4f7e5ef8ff5035ac23f521i5g5.JPG",
+        "sourceName": "巴哈姆特GNN"
+      },
+      "sources": [
+        {
+          "name": "巴哈姆特GNN",
+          "title": "《金剛戰士：傳奇之戰》《金剛戰士：網絡之戰》開發工作室 nWay 宣布關閉",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316793",
+          "publishedAt": "2026-12-14T19:29:04+08:00",
+          "image": "https://p2.bahamut.com.tw/B/2KU/12/6f4e9b4f7e5ef8ff5035ac23f521i5g5.JPG"
+        }
+      ]
+    },
+    {
+      "id": "evt-1l5komu",
+      "category": "gaming",
+      "publishedAt": "2026-12-14T19:19:25+08:00",
+      "firstSeenAt": "2026-12-15T04:53:41+08:00",
+      "sourceCount": 1,
+      "title": "獨立動作 RPG《繁榮之書》將參展韓國 Beaver Rocks 2026",
+      "highlights": [
+        "獨立遊戲開發者 SingKeys 參展韓國 Beaver Rocks 2026。",
+        "現場提供 2D 動作 RPG《繁榮之書》的遊戲搶先體驗。",
+        "會場特別舉辦限定的計時模式挑戰活動。"
+      ],
+      "image": {
+        "url": "https://p2.bahamut.com.tw/B/2KU/09/9afa9531c3f04e0681270d111f21i5d5.JPG",
+        "sourceName": "巴哈姆特GNN"
+      },
+      "sources": [
+        {
+          "name": "巴哈姆特GNN",
+          "title": "獨立動作 RPG《繁榮之書》參展韓國 Beaver Rocks 2026 攤位設會場限定計時挑戰",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316792",
+          "publishedAt": "2026-12-14T19:19:25+08:00",
+          "image": "https://p2.bahamut.com.tw/B/2KU/09/9afa9531c3f04e0681270d111f21i5d5.JPG"
         }
       ]
     }
