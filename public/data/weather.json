@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:10:20+08:00",
+  "updatedAt": "2026-12-28T07:20:24+08:00",
   "order": [
     "keelung",
     "taipei",
@@ -50,108 +50,99 @@
   },
   "cities": {
     "keelung": {
-      "updatedAt": "2026-12-27T19:09:46+08:00",
+      "updatedAt": "2026-12-28T07:19:42+08:00",
       "location": "基隆市",
       "current": {
-        "temp": 12,
-        "condition": "陰",
+        "temp": 13,
+        "condition": "多雲",
         "conditionCode": "cloudy",
-        "high": 12,
-        "low": 12,
-        "rainProb": 30
+        "high": 18,
+        "low": 13,
+        "rainProb": 10
       },
-      "reminder": "降雨機率不低，可以帶把摺傘；氣溫偏低，注意保暖。",
+      "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 12,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 12,
-          "rainProb": 30
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 12,
-          "rainProb": 30
-        },
-        {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 12,
-          "rainProb": 30
-        },
-        {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 12,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 12,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 12,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 12,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 12,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 12,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 12,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 12,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 17,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 17,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 17,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 17,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 12,
-          "low": 12,
-          "rainProb": 30
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "陰",
-          "conditionCode": "cloudy",
           "high": 18,
-          "low": 12,
+          "low": 13,
           "rainProb": 10
         },
         {
@@ -162,117 +153,117 @@
           "high": 21,
           "low": 16,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 18,
+          "rainProb": 60
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:36",
-        "sunset": "17:11"
+        "date": "2026-12-28",
+        "sunrise": "06:37",
+        "sunset": "17:12"
       }
     },
     "taipei": {
-      "updatedAt": "2026-12-27T19:09:47+08:00",
+      "updatedAt": "2026-12-28T07:19:43+08:00",
       "location": "臺北市",
       "current": {
-        "temp": 11,
-        "condition": "陰",
+        "temp": 12,
+        "condition": "多雲",
         "conditionCode": "cloudy",
-        "high": 11,
-        "low": 11,
+        "high": 20,
+        "low": 12,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 17,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 11,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
           "high": 20,
-          "low": 11,
+          "low": 12,
           "rainProb": 10
         },
         {
@@ -283,117 +274,117 @@
           "high": 22,
           "low": 15,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 25,
+          "low": 18,
+          "rainProb": 70
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:37",
+        "date": "2026-12-28",
+        "sunrise": "06:38",
         "sunset": "17:13"
       }
     },
     "new-taipei": {
-      "updatedAt": "2026-12-27T19:09:49+08:00",
+      "updatedAt": "2026-12-28T07:19:48+08:00",
       "location": "新北市",
       "current": {
-        "temp": 11,
-        "condition": "陰",
+        "temp": 12,
+        "condition": "多雲",
         "conditionCode": "cloudy",
-        "high": 11,
-        "low": 11,
+        "high": 20,
+        "low": 12,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 17,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 11,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
           "high": 20,
-          "low": 11,
+          "low": 12,
           "rainProb": 10
         },
         {
@@ -401,120 +392,120 @@
           "label": "週二",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 21,
+          "high": 22,
           "low": 15,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 24,
+          "low": 17,
+          "rainProb": 80
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:37",
         "sunset": "17:13"
       }
     },
     "taoyuan": {
-      "updatedAt": "2026-12-27T19:09:50+08:00",
+      "updatedAt": "2026-12-28T07:19:50+08:00",
       "location": "桃園市",
       "current": {
-        "temp": 10,
+        "temp": 11,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 10,
-        "low": 10,
+        "high": 20,
+        "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 10,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 10,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 10,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 10,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 10,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 10,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 10,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 10,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 10,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 10,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 10,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 10,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 16,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 10,
-          "low": 10,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
           "high": 20,
-          "low": 10,
+          "low": 11,
           "rainProb": 10
         },
         {
@@ -525,117 +516,117 @@
           "high": 21,
           "low": 14,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 23,
+          "low": 17,
+          "rainProb": 80
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:39",
-        "sunset": "17:14"
+        "sunset": "17:15"
       }
     },
     "hsinchu-county": {
-      "updatedAt": "2026-12-27T19:09:52+08:00",
+      "updatedAt": "2026-12-28T07:19:51+08:00",
       "location": "新竹縣",
       "current": {
         "temp": 11,
-        "condition": "多雲",
+        "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 11,
+        "high": 21,
         "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 10,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 10,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 10,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 10,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 16,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 11,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "陰",
+          "conditionCode": "cloudy",
           "high": 21,
-          "low": 10,
+          "low": 11,
           "rainProb": 10
         },
         {
@@ -646,117 +637,117 @@
           "high": 21,
           "low": 13,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 17,
+          "rainProb": 80
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:39",
-        "sunset": "17:15"
+        "sunset": "17:16"
       }
     },
     "hsinchu-city": {
-      "updatedAt": "2026-12-27T19:09:53+08:00",
+      "updatedAt": "2026-12-28T07:19:53+08:00",
       "location": "新竹市",
       "current": {
         "temp": 11,
-        "condition": "多雲",
+        "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 11,
+        "high": 21,
         "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 10,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 10,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 10,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 10,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 16,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 11,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "陰",
+          "conditionCode": "cloudy",
           "high": 21,
-          "low": 10,
+          "low": 11,
           "rainProb": 10
         },
         {
@@ -767,357 +758,357 @@
           "high": 20,
           "low": 14,
           "rainProb": 30
-        }
-      ],
-      "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:39",
-        "sunset": "17:15"
-      }
-    },
-    "miaoli": {
-      "updatedAt": "2026-12-27T19:09:55+08:00",
-      "location": "苗栗縣",
-      "current": {
-        "temp": 10,
-        "condition": "晴",
-        "conditionCode": "sunny",
-        "high": 10,
-        "low": 10,
-        "rainProb": 10
-      },
-      "reminder": "氣溫偏低，注意保暖。",
-      "hourly": [
-        {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 10,
-          "rainProb": 0
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 9,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 9,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 9,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 9,
-          "rainProb": 10
-        }
-      ],
-      "forecast": [
-        {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 10,
-          "low": 10,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 20,
-          "low": 9,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-29",
-          "label": "週二",
-          "condition": "多雲",
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
           "conditionCode": "cloudy",
           "high": 21,
-          "low": 14,
-          "rainProb": 30
+          "low": 17,
+          "rainProb": 80
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:39",
         "sunset": "17:16"
       }
     },
-    "taichung": {
-      "updatedAt": "2026-12-27T19:09:57+08:00",
-      "location": "臺中市",
+    "miaoli": {
+      "updatedAt": "2026-12-28T07:19:55+08:00",
+      "location": "苗栗縣",
       "current": {
-        "temp": 12,
-        "condition": "多雲",
+        "temp": 11,
+        "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 12,
-        "low": 12,
+        "high": 20,
+        "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 12,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 12,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 12,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 12,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 12,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 12,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 12,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 12,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 12,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 17,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 16,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "多雲",
           "conditionCode": "cloudy",
-          "high": 12,
-          "low": 12,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 22,
+          "high": 20,
           "low": 11,
           "rainProb": 10
         },
         {
           "date": "2026-12-29",
           "label": "週二",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 21,
+          "low": 14,
+          "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
           "condition": "多雲",
           "conditionCode": "cloudy",
           "high": 22,
           "low": 16,
+          "rainProb": 30
+        }
+      ],
+      "sun": {
+        "date": "2026-12-28",
+        "sunrise": "06:39",
+        "sunset": "17:17"
+      }
+    },
+    "taichung": {
+      "updatedAt": "2026-12-28T07:19:57+08:00",
+      "location": "臺中市",
+      "current": {
+        "temp": 12,
+        "condition": "陰",
+        "conditionCode": "cloudy",
+        "high": 22,
+        "low": 12,
+        "rainProb": 10
+      },
+      "reminder": "氣溫偏低，注意保暖。",
+      "hourly": [
+        {
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 12,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 20,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
+          "rainProb": 10
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-12-28",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 12,
+          "rainProb": 10
+        },
+        {
+          "date": "2026-12-29",
+          "label": "週二",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 16,
+          "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 24,
+          "low": 18,
           "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:39",
         "sunset": "17:18"
       }
     },
     "changhua": {
-      "updatedAt": "2026-12-27T19:09:58+08:00",
+      "updatedAt": "2026-12-28T07:19:59+08:00",
       "location": "彰化縣",
       "current": {
         "temp": 12,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 12,
+        "high": 21,
         "low": 12,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 12,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 12,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 12,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 12,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 12,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 12,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 12,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 12,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 12,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 12,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 12,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 12,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 12,
-          "low": 12,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
           "high": 21,
           "low": 12,
           "rainProb": 10
@@ -1125,120 +1116,120 @@
         {
           "date": "2026-12-29",
           "label": "週二",
-          "condition": "多雲",
+          "condition": "陰",
           "conditionCode": "cloudy",
           "high": 22,
           "low": 16,
           "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 23,
+          "low": 18,
+          "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:38",
+        "date": "2026-12-28",
+        "sunrise": "06:39",
         "sunset": "17:19"
       }
     },
     "nantou": {
-      "updatedAt": "2026-12-27T19:10:00+08:00",
+      "updatedAt": "2026-12-28T07:20:01+08:00",
       "location": "南投縣",
       "current": {
-        "temp": 12,
+        "temp": 11,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 12,
+        "high": 22,
         "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 12,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 12,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 11,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 12,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
           "high": 22,
           "low": 11,
           "rainProb": 10
@@ -1248,120 +1239,120 @@
           "label": "週二",
           "condition": "多雲",
           "conditionCode": "cloudy",
-          "high": 22,
+          "high": 23,
           "low": 14,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 25,
+          "low": 17,
+          "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:37",
-        "sunset": "17:17"
+        "date": "2026-12-28",
+        "sunrise": "06:38",
+        "sunset": "17:18"
       }
     },
     "yunlin": {
-      "updatedAt": "2026-12-27T19:10:02+08:00",
+      "updatedAt": "2026-12-28T07:20:03+08:00",
       "location": "雲林縣",
       "current": {
-        "temp": 12,
-        "condition": "多雲",
+        "temp": 11,
+        "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 12,
+        "high": 21,
         "low": 11,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 12,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 10,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 10,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 10,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 10,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 10,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 17,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 12,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "陰",
+          "conditionCode": "cloudy",
           "high": 21,
-          "low": 10,
+          "low": 11,
           "rainProb": 10
         },
         {
@@ -1369,362 +1360,362 @@
           "label": "週二",
           "condition": "短暫雨",
           "conditionCode": "rain",
-          "high": 22,
+          "high": 23,
           "low": 15,
           "rainProb": 30
-        }
-      ],
-      "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:38",
-        "sunset": "17:19"
-      }
-    },
-    "chiayi-county": {
-      "updatedAt": "2026-12-27T19:10:03+08:00",
-      "location": "嘉義縣",
-      "current": {
-        "temp": 12,
-        "condition": "多雲",
-        "conditionCode": "cloudy",
-        "high": 13,
-        "low": 11,
-        "rainProb": 10
-      },
-      "reminder": "氣溫偏低，注意保暖。",
-      "hourly": [
-        {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 12,
-          "rainProb": 0
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 12,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
-          "rainProb": 10
-        }
-      ],
-      "forecast": [
-        {
-          "date": "2026-12-27",
-          "label": "今天",
+          "date": "2026-12-30",
+          "label": "週三",
           "condition": "多雲",
           "conditionCode": "cloudy",
-          "high": 13,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 22,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-29",
-          "label": "週二",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 22,
-          "low": 15,
+          "high": 24,
+          "low": 17,
           "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:39",
-        "sunset": "17:21"
-      }
-    },
-    "chiayi-city": {
-      "updatedAt": "2026-12-27T19:10:05+08:00",
-      "location": "嘉義市",
-      "current": {
-        "temp": 12,
-        "condition": "陰",
-        "conditionCode": "cloudy",
-        "high": 12,
-        "low": 11,
-        "rainProb": 10
-      },
-      "reminder": "氣溫偏低，注意保暖。",
-      "hourly": [
-        {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 10,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 10,
-          "rainProb": 10
-        }
-      ],
-      "forecast": [
-        {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 12,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 22,
-          "low": 10,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-29",
-          "label": "週二",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 22,
-          "low": 15,
-          "rainProb": 20
-        }
-      ],
-      "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:38",
         "sunset": "17:20"
       }
     },
-    "tainan": {
-      "updatedAt": "2026-12-27T19:10:07+08:00",
-      "location": "臺南市",
+    "chiayi-county": {
+      "updatedAt": "2026-12-28T07:20:06+08:00",
+      "location": "嘉義縣",
       "current": {
-        "temp": 13,
+        "temp": 12,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 14,
+        "high": 22,
         "low": 12,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 13,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 13,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 12,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 12,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 12,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 12,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 12,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 12,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 12,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 12,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 14,
+          "high": 22,
           "low": 12,
           "rainProb": 10
         },
         {
+          "date": "2026-12-29",
+          "label": "週二",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 15,
+          "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 24,
+          "low": 17,
+          "rainProb": 20
+        }
+      ],
+      "sun": {
+        "date": "2026-12-28",
+        "sunrise": "06:39",
+        "sunset": "17:21"
+      }
+    },
+    "chiayi-city": {
+      "updatedAt": "2026-12-28T07:20:07+08:00",
+      "location": "嘉義市",
+      "current": {
+        "temp": 11,
+        "condition": "陰",
+        "conditionCode": "cloudy",
+        "high": 22,
+        "low": 11,
+        "rainProb": 10
+      },
+      "reminder": "氣溫偏低，注意保暖。",
+      "hourly": [
+        {
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 12,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 17,
+          "rainProb": 10
+        }
+      ],
+      "forecast": [
+        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 21,
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 22,
           "low": 11,
+          "rainProb": 10
+        },
+        {
+          "date": "2026-12-29",
+          "label": "週二",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 23,
+          "low": 15,
+          "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 25,
+          "low": 16,
+          "rainProb": 20
+        }
+      ],
+      "sun": {
+        "date": "2026-12-28",
+        "sunrise": "06:39",
+        "sunset": "17:21"
+      }
+    },
+    "tainan": {
+      "updatedAt": "2026-12-28T07:20:09+08:00",
+      "location": "臺南市",
+      "current": {
+        "temp": 12,
+        "condition": "陰",
+        "conditionCode": "cloudy",
+        "high": 21,
+        "low": 12,
+        "rainProb": 10
+      },
+      "reminder": "氣溫偏低，注意保暖。",
+      "hourly": [
+        {
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 14,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 20,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 19,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
+          "rainProb": 10
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2026-12-28",
+          "label": "今天",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 21,
+          "low": 12,
           "rainProb": 10
         },
         {
@@ -1735,117 +1726,117 @@
           "high": 23,
           "low": 16,
           "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 24,
+          "low": 17,
+          "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:38",
-        "sunset": "17:22"
+        "date": "2026-12-28",
+        "sunrise": "06:39",
+        "sunset": "17:23"
       }
     },
     "kaohsiung": {
-      "updatedAt": "2026-12-27T19:10:09+08:00",
+      "updatedAt": "2026-12-28T07:20:11+08:00",
       "location": "高雄市",
       "current": {
-        "temp": 15,
+        "temp": 14,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 16,
+        "high": 22,
         "low": 14,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 15,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 15,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 14,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 14,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 14,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 14,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 14,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 13,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 13,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 13,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 21,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 13,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 20,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 16,
-          "low": 14,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
           "high": 22,
-          "low": 13,
+          "low": 14,
           "rainProb": 10
         },
         {
@@ -1854,119 +1845,119 @@
           "condition": "多雲",
           "conditionCode": "cloudy",
           "high": 25,
-          "low": 18,
+          "low": 17,
+          "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 26,
+          "low": 19,
           "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:37",
-        "sunset": "17:22"
+        "date": "2026-12-28",
+        "sunrise": "06:38",
+        "sunset": "17:23"
       }
     },
     "pingtung": {
-      "updatedAt": "2026-12-27T19:10:11+08:00",
+      "updatedAt": "2026-12-28T07:20:13+08:00",
       "location": "屏東縣",
       "current": {
         "temp": 15,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 16,
-        "low": 14,
+        "high": 23,
+        "low": 15,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 15,
-          "rainProb": 0
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 14,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 14,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 14,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 14,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 14,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 23,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 13,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 23,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 13,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 23,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 13,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 23,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 13,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 22,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 13,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 20,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 16,
-          "low": 14,
-          "rainProb": 10
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
+          "label": "今天",
           "condition": "多雲",
           "conditionCode": "cloudy",
           "high": 23,
-          "low": 13,
+          "low": 15,
           "rainProb": 10
         },
         {
@@ -1977,117 +1968,117 @@
           "high": 26,
           "low": 17,
           "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 27,
+          "low": 19,
+          "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:36",
-        "sunset": "17:21"
+        "date": "2026-12-28",
+        "sunrise": "06:37",
+        "sunset": "17:22"
       }
     },
     "yilan": {
-      "updatedAt": "2026-12-27T19:10:12+08:00",
+      "updatedAt": "2026-12-28T07:20:15+08:00",
       "location": "宜蘭縣",
       "current": {
-        "temp": 11,
-        "condition": "陰",
+        "temp": 12,
+        "condition": "多雲",
         "conditionCode": "cloudy",
-        "high": 12,
-        "low": 11,
+        "high": 18,
+        "low": 12,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 11,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 13,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 11,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 11,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 11,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 11,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 11,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 11,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 11,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 11,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 11,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 11,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 16,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 11,
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 16,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 12,
-          "low": 11,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
           "high": 18,
-          "low": 11,
+          "low": 12,
           "rainProb": 10
         },
         {
@@ -2098,235 +2089,235 @@
           "high": 21,
           "low": 14,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 23,
+          "low": 17,
+          "rainProb": 30
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:36",
-        "sunset": "17:12"
+        "sunset": "17:13"
       }
     },
     "hualien": {
-      "updatedAt": "2026-12-27T19:10:14+08:00",
+      "updatedAt": "2026-12-28T07:20:17+08:00",
       "location": "花蓮縣",
       "current": {
-        "temp": 14,
+        "temp": 15,
         "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 14,
-        "low": 14,
-        "rainProb": 10
-      },
-      "reminder": "氣溫偏低，注意保暖。",
-      "hourly": [
-        {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 14,
-          "rainProb": 10
-        },
-        {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 14,
-          "rainProb": 10
-        }
-      ],
-      "forecast": [
-        {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "陰",
-          "conditionCode": "cloudy",
-          "high": 14,
-          "low": 14,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 20,
-          "low": 14,
-          "rainProb": 10
-        },
-        {
-          "date": "2026-12-29",
-          "label": "週二",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 22,
-          "low": 17,
-          "rainProb": 20
-        }
-      ],
-      "sun": {
-        "date": "2026-12-27",
-        "sunrise": "06:35",
-        "sunset": "17:14"
-      }
-    },
-    "taitung": {
-      "updatedAt": "2026-12-27T19:10:16+08:00",
-      "location": "臺東縣",
-      "current": {
-        "temp": 16,
-        "condition": "陰",
-        "conditionCode": "cloudy",
-        "high": 16,
+        "high": 20,
         "low": 15,
         "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
           "temp": 15,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 15,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 17,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 15,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 15,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 15,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 15,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 20,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 15,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 15,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 15,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 15,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 19,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 15,
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
           "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 15,
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
           "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "label": "今天",
           "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 16,
+          "high": 20,
           "low": 15,
           "rainProb": 10
         },
         {
+          "date": "2026-12-29",
+          "label": "週二",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 22,
+          "low": 17,
+          "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 24,
+          "low": 19,
+          "rainProb": 20
+        }
+      ],
+      "sun": {
+        "date": "2026-12-28",
+        "sunrise": "06:35",
+        "sunset": "17:15"
+      }
+    },
+    "taitung": {
+      "updatedAt": "2026-12-28T07:20:19+08:00",
+      "location": "臺東縣",
+      "current": {
+        "temp": 15,
+        "condition": "陰",
+        "conditionCode": "cloudy",
+        "high": 22,
+        "low": 15,
+        "rainProb": 20
+      },
+      "reminder": "氣溫偏低，注意保暖。",
+      "hourly": [
+        {
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 16,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 18,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 20,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 21,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 22,
+          "rainProb": 10
+        },
+        {
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 21,
+          "rainProb": 20
+        },
+        {
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 21,
+          "rainProb": 20
+        },
+        {
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 20,
+          "rainProb": 20
+        },
+        {
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 20,
+          "rainProb": 20
+        },
+        {
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 20,
+          "rainProb": 20
+        }
+      ],
+      "forecast": [
+        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "多雲",
+          "label": "今天",
+          "condition": "陰",
           "conditionCode": "cloudy",
           "high": 22,
           "low": 15,
@@ -2340,115 +2331,115 @@
           "high": 24,
           "low": 18,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 25,
+          "low": 20,
+          "rainProb": 30
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:34",
         "sunset": "17:19"
       }
     },
     "penghu": {
-      "updatedAt": "2026-12-27T19:10:17+08:00",
+      "updatedAt": "2026-12-28T07:20:20+08:00",
       "location": "澎湖縣",
       "current": {
         "temp": 15,
-        "condition": "多雲",
+        "condition": "陰",
         "conditionCode": "cloudy",
-        "high": 15,
-        "low": 14,
-        "rainProb": 0
+        "high": 19,
+        "low": 15,
+        "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 15,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 16,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 15,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 17,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 15,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 18,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 15,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 19,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 15,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 19,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 15,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 19,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 15,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 19,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 15,
-          "rainProb": 0
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 18,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 15,
-          "rainProb": 0
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 18,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 15,
-          "rainProb": 0
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 18,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 15,
-          "rainProb": 0
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 18,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 15,
-          "rainProb": 0
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 18,
+          "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "多雲",
-          "conditionCode": "cloudy",
-          "high": 15,
-          "low": 14,
-          "rainProb": 0
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "陰",
+          "conditionCode": "cloudy",
           "high": 19,
           "low": 15,
           "rainProb": 10
@@ -2461,234 +2452,234 @@
           "high": 20,
           "low": 18,
           "rainProb": 60
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "多雲",
+          "conditionCode": "cloudy",
+          "high": 21,
+          "low": 19,
+          "rainProb": 20
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:42",
-        "sunset": "17:23"
+        "sunset": "17:24"
       }
     },
     "kinmen": {
-      "updatedAt": "2026-12-27T19:10:18+08:00",
+      "updatedAt": "2026-12-28T07:20:22+08:00",
       "location": "金門縣",
       "current": {
         "temp": 9,
-        "condition": "晴",
-        "conditionCode": "sunny",
-        "high": 9,
-        "low": 8,
-        "rainProb": 0
+        "condition": "陰",
+        "conditionCode": "cloudy",
+        "high": 16,
+        "low": 9,
+        "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 9,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 10,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 8,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 11,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 8,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 13,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 8,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 14,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 8,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 15,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 8,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 16,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 8,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 16,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 8,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 15,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 8,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 15,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 8,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 14,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 8,
-          "rainProb": 0
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 14,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 8,
-          "rainProb": 0
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 13,
+          "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 9,
-          "low": 8,
-          "rainProb": 0
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
-          "condition": "晴",
-          "conditionCode": "sunny",
+          "label": "今天",
+          "condition": "陰",
+          "conditionCode": "cloudy",
           "high": 16,
-          "low": 8,
+          "low": 9,
           "rainProb": 10
         },
         {
           "date": "2026-12-29",
           "label": "週二",
-          "condition": "多雲",
+          "condition": "陰",
           "conditionCode": "cloudy",
           "high": 18,
           "low": 13,
           "rainProb": 30
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 18,
+          "low": 15,
+          "rainProb": 30
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:49",
         "sunset": "17:27"
       }
     },
     "lienchiang": {
-      "updatedAt": "2026-12-27T19:10:20+08:00",
+      "updatedAt": "2026-12-28T07:20:23+08:00",
       "location": "連江縣",
       "current": {
         "temp": 8,
         "condition": "晴",
         "conditionCode": "sunny",
-        "high": 8,
+        "high": 12,
         "low": 8,
-        "rainProb": 0
+        "rainProb": 10
       },
       "reminder": "氣溫偏低，注意保暖。",
       "hourly": [
         {
-          "time": "2026-12-27T20:00:00+08:00",
-          "label": "20時",
-          "temp": 8,
+          "time": "2026-12-28T08:00:00+08:00",
+          "label": "8時",
+          "temp": 9,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T21:00:00+08:00",
-          "label": "21時",
-          "temp": 8,
+          "time": "2026-12-28T09:00:00+08:00",
+          "label": "9時",
+          "temp": 10,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T22:00:00+08:00",
-          "label": "22時",
-          "temp": 8,
+          "time": "2026-12-28T10:00:00+08:00",
+          "label": "10時",
+          "temp": 11,
           "rainProb": 0
         },
         {
-          "time": "2026-12-27T23:00:00+08:00",
-          "label": "23時",
-          "temp": 8,
+          "time": "2026-12-28T11:00:00+08:00",
+          "label": "11時",
+          "temp": 11,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T00:00:00+08:00",
-          "label": "0時",
-          "temp": 8,
+          "time": "2026-12-28T12:00:00+08:00",
+          "label": "12時",
+          "temp": 12,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T01:00:00+08:00",
-          "label": "1時",
-          "temp": 8,
+          "time": "2026-12-28T13:00:00+08:00",
+          "label": "13時",
+          "temp": 12,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T02:00:00+08:00",
-          "label": "2時",
-          "temp": 8,
+          "time": "2026-12-28T14:00:00+08:00",
+          "label": "14時",
+          "temp": 12,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T03:00:00+08:00",
-          "label": "3時",
-          "temp": 8,
+          "time": "2026-12-28T15:00:00+08:00",
+          "label": "15時",
+          "temp": 12,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T04:00:00+08:00",
-          "label": "4時",
-          "temp": 8,
+          "time": "2026-12-28T16:00:00+08:00",
+          "label": "16時",
+          "temp": 12,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T05:00:00+08:00",
-          "label": "5時",
-          "temp": 8,
+          "time": "2026-12-28T17:00:00+08:00",
+          "label": "17時",
+          "temp": 11,
           "rainProb": 0
         },
         {
-          "time": "2026-12-28T06:00:00+08:00",
-          "label": "6時",
-          "temp": 8,
-          "rainProb": 0
+          "time": "2026-12-28T18:00:00+08:00",
+          "label": "18時",
+          "temp": 11,
+          "rainProb": 10
         },
         {
-          "time": "2026-12-28T07:00:00+08:00",
-          "label": "7時",
-          "temp": 8,
-          "rainProb": 0
+          "time": "2026-12-28T19:00:00+08:00",
+          "label": "19時",
+          "temp": 11,
+          "rainProb": 10
         }
       ],
       "forecast": [
         {
-          "date": "2026-12-27",
-          "label": "今天",
-          "condition": "晴",
-          "conditionCode": "sunny",
-          "high": 8,
-          "low": 8,
-          "rainProb": 0
-        },
-        {
           "date": "2026-12-28",
-          "label": "週一",
+          "label": "今天",
           "condition": "晴",
           "conditionCode": "sunny",
           "high": 12,
@@ -2698,15 +2689,24 @@
         {
           "date": "2026-12-29",
           "label": "週二",
-          "condition": "多雲",
+          "condition": "陰",
           "conditionCode": "cloudy",
-          "high": 14,
+          "high": 15,
           "low": 11,
           "rainProb": 20
+        },
+        {
+          "date": "2026-12-30",
+          "label": "週三",
+          "condition": "陰",
+          "conditionCode": "cloudy",
+          "high": 16,
+          "low": 14,
+          "rainProb": 50
         }
       ],
       "sun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "sunrise": "06:46",
         "sunset": "17:17"
       }
